@@ -1,0 +1,104 @@
+/* Oyuncu kartı: tüm ölçüler --k (kart genişliği) ile orantılı, bu yüzden yazılar taşmaz. */
+.kart {
+  --k: 100px;
+  --zemin-1: #f6d77a; --zemin-2: #b8862b; --kenar: #fff3c4; --yazi-kart: #2b1d00; --cizgi-kart: #2b1d0040;
+  width: var(--k);
+  height: calc(var(--k) * 1.42);
+  position: relative;
+  filter: drop-shadow(0 calc(var(--k) * 0.04) calc(var(--k) * 0.06) #0009);
+  user-select: none;
+}
+.kart--bronz { --zemin-1: #e0a36a; --zemin-2: #7a4a22; --kenar: #f6d2ad; --yazi-kart: #2a1405; --cizgi-kart: #2a140540; }
+.kart--gumus { --zemin-1: #f1f4f8; --zemin-2: #8d98a8; --kenar: #ffffff; --yazi-kart: #1d2430; --cizgi-kart: #1d243040; }
+.kart--altin { --zemin-1: #fbe39a; --zemin-2: #c08a22; --kenar: #fff6cf; --yazi-kart: #2b1d00; --cizgi-kart: #2b1d0040; }
+.kart--ozel  { --zemin-1: #e9f1ff; --zemin-2: #1747b8; --kenar: #9fc2ff; --yazi-kart: #0b1f4d; --cizgi-kart: #0b1f4d40; }
+
+.kart__yuz {
+  position: absolute; inset: 0;
+  /* Özgün kalkan kesimi: üstte iki omuz ve ortada çentik, altta sivri uç. */
+  clip-path: polygon(8% 4%, 38% 4%, 44% 0%, 56% 0%, 62% 4%, 92% 4%, 100% 12%, 100% 86%, 50% 100%, 0% 86%, 0% 12%);
+  background:
+    radial-gradient(circle at 72% 22%, #ffffffa0, transparent 42%),
+    linear-gradient(155deg, var(--zemin-1) 0%, var(--zemin-1) 38%, var(--zemin-2) 100%);
+  color: var(--yazi-kart);
+  overflow: hidden;
+}
+.kart__yuz::before {
+  /* İç çerçeve */
+  content: ""; position: absolute; inset: calc(var(--k) * 0.035);
+  clip-path: polygon(8% 4%, 38% 4%, 44% 0%, 56% 0%, 62% 4%, 92% 4%, 100% 12%, 100% 86%, 50% 100%, 0% 86%, 0% 12%);
+  box-shadow: inset 0 0 0 calc(var(--k) * 0.012) var(--kenar);
+  pointer-events: none; z-index: 3;
+}
+.kart__yuz::after {
+  /* Hafif çapraz parıltı */
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(120deg, transparent 30%, #ffffff55 45%, transparent 60%);
+  mix-blend-mode: soft-light; pointer-events: none; z-index: 3;
+}
+.kart--ozel .kart__yuz {
+  background:
+    radial-gradient(circle at 75% 25%, #ffffffd0, transparent 40%),
+    conic-gradient(from 200deg at 70% 30%, #e9f1ff, #8ab4ff, #1747b8, #0b2a6b, #e9f1ff);
+}
+
+.kart__sol {
+  position: absolute; top: 11%; left: 9%; width: 24%;
+  display: flex; flex-direction: column; align-items: center; gap: calc(var(--k) * 0.02);
+  z-index: 2;
+}
+.kart__reyting { font-size: calc(var(--k) * 0.22); font-weight: 700; line-height: 0.9; }
+.kart__mevki { font-size: calc(var(--k) * 0.085); font-weight: 700; letter-spacing: 0.5px; padding-bottom: calc(var(--k) * 0.02); border-bottom: 1px solid var(--cizgi-kart); }
+.kart__bayrak { width: calc(var(--k) * 0.17); height: calc(var(--k) * 0.11); object-fit: cover; border-radius: 2px; box-shadow: 0 1px 2px #0005; }
+.kart__logo { width: calc(var(--k) * 0.16); height: calc(var(--k) * 0.16); object-fit: contain; }
+
+.kart__foto {
+  position: absolute; top: 8%; right: 5%; width: 64%; height: 48%;
+  object-fit: cover; object-position: 50% 15%;
+  -webkit-mask-image: linear-gradient(180deg, #000 70%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 70%, transparent 100%);
+  z-index: 1;
+}
+
+.kart__isim {
+  position: absolute; top: 56%; left: 8%; right: 8%;
+  text-align: center; font-weight: 700; font-size: calc(var(--k) * 0.105);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  padding-bottom: calc(var(--k) * 0.02); border-bottom: 1px solid var(--cizgi-kart);
+  z-index: 2;
+}
+
+.kart__ozellikler {
+  position: absolute; top: 67%; left: 12%; right: 12%;
+  display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, auto); grid-auto-flow: column;
+  column-gap: calc(var(--k) * 0.06); row-gap: calc(var(--k) * 0.005);
+  z-index: 2;
+}
+.kart__ozellik { display: flex; gap: calc(var(--k) * 0.03); align-items: baseline; font-size: calc(var(--k) * 0.075); }
+.kart__ozellik b { font-weight: 700; min-width: 1.6em; text-align: right; }
+.kart__ozellik span { opacity: 0.85; }
+
+/* Küçük kart: sahada ve raflarda — özellikler gizli, isim aşağıda */
+.kart--kucuk .kart__ozellikler { display: none; }
+.kart--kucuk .kart__isim { top: auto; bottom: 17%; font-size: calc(var(--k) * 0.13); border-bottom: none; }
+.kart--kucuk .kart__foto { height: 58%; width: 70%; right: 2%; }
+.kart--kucuk .kart__reyting { font-size: calc(var(--k) * 0.25); }
+.kart--kucuk .kart__mevki { font-size: calc(var(--k) * 0.11); }
+.kart--kucuk .kart__logo { display: none; }
+
+/* Seçilebilir yuvadaki kart: kalkan biçimini izleyen parıltı */
+.yuva--uygun .kart { filter: drop-shadow(0 0 3px var(--yesil-parlak)) drop-shadow(0 0 12px var(--yesil-parlak)); }
+
+/* Kartın arka yüzü (açılış animasyonu) */
+.kart-arka {
+  width: var(--k); height: calc(var(--k) * 1.42);
+  clip-path: polygon(8% 4%, 38% 4%, 44% 0%, 56% 0%, 62% 4%, 92% 4%, 100% 12%, 100% 86%, 50% 100%, 0% 86%, 0% 12%);
+  background:
+    radial-gradient(circle at 50% 42%, #ffffff30, transparent 35%),
+    repeating-conic-gradient(from 0deg at 50% 42%, #10245c 0 10deg, #0b1a45 10deg 20deg);
+  display: flex; align-items: center; justify-content: center;
+}
+.kart-arka::after {
+  content: "★"; font-size: calc(var(--k) * 0.36); color: var(--yildiz);
+  text-shadow: 0 0 calc(var(--k) * 0.08) var(--yildiz);
+}

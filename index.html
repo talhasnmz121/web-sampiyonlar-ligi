@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Şampiyonlar Ligi</title>
+  <link rel="stylesheet" href="css/temel.css">
+  <link rel="stylesheet" href="css/saha.css">
+  <link rel="stylesheet" href="css/kart.css">
+  <link rel="stylesheet" href="css/animasyon.css">
+</head>
+<body>
+  <header class="ust">
+    <div class="ust__kulup">
+      <img id="kulup-logo" class="ust__logo" src="assets/siluet.svg" alt="">
+      <div>
+        <div id="kulup-ad" class="ust__kulup-ad">—</div>
+        <div class="ust__hoca">
+          <img id="hoca-foto" class="ust__hoca-foto" src="assets/siluet.svg" alt="">
+          <span>Teknik Direktör: <b id="hoca-ad">—</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="ust__bilgi">
+      <div class="rozet"><span>Diziliş</span><b id="dizilis">—</b></div>
+      <div class="rozet rozet--vurgu"><span>Takım Reytingi</span><b id="reyting">0</b></div>
+    </div>
+    <div class="ust__butonlar">
+      <button id="btn-cek" class="buton buton--ana" type="button">Oyuncu Çek</button>
+      <button id="btn-yeni" class="buton" type="button">Yeni Oyun</button>
+    </div>
+  </header>
+
+  <main class="oyun">
+    <section class="saha-kap">
+      <div class="saha" id="saha">
+        <div class="saha__cizgi saha__orta"></div>
+        <div class="saha__cizgi saha__yuvarlak"></div>
+        <div class="saha__cizgi saha__ceza saha__ceza--ust"></div>
+        <div class="saha__cizgi saha__ceza saha__ceza--alt"></div>
+        <div class="saha__cizgi saha__alan saha__alan--ust"></div>
+        <div class="saha__cizgi saha__alan saha__alan--alt"></div>
+        <div id="yuvalar"></div>
+      </div>
+    </section>
+
+    <aside class="panel">
+      <section>
+        <h3 class="panel__baslik">Yedek Kulübesi <small id="yedek-sayac">0/6</small></h3>
+        <div id="yedekler" class="raf"></div>
+      </section>
+      <section>
+        <h3 class="panel__baslik">Havuz <small id="havuz-sayac">0/6</small></h3>
+        <p class="panel__ipucu" id="ipucu">“Oyuncu Çek” ile kart aç, sonra karta ve parlayan yuvaya tıkla.</p>
+        <div id="havuz" class="raf raf--havuz"></div>
+        <button id="btn-birak" class="buton buton--kucuk" type="button" disabled>Seçili kartı bırak</button>
+      </section>
+    </aside>
+  </main>
+
+  <div id="mesaj" class="mesaj" role="status" aria-live="polite"></div>
+  <div id="sahne" class="sahne" hidden></div>
+
+  <script src="data/kulupler.js"></script>
+  <script src="data/oyuncular.js"></script>
+  <script src="js/rastgele.js"></script>
+  <script src="js/dizilis.js"></script>
+  <script src="js/kura.js"></script>
+  <script src="js/durum.js"></script>
+  <script src="js/kart.js"></script>
+  <script src="js/acilis.js"></script>
+  <script src="js/arayuz.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
