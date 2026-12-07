@@ -76,6 +76,12 @@ function macBitti(profil, macId, kazandiMi) {
   };
 }
 
+// Kimsenin kusuru olmadan iptal edilen maç (senkron hatası, geçersiz kadro): peşin kupa geri verilir.
+function macIptal(profil, macId) {
+  if (!profil.bekleyenMac || profil.bekleyenMac.id !== macId) return profil;
+  return { ...profil, kupa: profil.kupa + profil.bekleyenMac.dusen, bekleyenMac: null };
+}
+
 function bekleyeniKesinlestir(profil) {
   if (!profil.bekleyenMac) return profil;
   return { ...profil, maglubiyet: profil.maglubiyet + 1, bekleyenMac: null };
@@ -106,6 +112,6 @@ function siralama(profil) {
 if (typeof module !== "undefined") {
   module.exports = {
     PROFIL_ANAHTARI, GALIBIYET_KUPASI, MAGLUBIYET_KUPASI, adTemizle, yeniProfil, profilYukle, profilKaydet, lig,
-    macBasladi, macBitti, bekleyeniKesinlestir, rakipGuncelle, siralama,
+    macBasladi, macBitti, macIptal, bekleyeniKesinlestir, rakipGuncelle, siralama,
   };
 }

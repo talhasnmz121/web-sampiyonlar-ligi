@@ -8,8 +8,35 @@
   <link rel="stylesheet" href="css/saha.css">
   <link rel="stylesheet" href="css/kart.css">
   <link rel="stylesheet" href="css/animasyon.css">
+  <link rel="stylesheet" href="css/menu.css">
 </head>
 <body>
+  <section id="menu" class="menu" hidden>
+    <div class="menu__kutu">
+      <h1 class="menu__baslik">Web Şampiyonlar Ligi</h1>
+      <div id="menu-profil" class="menu__profil"></div>
+      <form id="ad-formu" class="menu__ad" hidden>
+        <label for="ad-girdi">Oyuncu adın</label>
+        <div class="menu__satir">
+          <input id="ad-girdi" class="girdi" maxlength="20" autocomplete="off" required>
+          <button class="buton buton--ana" type="submit">Kaydet</button>
+        </div>
+      </form>
+      <div id="menu-secenekler" class="menu__secenekler">
+        <button class="buton buton--ana" type="button" data-menu="tek">Tek Başına</button>
+        <button class="buton" type="button" data-menu="bot">Bota Karşı</button>
+        <button class="buton" type="button" data-menu="kur">Oda Kur</button>
+        <div class="menu__satir">
+          <input id="kod-girdi" class="girdi girdi--kod" maxlength="5" placeholder="KOD" autocomplete="off" aria-label="Oda kodu">
+          <button class="buton" type="button" data-menu="katil">Odaya Katıl</button>
+        </div>
+      </div>
+      <h3 class="panel__baslik menu__alt-baslik">Sıralama</h3>
+      <ol id="siralama" class="siralama"></ol>
+    </div>
+  </section>
+
+  <div id="oyun-ekrani" class="oyun-ekrani" hidden>
   <header class="ust">
     <div class="ust__kulup">
       <img id="kulup-logo" class="ust__logo" src="assets/siluet.svg" alt="">
@@ -28,8 +55,18 @@
     <div class="ust__butonlar">
       <button id="btn-cek" class="buton buton--ana" type="button">Oyuncu Çek</button>
       <button id="btn-yeni" class="buton" type="button">Yeni Oyun</button>
+      <button id="btn-menu" class="buton" type="button">Menü</button>
     </div>
   </header>
+
+  <div id="oda-cubugu" class="oda-cubugu" hidden>
+    <div id="oda-bilgi" class="oda-cubugu__bilgi"></div>
+    <div class="oda-cubugu__sag">
+      <span id="oda-hak" class="oda-cubugu__hak"></span>
+      <span id="oda-sayac" class="oda-cubugu__sayac"></span>
+      <button id="btn-hazir" class="buton buton--ana" type="button">Hazır</button>
+    </div>
+  </div>
 
   <main class="oyun">
     <section class="saha-kap">
@@ -57,6 +94,7 @@
       </section>
     </aside>
   </main>
+  </div>
 
   <div id="mesaj" class="mesaj" role="status" aria-live="polite"></div>
   <div id="sahne" class="sahne" hidden></div>
@@ -70,6 +108,16 @@
   <script src="js/kart.js"></script>
   <script src="js/acilis.js"></script>
   <script src="js/arayuz.js"></script>
+  <script src="js/mac.js"></script>
+  <script src="js/otomatik.js"></script>
+  <script src="js/kupa.js"></script>
+  <script src="js/oda.js"></script>
+  <script src="vendor/peerjs.min.js"></script>
+  <script src="js/ag.js"></script>
+  <script src="js/botbag.js"></script>
+  <script src="js/macEkrani.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/macModu.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

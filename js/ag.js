@@ -4,6 +4,7 @@
 const AG_ONEK = "wsl-";
 const AG_AYRIL_MESAJI = { tip: "ayril", surum: 1 };
 const AG_BAGLANTI_SURESI = 15000;
+const AG_KOPMA_SURESI = 8000;
 const AG_HATA_METINLERI = {
   "unavailable-id": "Bu oda kodu kullanımda, yeniden dene.",
   "peer-unavailable": "Oda bulunamadı: kodu kontrol et.",
@@ -36,7 +37,22 @@ function kanalBagla(kanal, olaylar) {
     koptuBildirildi = true;
     olaylar.koptu();
   };
-  kanal.on("open", () => olaylar.baglandi());
+  // Karşı taraf sekmeyi kapatırsa ya da ağı giderse kanal "close" çok geç gelebilir; ICE durumu daha hızlıdır.
+  let kopmaZamani = null;
+  const iceIzle = () => {
+    const pc = kanal.peerConnection;
+    if (!pc) return;
+    pc.addEventListener("iceconnectionstatechange", () => {
+      const durum = pc.iceConnectionState;
+      clearTimeout(kopmaZamani);
+      if (durum === "failed" || durum === "closed") koptu();
+      else if (durum === "disconnected") kopmaZamani = setTimeout(koptu, AG_KOPMA_SURESI);
+    });
+  };
+  kanal.on("open", () => {
+    iceIzle();
+    olaylar.baglandi();
+  });
   kanal.on("data", (veri) => olaylar.mesaj(veri));
   kanal.on("close", koptu);
   kanal.on("error", koptu);

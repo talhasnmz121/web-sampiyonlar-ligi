@@ -115,3 +115,13 @@ test("girdi profil degismez", () => {
     rakipGuncelle(p, "X", 5, "g");
   });
 });
+
+test("iptal edilen mac pesin kupayi geri verir", () => {
+  const { macIptal } = require("../js/kupa.js");
+  const p = macIptal(macBasladi(profil(15), "m1"), "m1");
+  assert.equal(p.kupa, 15);
+  assert.equal(p.bekleyenMac, null);
+  assert.equal(p.maglubiyet, 0);
+  const baska = macBasladi(profil(15), "m1");
+  assert.deepEqual(macIptal(baska, "m2"), baska);
+});
