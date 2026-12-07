@@ -65,7 +65,7 @@ test("girdi durumu degismez", () => {
 });
 
 // Tam 11 kurup bir yuvayı boşaltır: 2-3. tur açığını taklit eder.
-const CESITLI_HAVUZ = OYUNCU_HAVUZU.map((o, i) => ({ ...o, reyting: 60 + ((i * 7) % 35) }));
+const CESITLI_HAVUZ = OYUNCU_HAVUZU.map((o, i) => ({ ...o, reyting: 65 + ((i * 7) % 35) }));
 
 function biriCikmisKadro(tohum, havuz = OYUNCU_HAVUZU) {
   const tam = otomatikDoldur(yeniOyun(KULUP_LISTESI, tohum), havuz, rastgeleUret(tohum));

@@ -205,3 +205,10 @@ test("yeni oyun kulup ve dizilis secer, kadro bos", () => {
   assert.equal(kadroOyunculari(d).length, 0);
   assert.deepEqual(yeniOyun(KULUP_LISTESI, 123), d);
 });
+
+test("65 altı reytingli oyuncular aday olmaz", () => {
+  const zayif = sahteOyuncu("KL", 99, 64);
+  const sinirda = sahteOyuncu("KL", 98, 65);
+  const liste = adaylar(bosDurum(), [zayif, sinirda]);
+  assert.deepEqual(liste.map((o) => o.id), [sinirda.id]);
+});

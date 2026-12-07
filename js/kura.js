@@ -4,6 +4,7 @@ const KURA_BAG = typeof module !== "undefined"
   : { DIZILISLER, rastgeleSec };
 
 const MEVKI_LIMITI = 3;
+const EN_DUSUK_REYTING = 65; // Bunun altındaki oyuncular kurada hiç çıkmaz.
 const HAVUZ_DOLU_HATASI = "Havuz dolu: önce bir kartı yerleştir ya da bırak.";
 const ADAY_YOK_HATASI = "Uygun oyuncu kalmadı";
 
@@ -41,7 +42,7 @@ function adaylar(durum, oyuncular) {
   const sayim = mevkiSayilari(durum);
   const ihtiyac = ilk11TamamMi(durum) ? null : new Set(ihtiyacMevkileri(durum));
   return oyuncular.filter((o) =>
-    !sahip.has(o.id) && (sayim[o.mevki] || 0) < MEVKI_LIMITI && (ihtiyac === null || ihtiyac.has(o.mevki)));
+    o.reyting >= EN_DUSUK_REYTING && !sahip.has(o.id) && (sayim[o.mevki] || 0) < MEVKI_LIMITI && (ihtiyac === null || ihtiyac.has(o.mevki)));
 }
 
 function oyuncuCek(durum, oyuncular, rnd) {
@@ -108,7 +109,7 @@ function takimReytingi(durum) {
 
 if (typeof module !== "undefined") {
   module.exports = {
-    MEVKI_LIMITI, HAVUZ_DOLU_HATASI, ADAY_YOK_HATASI, kadroOyunculari, mevkiSayilari, ilk11TamamMi,
+    MEVKI_LIMITI, EN_DUSUK_REYTING, HAVUZ_DOLU_HATASI, ADAY_YOK_HATASI, kadroOyunculari, mevkiSayilari, ilk11TamamMi,
     ihtiyacMevkileri, adaylar, oyuncuCek, uygunYuvalar, yerlestir, havuzaGonder, birak, takimReytingi,
   };
 }
