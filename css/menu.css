@@ -31,6 +31,9 @@
 .menu__secenekler .menu__satir { grid-column: 1 / -1; }
 .menu__satir { display: flex; gap: 10px; min-width: 0; }
 .menu__satir .girdi { flex: 1; min-width: 0; }
+.menu__lig { grid-column: 1 / -1; display: flex; align-items: center; gap: 12px; }
+.menu__lig span { color: var(--soluk); font-size: 13px; letter-spacing: 1px; text-transform: uppercase; }
+.menu__lig .girdi { flex: 1; min-width: 0; cursor: pointer; }
 .menu__ad { display: flex; flex-direction: column; gap: 8px; }
 .menu__ad label { color: var(--soluk); font-size: 13px; letter-spacing: 1px; text-transform: uppercase; }
 .menu__alt-baslik { margin: 6px 0 -10px; color: var(--soluk); }

@@ -59,7 +59,8 @@ const MAC_MODU = (function () {
         rakipHazir ? "Rakip hazır" : "Rakip kadro kuruyor…"}</span>`;
     el("oda-bilgi").innerHTML = `<b>Tur ${Math.min(oda.tur, TUR_SAYISI)}/${TUR_SAYISI}</b>
       <span class="oda-cubugu__skor">${oda.turSkor[i]} – ${oda.turSkor[1 - i]}</span>
-      <span>Rakip: <b>${kacis(oda.rakip.ad)}</b>${kupaYazi}</span>${hazirYazi}`;
+      <span>Rakip: <b>${kacis(oda.rakip.ad)}</b>${kupaYazi}</span>
+      <span>${kacis(ligBul(oda.lig).ad)}</span>${hazirYazi}`;
   }
 
   // Olayı durum makinesinden geçirir, mesajları gönderir ve yeni aşamaya tepki verir.
@@ -98,7 +99,7 @@ const MAC_MODU = (function () {
     };
     if (oda.tur > 1) {
       KADRO_KONTROL.turAc({
-        durum: KADRO_KONTROL.simdikiDurum(), cekimHakki: EK_TUR_CEKIMI, sure: EK_TUR_SURESI, cark: false, hazirOlunca,
+        durum: KADRO_KONTROL.simdikiDurum(), lig: oda.lig, cekimHakki: EK_TUR_CEKIMI, sure: EK_TUR_SURESI, cark: false, hazirOlunca,
         cikisUyarisi: cikisUyarisi(),
       });
       mesajGoster(`Tur ${oda.tur}: ${EK_TUR_CEKIMI} ek çekim hakkın var.`);
@@ -110,7 +111,7 @@ const MAC_MODU = (function () {
       profilDegistir((p) => rakipGuncelle(macBasladi(p, macId()), oda.rakip.ad, rakipKupasi(), null));
     }
     KADRO_KONTROL.turAc({
-      durum: yeniOyun(KULUPLER, kuraTohumu(oda)), cekimHakki: null, sure: ILK_TUR_SURESI, cark: true, hazirOlunca,
+      durum: yeniOyun(ligKulupleri(KULUPLER, oda.lig), kuraTohumu(oda)), lig: oda.lig, cekimHakki: null, sure: ILK_TUR_SURESI, cark: true, hazirOlunca,
       cikisUyarisi: cikisUyarisi(),
     });
   }
@@ -248,7 +249,7 @@ const MAC_MODU = (function () {
     o = {
       no: oturum, tur, bagli: false, sonAnahtar: null, gosterimde: false, macOncesiKupa: profil.kupa, baglanti: null,
       rakipKupa: null,
-      oda: yeniOda(rol, { ad: profil.ad, kupa: profil.kupa, veri: veriImzasi() }, rastgeleTohum()),
+      oda: yeniOda(rol, { ad: profil.ad, kupa: profil.kupa, veri: veriImzasi() }, rastgeleTohum(), seciliLig()),
     };
     el("oda-bilgi").textContent = "";
     if (tur !== "bot") beklemeGoster(tur, odaKodu);

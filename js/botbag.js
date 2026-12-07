@@ -4,9 +4,12 @@
 const BOT_BAG = typeof module !== "undefined"
   ? {
     ...require("./oda.js"), ...require("./otomatik.js"), ...require("./durum.js"),
-    ...require("./mac.js"), ...require("./rastgele.js"),
+    ...require("./mac.js"), ...require("./rastgele.js"), ...require("./ligler.js"),
   }
-  : { yeniOda, odaGecis, kuraTohumu, otomatikDoldur, botGelistir, yeniOyun, kadroMesaji, rastgeleUret };
+  : {
+    yeniOda, odaGecis, kuraTohumu, otomatikDoldur, botGelistir, yeniOyun, kadroMesaji, rastgeleUret,
+    ligKulupleri, ligOyunculari,
+  };
 
 const BOT_ADI = "Bot";
 const BOT_EK_CEKIM = 3;
@@ -29,10 +32,13 @@ function botBaglantisi(olaylar, oyuncular, kulupler) {
   const ilerle = () => {
     for (let adim = 0; adim < 6; adim++) {
       if (bot.asama === "kadro") {
+        // Bot, insanın seçtiği ligin (odanın ligi) kulüp ve oyuncularıyla kurar.
         const rnd = BOT_BAG.rastgeleUret(BOT_BAG.kuraTohumu(bot) + bot.tur * BOT_TUR_CARPANI);
+        const ligKulup = BOT_BAG.ligKulupleri(kulupler, bot.lig);
+        const ligOyuncu = BOT_BAG.ligOyunculari(oyuncular, kulupler, bot.lig);
         durum = bot.tur === 1 || !durum
-          ? BOT_BAG.otomatikDoldur(BOT_BAG.yeniOyun(kulupler, BOT_BAG.kuraTohumu(bot)), oyuncular, rnd)
-          : BOT_BAG.botGelistir(durum, oyuncular, rnd, BOT_EK_CEKIM);
+          ? BOT_BAG.otomatikDoldur(BOT_BAG.yeniOyun(ligKulup, BOT_BAG.kuraTohumu(bot)), ligOyuncu, rnd)
+          : BOT_BAG.botGelistir(durum, ligOyuncu, rnd, BOT_EK_CEKIM);
         isle({ tip: "kadroHazir", kadro: BOT_BAG.kadroMesaji(durum, bot.tur) });
       } else if (bot.asama === "mac") {
         isle({ tip: "macGosterildi" });

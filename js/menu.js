@@ -2,6 +2,7 @@
 // Ana menü: profil, lig rozeti, mod seçimi ve sıralama (genel, yoksa yerel). Profil localStorage'da tutulur.
 const ODA_KOD_DESENI = /^[ABCDEFGHJKMNPQRSTUVWXYZ]{5}$/;
 const LIG_ESIKLERI = [0, 400, 1000, 2000];
+const LIG_SECIM_ANAHTARI = "wsl_lig";
 
 function menuDeposu() {
   try { return window.localStorage; } catch (hata) { return { getItem: () => null, setItem: () => {} }; }
@@ -13,6 +14,19 @@ function profilAl() {
 
 function profilYaz(profil) {
   profilKaydet(profil, menuDeposu());
+}
+
+// Menüde seçili ülke ligi; kayıt bozuksa "Tüm Ligler".
+function seciliLig() {
+  return ligBul(menuDeposu().getItem(LIG_SECIM_ANAHTARI)).id;
+}
+
+function ligSeciminiCiz() {
+  const secim = el("lig-secim");
+  if (!secim.options.length) {
+    secim.innerHTML = LIGLER_LISTESI.map((l) => `<option value="${kacis(l.id)}">${kacis(l.ad)}</option>`).join("");
+  }
+  secim.value = seciliLig();
 }
 
 function ekranGoster(ad) {
@@ -108,6 +122,11 @@ function menuBaslat(islemler) {
     if (hedef.dataset.menu === "katil") katilTikla(islemler);
     else islemler[hedef.dataset.menu]();
   });
+  el("lig-secim").addEventListener("change", (e) => {
+    try { menuDeposu().setItem(LIG_SECIM_ANAHTARI, ligBul(e.target.value).id); } catch (hata) {
+      console.warn("Lig seçimi kaydedilemedi:", hata);
+    }
+  });
   el("kod-girdi").addEventListener("input", (e) => {
     e.target.value = e.target.value.toUpperCase().replace(/[^A-Z]/g, "");
   });
@@ -139,6 +158,7 @@ function menuyuAc() {
     profilYaz(profil);
   }
   adFormunuGoster(!profil);
+  ligSeciminiCiz();
   profilCiz(profil);
   siralamaCiz(profil);
   ekranGoster("menu");

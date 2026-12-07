@@ -266,3 +266,25 @@ test("kendi kadrom gecersizse gonderilmez, mac iptal edilir", () => {
   assert.ok(gonder.every((m) => m.tip !== "kadro"));
   assert.ok(gonder.some((m) => m.tip === "iptal"));
 });
+
+test("kurucunun ligi basla mesajiyla katilana gecer ve rovansta korunur", () => {
+  const e = eslesme();
+  e.taraflar[0].oda = yeniOda("kurucu", { ad: "Ali", kupa: 100 }, 77, "TUR");
+  baglan(e);
+  assert.equal(e.taraflar[1].oda.lig, "TUR");
+  macOynat(e);
+  e.isle(0, { tip: "tekrar", tohum: 5 });
+  e.pompala();
+  assert.equal(e.taraflar[1].oda.macNo, 2);
+  assert.equal(e.taraflar[1].oda.lig, "TUR");
+});
+
+test("lig belirtilmezse ya da bozuksa Tum Ligler", () => {
+  assert.equal(yeniOda("kurucu", { ad: "Ali", kupa: 0 }, 1).lig, "hepsi");
+  const e = eslesme();
+  baglan(e);
+  assert.equal(e.taraflar[1].oda.lig, "hepsi");
+  const bozuk = odaGecis(yeniOda("katilan", { ad: "Can", kupa: 0 }, 0),
+    { tip: "mesaj", mesaj: { tip: "basla", surum: PROTOKOL_SURUMU, tohum: 3, macNo: 1, lig: { kotu: 1 } } }, OYUNCU_HAVUZU);
+  assert.equal(bozuk.oda.lig, "hepsi");
+});

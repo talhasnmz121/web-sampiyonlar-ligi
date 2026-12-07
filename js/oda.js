@@ -12,14 +12,21 @@ const KAZANMA_TURU = 2;
 const RAKIP_AD_UZUNLUGU = 20;
 const SEBEP_UZUNLUGU = 120;
 const MAC_ASAMALARI = new Set(["kadro", "kadroBekliyor", "mac"]);
+const LIG_DESENI = /^[A-Za-z]{1,12}$/;
+const VARSAYILAN_LIG = "hepsi";
 
 function odaKodUret(rnd) {
   return Array.from({ length: ODA_KOD_UZUNLUGU }, () => ODA_BAG.rastgeleSec(ODA_HARFLERI, rnd)).join("");
 }
 
-function yeniOda(rol, ben, tohum) {
+function ligTemizle(lig) {
+  return typeof lig === "string" && LIG_DESENI.test(lig) ? lig : VARSAYILAN_LIG;
+}
+
+// lig: kart havuzunun ülke ligi; kurucununki "basla" ile katılana geçer.
+function yeniOda(rol, ben, tohum, lig = VARSAYILAN_LIG) {
   return {
-    rol, asama: "bekliyor", odaTohumu: tohum >>> 0, macNo: 0, tur: 0, turSkor: [0, 0],
+    rol, lig: ligTemizle(lig), asama: "bekliyor", odaTohumu: tohum >>> 0, macNo: 0, tur: 0, turSkor: [0, 0],
     ben, rakip: null, kadrolar: {}, sonuclar: [], bekleyenSonuclar: {}, kazanan: null, sebep: null,
     rakipGorduMac: 0,
   };
@@ -61,6 +68,10 @@ function yeniMac(oda, odaTohumu, macNo) {
     ...oda, asama: "kadro", odaTohumu: odaTohumu >>> 0, macNo, tur: 1, turSkor: [0, 0],
     kadrolar: {}, sonuclar: [], bekleyenSonuclar: {}, kazanan: null, sebep: null,
   };
+}
+
+function baslaMesaji(oda) {
+  return mesaj("basla", { tohum: oda.odaTohumu, macNo: oda.macNo, lig: oda.lig });
 }
 
 function rakipBilgisi(m) {
@@ -114,7 +125,7 @@ function merhabaAl(oda, m) {
   const yeni = { ...oda, rakip: rakipBilgisi(m) };
   if (oda.rol !== "kurucu" || oda.asama !== "bekliyor") return bos(yeni);
   const basladi = yeniMac(yeni, oda.odaTohumu, 1);
-  return { oda: basladi, gonder: [mesaj("basla", { tohum: basladi.odaTohumu, macNo: 1 })] };
+  return { oda: basladi, gonder: [baslaMesaji(basladi)] };
 }
 
 // Rakibin kadrosu bu tur için ya da (ben hâlâ maçı izlerken) sonraki tur için gelebilir.
@@ -146,7 +157,7 @@ function koptu(oda) {
 function baslaAl(oda, m) {
   if (oda.asama !== "bekliyor" && oda.asama !== "bitti") return bos(oda);
   if (oda.rol !== "katilan" || !Number.isInteger(m.tohum) || !Number.isInteger(m.macNo)) return bos(oda);
-  return bos(yeniMac(oda, m.tohum, m.macNo));
+  return bos(yeniMac({ ...oda, lig: ligTemizle(m.lig) }, m.tohum, m.macNo));
 }
 
 function mesajAl(oda, m, oyuncular) {
@@ -190,7 +201,7 @@ function macGosterildi(oda) {
 function tekrar(oda, olay) {
   if (oda.rol !== "kurucu" || oda.asama !== "bitti" || oda.rakipGorduMac !== oda.macNo) return bos(oda);
   const yeni = yeniMac(oda, olay.tohum, oda.macNo + 1);
-  return { oda: yeni, gonder: [mesaj("basla", { tohum: yeni.odaTohumu, macNo: yeni.macNo })] };
+  return { oda: yeni, gonder: [baslaMesaji(yeni)] };
 }
 
 function tekrarHazirMi(oda) {

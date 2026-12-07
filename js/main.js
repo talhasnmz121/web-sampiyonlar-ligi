@@ -11,6 +11,15 @@ const KADRO_KONTROL = (function () {
   let odaDurumu = false; // ekrandaki kadro bir oda maçına aitse tek başına kaydına yazılmaz
   let sayac = null;
   let menuyeDon = () => {};
+  let lig = "hepsi"; // kart ve kulüp havuzu: tek başına menüdeki seçim, odada odanın ligi
+
+  function kulupHavuzu() {
+    return ligKulupleri(KULUPLER, lig);
+  }
+
+  function oyuncuHavuzu() {
+    return ligOyunculari(OYUNCULAR, KULUPLER, lig);
+  }
 
   function depo() {
     try { return window.localStorage; } catch (hata) { return { getItem: () => null, setItem: () => {} }; }
@@ -35,7 +44,7 @@ const KADRO_KONTROL = (function () {
 
   function yenile() {
     if (!durum) return;
-    ciz(durum, secili, kilitliMi());
+    ciz(durum, secili, kilitliMi(), oyuncuHavuzu());
     if (mod && !kilitliMi() && mod.cekimHakki === 0) {
       el("btn-cek").disabled = true;
       if (secili === null) el("ipucu").textContent = "Bu turdaki çekim hakkın bitti. Kadronu düzenle ve “Hazır”a bas.";
@@ -62,11 +71,11 @@ const KADRO_KONTROL = (function () {
     mesgul = true;
     secili = null;
     odaDurumu = false;
-    durum = yeniOyun(KULUPLER, Math.floor(Math.random() * 2 ** 31));
+    durum = yeniOyun(kulupHavuzu(), Math.floor(Math.random() * 2 ** 31));
     kaydet(durum, depo());
     try {
       // Ekran çark bitince çizilir; yoksa üst panel kulübü önceden gösterir.
-      await kulupCarkiOynat(KULUPLER, kulupBul(durum.kulupId), durum.dizilis);
+      await kulupCarkiOynat(kulupHavuzu(), kulupBul(durum.kulupId), durum.dizilis);
     } finally {
       mesgul = false;
       yenile();
@@ -79,7 +88,7 @@ const KADRO_KONTROL = (function () {
       mesajGoster("Bu turdaki çekim hakkın bitti.");
       return;
     }
-    const sonuc = oyuncuCek(durum, OYUNCULAR, cekilisRastgelesi());
+    const sonuc = oyuncuCek(durum, oyuncuHavuzu(), cekilisRastgelesi());
     if (sonuc.hata) {
       mesajGoster(sonuc.hata);
       return;
@@ -158,7 +167,7 @@ const KADRO_KONTROL = (function () {
     sayaciDurdur();
     const rnd = rastgeleUret((durum.tohum ^ OTOMATIK_TOHUM_KARISTIRICI ^ durum.cekilis) >>> 0);
     const eksikti = !ilk11TamamMi(durum);
-    durum = otomatikDoldur(durum, OYUNCULAR, rnd, { zayifCekim: mod.cekimHakki !== null });
+    durum = otomatikDoldur(durum, oyuncuHavuzu(), rnd, { zayifCekim: mod.cekimHakki !== null });
     secili = null;
     mod = { ...mod, bekliyor: true };
     yenile();
@@ -202,12 +211,14 @@ const KADRO_KONTROL = (function () {
     });
   }
 
-  function tekBasinaAc() {
+  // Kayıtlı kadronun kulübü seçili ligde değilse o ligde yeni oyun başlar.
+  function tekBasinaAc(secilenLig) {
     turKapat();
     ekranGoster("oyun");
     odaDurumu = false;
+    lig = secilenLig;
     const kayit = yukle(depo());
-    if (kayit && kulupBul(kayit.kulupId)) {
+    if (kayit && kulupHavuzu().some((k) => k.id === kayit.kulupId)) {
       try {
         durum = kayit;
         secili = null;
@@ -220,10 +231,11 @@ const KADRO_KONTROL = (function () {
     yeniOyunBaslat();
   }
 
-  // Oda turu: ayarlar = {durum, cekimHakki: sayı|null, sure: sn, hazirOlunca(durum), cark: bool, cikisUyarisi?}.
+  // Oda turu: ayarlar = {durum, lig, cekimHakki: sayı|null, sure: sn, hazirOlunca(durum), cark: bool, cikisUyarisi?}.
   async function turAc(ayarlar) {
     sayaciDurdur();
     durum = ayarlar.durum;
+    lig = ayarlar.lig;
     odaDurumu = true;
     secili = null;
     mod = {
@@ -234,7 +246,7 @@ const KADRO_KONTROL = (function () {
     if (ayarlar.cark) {
       mesgul = true;
       try {
-        await kulupCarkiOynat(KULUPLER, kulupBul(durum.kulupId), durum.dizilis);
+        await kulupCarkiOynat(kulupHavuzu(), kulupBul(durum.kulupId), durum.dizilis);
       } finally {
         mesgul = false;
       }
@@ -271,7 +283,7 @@ const KADRO_KONTROL = (function () {
   }
   KADRO_KONTROL.baslat({ menuyeDon: () => { MAC_MODU.cik(); menuyuAc(); } });
   menuBaslat({
-    tek: () => KADRO_KONTROL.tekBasinaAc(),
+    tek: () => KADRO_KONTROL.tekBasinaAc(seciliLig()),
     bot: () => MAC_MODU.basla("bot"),
     kur: () => MAC_MODU.basla("kur"),
     katil: (kod) => MAC_MODU.basla("katil", kod),

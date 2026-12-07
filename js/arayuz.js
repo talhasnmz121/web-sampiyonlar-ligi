@@ -58,21 +58,21 @@ function raflariCiz(durum, secili) {
 }
 
 // Oyuncu Çek butonunun durumu ve ipucu metni.
-function cekmeDurumu(durum) {
+function cekmeDurumu(durum, oyuncular) {
   if (durum.havuz.indexOf(null) < 0) return { acik: false, ipucu: "Havuz dolu: bir kartı yerleştir ya da bırak." };
   const tamam = ilk11TamamMi(durum);
   if (tamam && durum.yedekler.every(Boolean)) return { acik: false, ipucu: "Kadro tamam! Yeni oyun başlatabilirsin." };
   const gereken = tamam ? "" : [...new Set(ihtiyacMevkileri(durum))].join(", ");
   if (!tamam && !gereken) return { acik: false, ipucu: "Havuzdaki kartları sahaya yerleştir." };
-  if (adaylar(durum, OYUNCULAR).length === 0) {
+  if (adaylar(durum, oyuncular).length === 0) {
     return { acik: false, ipucu: `Uygun oyuncu kalmadı${gereken ? ` (${gereken} sınırı dolu: yedekten sahaya al ya da bırak)` : ""}.` };
   }
   if (!tamam) return { acik: true, ipucu: `İlk 11 için gereken: ${gereken}` };
   return { acik: true, ipucu: "İlk 11 tamam! Şimdi yedek kulübesini doldur." };
 }
 
-function butonlariCiz(durum, secili, mesgul) {
-  const cekme = cekmeDurumu(durum);
+function butonlariCiz(durum, secili, mesgul, oyuncular) {
+  const cekme = cekmeDurumu(durum, oyuncular);
   el("btn-cek").disabled = mesgul || !cekme.acik;
   el("btn-yeni").disabled = mesgul;
   el("btn-birak").disabled = mesgul || secili === null || !durum.havuz[secili];
@@ -81,11 +81,12 @@ function butonlariCiz(durum, secili, mesgul) {
     : cekme.ipucu;
 }
 
-function ciz(durum, secili, mesgul) {
+// oyuncular: kartların çekildiği havuz (seçili lig).
+function ciz(durum, secili, mesgul, oyuncular = OYUNCULAR) {
   ustPaneliCiz(durum);
   sahayiCiz(durum, secili);
   raflariCiz(durum, secili);
-  butonlariCiz(durum, secili, mesgul);
+  butonlariCiz(durum, secili, mesgul, oyuncular);
 }
 
 function mesajGoster(metin) {
