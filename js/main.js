@@ -48,8 +48,8 @@
     secili = null;
     durum = sonuc.durum;
     kaydet(durum, depo());
-    yenile();
     try {
+      yenile();
       await kartAcilisiOynat(sonuc.oyuncu, kulupBul(sonuc.oyuncu.kulupId));
     } finally {
       mesgul = false;
@@ -139,9 +139,13 @@
     olaylariBagla();
     const kayit = yukle(depo());
     if (kayit && kulupBul(kayit.kulupId)) {
-      durum = kayit;
-      yenile();
-      return;
+      try {
+        durum = kayit;
+        yenile();
+        return;
+      } catch (hata) {
+        console.warn("Kayıt çizilemedi, yeni oyun başlatılıyor:", hata);
+      }
     }
     yeniOyunBaslat();
   }

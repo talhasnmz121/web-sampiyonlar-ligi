@@ -32,6 +32,15 @@ function kaydet(durum, depo) {
   }
 }
 
+const GECERLI_MEVKILER = new Set(["KL", "SĞB", "STP", "SLB", "DOS", "OS", "OOS", "SĞK", "SLK", "SNT"]);
+
+// Kayıttaki her oyuncu kartı çizilebilir olmalı; yoksa kayıt yok sayılır.
+function oyuncuGecerliMi(o) {
+  return o === null || (typeof o === "object" && typeof o.id === "string" && GECERLI_MEVKILER.has(o.mevki)
+    && typeof o.ad === "string" && typeof o.kisaAd === "string"
+    && Number.isFinite(o.reyting) && Array.isArray(o.ozellikler));
+}
+
 function gecerliMi(d) {
   if (!d || d.surum !== DURUM_SURUMU || typeof d.kulupId !== "string") return false;
   const yuvalar = DURUM_BAG.DIZILISLER[d.dizilis];
@@ -39,7 +48,8 @@ function gecerliMi(d) {
   if (Object.keys(d.ilk11).length !== yuvalar.length || !yuvalar.every((y) => y.id in d.ilk11)) return false;
   return Array.isArray(d.yedekler) && d.yedekler.length === YEDEK_SAYISI
     && Array.isArray(d.havuz) && d.havuz.length === HAVUZ_SAYISI
-    && Number.isInteger(d.tohum) && Number.isInteger(d.cekilis);
+    && Number.isInteger(d.tohum) && Number.isInteger(d.cekilis)
+    && [...Object.values(d.ilk11), ...d.yedekler, ...d.havuz].every(oyuncuGecerliMi);
 }
 
 function yukle(depo) {
