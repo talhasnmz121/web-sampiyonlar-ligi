@@ -1,5 +1,5 @@
 "use strict";
-// Ana menü: profil, lig rozeti, mod seçimi ve yerel sıralama. Profil localStorage'da tutulur.
+// Ana menü: profil, lig rozeti, mod seçimi ve sıralama (genel, yoksa yerel). Profil localStorage'da tutulur.
 const ODA_KOD_DESENI = /^[ABCDEFGHJKMNPQRSTUVWXYZ]{5}$/;
 const LIG_ESIKLERI = [0, 400, 1000, 2000];
 
@@ -49,21 +49,33 @@ function profilCiz(profil) {
     </div>`;
 }
 
-function siralamaCiz(profil) {
-  const liste = el("siralama");
-  if (!profil) {
-    liste.innerHTML = "";
-    return;
-  }
-  const satirlar = siralama(profil);
-  liste.innerHTML = satirlar.map((s, i) => `
+function siralamaSatirlari(satirlar, bosMetin) {
+  return satirlar.map((s, i) => `
     <li class="siralama__satir${s.ben ? " siralama__satir--ben" : ""}">
       <span class="siralama__sira">${i + 1}</span>
       <span class="lig-nokta lig-nokta--${lig(s.kupa).sinif}"></span>
       <span class="siralama__ad">${kacis(s.ad)}${s.ben ? " <small>(sen)</small>" : ""}</span>
       <b class="siralama__kupa">${s.kupa}</b>
     </li>`).join("")
-    + (satirlar.length === 1 ? '<li class="siralama__bos">Oynadığın rakipler burada sıralanır.</li>' : "");
+    + (satirlar.length <= 1 ? `<li class="siralama__bos">${bosMetin}</li>` : "");
+}
+
+let siralamaIstegiNo = 0;
+
+// Önce yerel sıralama çizilir; genel sıralama gelirse onun yerine geçer.
+function siralamaCiz(profil) {
+  const no = ++siralamaIstegiNo;
+  el("siralama-baslik").textContent = "Sıralama";
+  if (!profil) {
+    el("siralama").innerHTML = "";
+    return;
+  }
+  el("siralama").innerHTML = siralamaSatirlari(siralama(profil), "Oynadığın rakipler burada sıralanır.");
+  genelSiralamaGuncelle(SKOR_AYARI, profil, menuDeposu()).then((satirlar) => {
+    if (!satirlar || no !== siralamaIstegiNo) return;
+    el("siralama-baslik").textContent = "Genel Sıralama";
+    el("siralama").innerHTML = siralamaSatirlari(satirlar, "Henüz başka oyuncu yok.");
+  });
 }
 
 function adFormunuGoster(goster) {
