@@ -158,7 +158,7 @@ const KADRO_KONTROL = (function () {
     sayaciDurdur();
     const rnd = rastgeleUret((durum.tohum ^ OTOMATIK_TOHUM_KARISTIRICI ^ durum.cekilis) >>> 0);
     const eksikti = !ilk11TamamMi(durum);
-    durum = otomatikDoldur(durum, OYUNCULAR, rnd);
+    durum = otomatikDoldur(durum, OYUNCULAR, rnd, { zayifCekim: mod.cekimHakki !== null });
     secili = null;
     mod = { ...mod, bekliyor: true };
     yenile();
@@ -177,7 +177,7 @@ const KADRO_KONTROL = (function () {
 
   function menuTikla() {
     if (mesgul) return;
-    if (mod && !window.confirm("Maçtan çıkarsan maçı kaybedersin. Menüye dönülsün mü?")) return;
+    if (mod && !window.confirm(mod.cikisUyarisi)) return;
     menuyeDon();
   }
 
@@ -220,13 +220,16 @@ const KADRO_KONTROL = (function () {
     yeniOyunBaslat();
   }
 
-  // Oda turu: ayarlar = {durum, cekimHakki: sayı|null, sure: sn, hazirOlunca(durum), cark: bool}.
+  // Oda turu: ayarlar = {durum, cekimHakki: sayı|null, sure: sn, hazirOlunca(durum), cark: bool, cikisUyarisi?}.
   async function turAc(ayarlar) {
     sayaciDurdur();
     durum = ayarlar.durum;
     odaDurumu = true;
     secili = null;
-    mod = { cekimHakki: ayarlar.cekimHakki, bitis: Infinity, hazirOlunca: ayarlar.hazirOlunca, bekliyor: false };
+    mod = {
+      cekimHakki: ayarlar.cekimHakki, bitis: Infinity, hazirOlunca: ayarlar.hazirOlunca, bekliyor: false,
+      cikisUyarisi: ayarlar.cikisUyarisi || "Maçtan çıkarsan maçı kaybedersin. Menüye dönülsün mü?",
+    };
     ekranGoster("oyun");
     if (ayarlar.cark) {
       mesgul = true;

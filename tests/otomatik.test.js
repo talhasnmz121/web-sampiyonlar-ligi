@@ -63,3 +63,33 @@ test("girdi durumu degismez", () => {
   assert.doesNotThrow(() => botGelistir(dolu, OYUNCU_HAVUZU, rastgeleUret(4), 3));
   assert.ok(Object.values(d.ilk11).every((o) => o === null));
 });
+
+// Tam 11 kurup bir yuvayı boşaltır: 2-3. tur açığını taklit eder.
+const CESITLI_HAVUZ = OYUNCU_HAVUZU.map((o, i) => ({ ...o, reyting: 60 + ((i * 7) % 35) }));
+
+function biriCikmisKadro(tohum, havuz = OYUNCU_HAVUZU) {
+  const tam = otomatikDoldur(yeniOyun(KULUP_LISTESI, tohum), havuz, rastgeleUret(tohum));
+  const yuva = Object.keys(tam.ilk11).find((id) => tam.ilk11[id].mevki !== "KL");
+  return { durum: { ...tam, ilk11: { ...tam.ilk11, [yuva]: null }, havuz: tam.havuz.map(() => null) }, yuva, cikan: tam.ilk11[yuva] };
+}
+
+test("zayifCekim: bos yuvaya once yedekteki uygun oyuncu gecer, cekim yapilmaz", () => {
+  const { durum, yuva, cikan } = biriCikmisKadro(12);
+  const sahip = new Set(Object.values(durum.ilk11).filter(Boolean).map((o) => o.id));
+  const yedek = OYUNCU_HAVUZU.find((o) => o.mevki === cikan.mevki && o.id !== cikan.id && !sahip.has(o.id));
+  const d = { ...durum, yedekler: [yedek, null, null, null, null, null] };
+  const sonuc = otomatikDoldur(d, OYUNCU_HAVUZU, rastgeleUret(1), { zayifCekim: true });
+  assert.equal(sonuc.ilk11[yuva].id, yedek.id);
+  assert.equal(sonuc.cekilis, d.cekilis);
+  assert.ok(gecerliKadroMu(sonuc));
+});
+
+test("zayifCekim: sahip kart yoksa en dusuk reytingli aday cekilir", () => {
+  for (let tohum = 13; tohum < 23; tohum++) {
+    const { durum, yuva, cikan } = biriCikmisKadro(tohum, CESITLI_HAVUZ);
+    const sonuc = otomatikDoldur(durum, CESITLI_HAVUZ, rastgeleUret(tohum), { zayifCekim: true });
+    const sahip = new Set(Object.values(durum.ilk11).filter(Boolean).map((o) => o.id));
+    const adaylar = CESITLI_HAVUZ.filter((o) => o.mevki === cikan.mevki && !sahip.has(o.id));
+    assert.equal(sonuc.ilk11[yuva].reyting, Math.min(...adaylar.map((o) => o.reyting)), `tohum ${tohum}`);
+  }
+});

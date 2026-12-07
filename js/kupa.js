@@ -82,6 +82,11 @@ function macIptal(profil, macId) {
   return { ...profil, kupa: profil.kupa + profil.bekleyenMac.dusen, bekleyenMac: null };
 }
 
+// Rakibin kupası maç sonunda aynı kuralla değişir (sıralamada güncel görünsün diye).
+function rakipKupaSonrasi(kupa, rakipKazandi) {
+  return rakipKazandi ? kupa + GALIBIYET_KUPASI : Math.max(0, kupa - MAGLUBIYET_KUPASI);
+}
+
 function bekleyeniKesinlestir(profil) {
   if (!profil.bekleyenMac) return profil;
   return { ...profil, maglubiyet: profil.maglubiyet + 1, bekleyenMac: null };
@@ -112,6 +117,6 @@ function siralama(profil) {
 if (typeof module !== "undefined") {
   module.exports = {
     PROFIL_ANAHTARI, GALIBIYET_KUPASI, MAGLUBIYET_KUPASI, adTemizle, yeniProfil, profilYukle, profilKaydet, lig,
-    macBasladi, macBitti, macIptal, bekleyeniKesinlestir, rakipGuncelle, siralama,
+    macBasladi, macBitti, macIptal, bekleyeniKesinlestir, rakipGuncelle, siralama, rakipKupaSonrasi,
   };
 }

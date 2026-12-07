@@ -135,3 +135,15 @@ test("olaylar dakikaya gore sirali ve goller skora esit", () => {
     assert.equal(s.guc.length, 2);
   }
 });
+
+test("kadroGecerliMi nesne prototipi adli dizilisi reddeder, cokmez", () => {
+  const msj = kadroMesaji(havuzDurumu(), 1);
+  const ilk11Ler = [{}, { a: msj.ilk11.kl }, { a: msj.ilk11.kl, b: msj.ilk11.snt }];
+  for (const dizilis of ["constructor", "__proto__", "toString", "hasOwnProperty", "valueOf"]) {
+    for (const ilk11 of ilk11Ler) {
+      const b = { ...msj, dizilis, ilk11 };
+      assert.doesNotThrow(() => kadroGecerliMi(b, OYUNCU_HAVUZU), dizilis);
+      assert.equal(kadroGecerliMi(b, OYUNCU_HAVUZU), false, dizilis);
+    }
+  }
+});

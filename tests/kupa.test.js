@@ -125,3 +125,10 @@ test("iptal edilen mac pesin kupayi geri verir", () => {
   const baska = macBasladi(profil(15), "m1");
   assert.deepEqual(macIptal(baska, "m2"), baska);
 });
+
+test("rakipKupaSonrasi kazanana +30, kaybedene -20 ve tabani 0", () => {
+  const { rakipKupaSonrasi } = require("../js/kupa.js");
+  assert.equal(rakipKupaSonrasi(100, true), 130);
+  assert.equal(rakipKupaSonrasi(100, false), 80);
+  assert.equal(rakipKupaSonrasi(5, false), 0);
+});

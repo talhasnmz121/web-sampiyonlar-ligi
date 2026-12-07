@@ -10,7 +10,7 @@ const MAC_MODU = (function () {
   const BILINMEYEN_KULUP = { id: "?", ad: "Bilinmeyen kulüp", logo: null };
   let oturum = 0;
   let imza = null;
-  let o = null; // {no, tur, oda, baglanti, bagli, sonAnahtar, gosterimde, macOncesiKupa}
+  let o = null; // {no, tur, oda, baglanti, bagli, sonAnahtar, gosterimde, macOncesiKupa, rakipKupa}
 
   const rastgeleTohum = () => Math.floor(Math.random() * TOHUM_USTU);
   const kupali = () => o.tur !== "bot";
@@ -36,6 +36,11 @@ const MAC_MODU = (function () {
     return yeni;
   }
 
+  // Rakibin kupası ilk merhabadan alınır, sonra her maçın sonucuyla güncellenir (rövanşlar dahil).
+  function rakipKupasi() {
+    return o.rakipKupa === null ? o.oda.rakip.kupa : o.rakipKupa;
+  }
+
   function adlar() {
     const ben = o.oda.ben.ad;
     const rakip = o.oda.rakip ? o.oda.rakip.ad : "Rakip";
@@ -46,10 +51,15 @@ const MAC_MODU = (function () {
     const oda = o.oda;
     if (!oda.rakip || oda.tur < 1) return;
     const i = benimIndeks(oda);
-    const kupaYazi = kupali() ? ` · ${oda.rakip.kupa} kupa` : "";
+    const kupaYazi = kupali() ? ` · ${rakipKupasi()} kupa` : "";
+    const kadroAsamasi = oda.asama === "kadro" || oda.asama === "kadroBekliyor";
+    const rakipHazir = Boolean(oda.kadrolar[oda.tur] && oda.kadrolar[oda.tur][1 - i]);
+    const hazirYazi = !kadroAsamasi ? ""
+      : `<span class="oda-cubugu__durum${rakipHazir ? " oda-cubugu__durum--hazir" : ""}">${
+        rakipHazir ? "Rakip hazır" : "Rakip kadro kuruyor…"}</span>`;
     el("oda-bilgi").innerHTML = `<b>Tur ${Math.min(oda.tur, TUR_SAYISI)}/${TUR_SAYISI}</b>
       <span class="oda-cubugu__skor">${oda.turSkor[i]} – ${oda.turSkor[1 - i]}</span>
-      <span>Rakip: <b>${kacis(oda.rakip.ad)}</b>${kupaYazi}</span>`;
+      <span>Rakip: <b>${kacis(oda.rakip.ad)}</b>${kupaYazi}</span>${hazirYazi}`;
   }
 
   // Olayı durum makinesinden geçirir, mesajları gönderir ve yeni aşamaya tepki verir.
@@ -74,6 +84,12 @@ const MAC_MODU = (function () {
     else if (oda.asama === "iptal") iptalGoster();
   }
 
+  function cikisUyarisi() {
+    return kupali()
+      ? "Maçtan çıkarsan maçı kaybedersin ve kupa kaybedersin. Menüye dönülsün mü?"
+      : "Bot maçını bırakıp menüye dönülsün mü?";
+  }
+
   function turBaslat() {
     const oda = o.oda;
     const no = o.no;
@@ -83,6 +99,7 @@ const MAC_MODU = (function () {
     if (oda.tur > 1) {
       KADRO_KONTROL.turAc({
         durum: KADRO_KONTROL.simdikiDurum(), cekimHakki: EK_TUR_CEKIMI, sure: EK_TUR_SURESI, cark: false, hazirOlunca,
+        cikisUyarisi: cikisUyarisi(),
       });
       mesajGoster(`Tur ${oda.tur}: ${EK_TUR_CEKIMI} ek çekim hakkın var.`);
       return;
@@ -90,10 +107,11 @@ const MAC_MODU = (function () {
     if (kupali()) {
       const once = profilAl();
       o.macOncesiKupa = once ? once.kupa : 0;
-      profilDegistir((p) => rakipGuncelle(macBasladi(p, macId()), oda.rakip.ad, oda.rakip.kupa, null));
+      profilDegistir((p) => rakipGuncelle(macBasladi(p, macId()), oda.rakip.ad, rakipKupasi(), null));
     }
     KADRO_KONTROL.turAc({
       durum: yeniOyun(KULUPLER, kuraTohumu(oda)), cekimHakki: null, sure: ILK_TUR_SURESI, cark: true, hazirOlunca,
+      cikisUyarisi: cikisUyarisi(),
     });
   }
 
@@ -127,8 +145,9 @@ const MAC_MODU = (function () {
     KADRO_KONTROL.turKapat();
     let profil = profilAl();
     if (kupali()) {
+      o.rakipKupa = rakipKupaSonrasi(rakipKupasi(), !kazandim);
       profil = profilDegistir((p) =>
-        rakipGuncelle(macBitti(p, macId(), kazandim), oda.rakip.ad, oda.rakip.kupa, kazandim ? "g" : "m"));
+        rakipGuncelle(macBitti(p, macId(), kazandim), oda.rakip.ad, o.rakipKupa, kazandim ? "g" : "m"));
     }
     const kurucuMu = oda.rol === "kurucu";
     const ekran = () => sonucGoster({
@@ -228,6 +247,7 @@ const MAC_MODU = (function () {
     const odaKodu = tur === "kur" ? odaKodUret(rastgeleUret(rastgeleTohum())) : kod;
     o = {
       no: oturum, tur, bagli: false, sonAnahtar: null, gosterimde: false, macOncesiKupa: profil.kupa, baglanti: null,
+      rakipKupa: null,
       oda: yeniOda(rol, { ad: profil.ad, kupa: profil.kupa, veri: veriImzasi() }, rastgeleTohum()),
     };
     el("oda-bilgi").textContent = "";

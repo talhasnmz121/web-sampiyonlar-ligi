@@ -2,7 +2,7 @@
 // Yalnızca kura.js kurallarını kullanır, bu yüzden sonuç her zaman geçerli bir kadrodur.
 const OTOMATIK_BAG = typeof module !== "undefined"
   ? { ...require("./kura.js"), ...require("./dizilis.js") }
-  : { oyuncuCek, yerlestir, birak, havuzaGonder, uygunYuvalar, ilk11TamamMi, ihtiyacMevkileri, DIZILISLER };
+  : { oyuncuCek, yerlestir, birak, havuzaGonder, uygunYuvalar, ilk11TamamMi, ihtiyacMevkileri, adaylar, DIZILISLER };
 
 const OTOMATIK_ADIM_SINIRI = 200;
 
@@ -36,14 +36,30 @@ function yedektenGetir(durum) {
   return sonuc.hata ? null : sonuc.durum;
 }
 
-function otomatikDoldur(durum, oyuncular, rnd) {
+// Zorunlu çekim cezalı olsun diye adaylardan en düşük reytingli seçilir.
+function enZayifAday(durum, oyuncular) {
+  const liste = OTOMATIK_BAG.adaylar(durum, oyuncular);
+  return liste.length ? [liste.reduce((a, b) => (b.reyting < a.reyting ? b : a))] : [];
+}
+
+// secenek.zayifCekim (oda 2-3. tur): önce yedekteki uygun kart sahaya gelir; çekim gerekirse en zayıf aday.
+// Böylece kart atıp "Hazır"a basmak çekim sınırını aşan bedava çekime dönüşmez.
+function otomatikDoldur(durum, oyuncular, rnd, secenek = {}) {
   let d = havuzuYerlestir(durum);
   for (let adim = 0; adim < OTOMATIK_ADIM_SINIRI && !OTOMATIK_BAG.ilk11TamamMi(d); adim++) {
     if (!d.havuz.includes(null)) {
       d = uymayaniBirak(d);
       continue;
     }
-    const cekim = OTOMATIK_BAG.oyuncuCek(d, oyuncular, rnd);
+    if (secenek.zayifCekim) {
+      const getirilen = yedektenGetir(d);
+      if (getirilen) {
+        d = havuzuYerlestir(getirilen);
+        continue;
+      }
+    }
+    const kaynak = secenek.zayifCekim ? enZayifAday(d, oyuncular) : oyuncular;
+    const cekim = OTOMATIK_BAG.oyuncuCek(d, kaynak, rnd);
     if (cekim.hata) {
       const getirilen = yedektenGetir(d);
       if (!getirilen) break;

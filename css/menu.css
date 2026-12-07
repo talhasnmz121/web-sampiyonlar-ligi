@@ -117,6 +117,12 @@
 .oda-cubugu__sayac { font-size: 24px; font-weight: 800; font-variant-numeric: tabular-nums; min-width: 64px; text-align: right; }
 .oda-cubugu__sayac--az { color: var(--kirmizi); animation: sayac-nabiz 1s ease-in-out infinite; }
 @keyframes sayac-nabiz { 50% { opacity: 0.45; } }
+.oda-cubugu__durum {
+  font-size: 12px; text-transform: uppercase; letter-spacing: 1px; padding: 3px 10px; border-radius: 99px;
+  background: #ffffff10; color: var(--soluk);
+}
+.oda-cubugu__durum--hazir { background: #57f2a222; color: var(--yesil-parlak); }
+.oda-cubugu__durum--hazir::before { content: "✓ "; }
 
 /* ---- Seçim / bekleme / sonuç ekranı ---- */
 .sahne:has(.secim) { cursor: default; }

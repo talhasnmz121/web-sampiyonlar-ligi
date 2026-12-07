@@ -165,6 +165,7 @@ function mesajAl(oda, m, oyuncular) {
 function kadroHazir(oda, olay, oyuncular) {
   if (oda.asama !== "kadro") return bos(oda);
   const kadro = { ...olay.kadro, tur: oda.tur };
+  if (!ODA_BAG.kadroGecerliMi(kadro, oyuncular)) return iptal(oda, "Kadron geçersiz olduğu için maç iptal edildi.");
   const saklanan = { ...kadroSakla(oda, oda.tur, benimIndeks(oda), kadro), asama: "kadroBekliyor" };
   const sonuc = turuOyna(saklanan, oyuncular);
   return { oda: sonuc.oda, gonder: [mesaj("kadro", { kadro }), ...sonuc.gonder] };

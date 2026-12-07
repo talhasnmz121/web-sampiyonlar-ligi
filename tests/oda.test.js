@@ -255,3 +255,14 @@ test("oyun verisi farkliysa iptal", () => {
   assert.equal(oda.asama, "iptal");
   assert.match(oda.sebep, /veri/i);
 });
+
+test("kendi kadrom gecersizse gonderilmez, mac iptal edilir", () => {
+  const e = eslesme();
+  baglan(e);
+  const msj = kadroMesaji(kadroKur(e.taraflar[0].oda, null), 1);
+  const bozuk = { ...msj, ilk11: { ...msj.ilk11, kl: null } };
+  const { oda, gonder } = odaGecis(e.taraflar[0].oda, { tip: "kadroHazir", kadro: bozuk }, OYUNCU_HAVUZU);
+  assert.equal(oda.asama, "iptal");
+  assert.ok(gonder.every((m) => m.tip !== "kadro"));
+  assert.ok(gonder.some((m) => m.tip === "iptal"));
+});

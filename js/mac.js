@@ -59,9 +59,15 @@ function kadroKur(msj, oyuncular) {
   return { kulupId: msj.kulupId, dizilis: msj.dizilis, ilk11, yedekler };
 }
 
+// Ağdan gelen ad "constructor" gibi bir prototip anahtarı olabilir; yalnız tanımlı dizilişler sayılır.
+function dizilisYuvalariGuvenli(dizilis) {
+  return typeof dizilis === "string" && Object.prototype.hasOwnProperty.call(MAC_BAG.DIZILISLER, dizilis)
+    ? MAC_BAG.DIZILISLER[dizilis] : null;
+}
+
 function kadroGecerliMi(msj, oyuncular) {
   if (!msj || typeof msj !== "object" || typeof msj.kulupId !== "string") return false;
-  const yuvalar = MAC_BAG.DIZILISLER[msj.dizilis];
+  const yuvalar = dizilisYuvalariGuvenli(msj.dizilis);
   if (!yuvalar || !msj.ilk11 || typeof msj.ilk11 !== "object") return false;
   if (!Array.isArray(msj.yedekler) || msj.yedekler.length !== MAC_YEDEK_SAYISI) return false;
   if (Object.keys(msj.ilk11).length !== yuvalar.length) return false;
