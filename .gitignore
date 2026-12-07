@@ -1,2 +1,4 @@
 .superpowers/
 __pycache__/
+tools/.onbellek/
+.claude/
