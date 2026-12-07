@@ -258,3 +258,10 @@ def ozellik_uret(anahtar, mevki, reyting):
 
 def fifa_iso2(kod):
     return FIFA_ISO2.get((kod or "").upper())
+
+
+def sayfa_var_mi(sayfa):
+    """API sayfası kullanılabilir mi? Commons'taki dosyalar yerelde 'missing' ama 'known' gelir."""
+    if not sayfa:
+        return False
+    return not sayfa.get("missing") or bool(sayfa.get("known") or sayfa.get("imageinfo"))

@@ -1,6 +1,7 @@
 /* Oyuncu kartı: tüm ölçüler --k (kart genişliği) ile orantılı, bu yüzden yazılar taşmaz. */
+:root { --k: 100px; } /* varsayılan; saha ve raflar kendi --k değerini miras verir */
+
 .kart {
-  --k: 100px;
   --zemin-1: #f6d77a; --zemin-2: #b8862b; --kenar: #fff3c4; --yazi-kart: #2b1d00; --cizgi-kart: #2b1d0040;
   width: var(--k);
   height: calc(var(--k) * 1.42);

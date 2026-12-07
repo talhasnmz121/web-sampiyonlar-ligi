@@ -109,7 +109,8 @@ button { font-family: inherit; }
   .ust { grid-template-columns: 1fr; padding: 10px 12px; gap: 10px; }
   .ust__butonlar .buton { flex: 1; }
   .ust__bilgi .rozet { flex: 1; }
-  .oyun { grid-template-columns: 1fr; padding: 10px; }
+  .oyun { grid-template-columns: minmax(0, 1fr); padding: 10px; }
+  .panel { min-width: 0; }
   .raf { grid-template-columns: repeat(6, max-content); overflow-x: auto; justify-content: start; padding-bottom: 6px; --k: 76px; }
   .raf--havuz { --k: 84px; }
 }

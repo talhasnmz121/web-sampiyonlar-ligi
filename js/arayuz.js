@@ -62,11 +62,12 @@ function cekmeDurumu(durum) {
   if (durum.havuz.indexOf(null) < 0) return { acik: false, ipucu: "Havuz dolu: bir kartı yerleştir ya da bırak." };
   const tamam = ilk11TamamMi(durum);
   if (tamam && durum.yedekler.every(Boolean)) return { acik: false, ipucu: "Kadro tamam! Yeni oyun başlatabilirsin." };
-  if (adaylar(durum, OYUNCULAR).length === 0) return { acik: false, ipucu: "Uygun oyuncu kalmadı." };
-  if (!tamam) {
-    const gereken = [...new Set(ihtiyacMevkileri(durum))].join(", ");
-    return { acik: true, ipucu: gereken ? `İlk 11 için gereken: ${gereken}` : "Havuzdaki kartları sahaya yerleştir." };
+  const gereken = tamam ? "" : [...new Set(ihtiyacMevkileri(durum))].join(", ");
+  if (!tamam && !gereken) return { acik: false, ipucu: "Havuzdaki kartları sahaya yerleştir." };
+  if (adaylar(durum, OYUNCULAR).length === 0) {
+    return { acik: false, ipucu: `Uygun oyuncu kalmadı${gereken ? ` (${gereken} sınırı dolu: yedekten sahaya al ya da bırak)` : ""}.` };
   }
+  if (!tamam) return { acik: true, ipucu: `İlk 11 için gereken: ${gereken}` };
   return { acik: true, ipucu: "İlk 11 tamam! Şimdi yedek kulübesini doldur." };
 }
 

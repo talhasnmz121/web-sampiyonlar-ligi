@@ -18,7 +18,7 @@ const KULUPLER = [
   "ulke": "GER",
   "katsayi": 147.5,
   "guc": 86,
-  "logo": null,
+  "logo": "assets/logo/bayern-munich.png",
   "hoca": {
    "ad": "Vincent Kompany",
    "foto": "assets/hoca/bayern-munich.jpg"
@@ -54,7 +54,7 @@ const KULUPLER = [
   "ulke": "ITA",
   "katsayi": 127.0,
   "guc": 83,
-  "logo": null,
+  "logo": "assets/logo/inter-milan.png",
   "hoca": {
    "ad": "Cristian Chivu",
    "foto": "assets/hoca/inter-milan.jpg"
@@ -114,7 +114,7 @@ const KULUPLER = [
   "ulke": "GER",
   "katsayi": 100.75,
   "guc": 80,
-  "logo": null,
+  "logo": "assets/logo/borussia-dortmund.png",
   "hoca": {
    "ad": "Niko Kovač",
    "foto": "assets/hoca/borussia-dortmund.jpg"
@@ -222,7 +222,7 @@ const KULUPLER = [
   "ulke": "NED",
   "katsayi": 71.0,
   "guc": 76,
-  "logo": null,
+  "logo": "assets/logo/feyenoord.png",
   "hoca": {
    "ad": "Giovanni van Bronckhorst",
    "foto": "assets/hoca/feyenoord.jpg"
@@ -258,7 +258,7 @@ const KULUPLER = [
   "ulke": "ITA",
   "katsayi": 63.0,
   "guc": 75,
-  "logo": null,
+  "logo": "assets/logo/napoli.png",
   "hoca": {
    "ad": "Massimiliano Allegri",
    "foto": "assets/hoca/napoli.jpg"
@@ -318,7 +318,7 @@ const KULUPLER = [
   "ulke": "TUR",
   "katsayi": 53.5,
   "guc": 74,
-  "logo": null,
+  "logo": "assets/logo/galatasaray.png",
   "hoca": {
    "ad": "Okan Buruk",
    "foto": "assets/hoca/galatasaray.jpg"
@@ -330,7 +330,7 @@ const KULUPLER = [
   "ulke": "CZE",
   "katsayi": 44.0,
   "guc": 73,
-  "logo": null,
+  "logo": "assets/logo/slavia-prague.png",
   "hoca": {
    "ad": "Jindřich Trpišovský",
    "foto": "assets/hoca/slavia-prague.jpg"
@@ -342,7 +342,7 @@ const KULUPLER = [
   "ulke": "SVK",
   "katsayi": 36.0,
   "guc": 72,
-  "logo": null,
+  "logo": "assets/logo/slovan-bratislava.png",
   "hoca": {
    "ad": "Yaya Touré",
    "foto": "assets/hoca/slovan-bratislava.jpg"
@@ -354,7 +354,7 @@ const KULUPLER = [
   "ulke": "GER",
   "katsayi": 27.5,
   "guc": 71,
-  "logo": null,
+  "logo": "assets/logo/vfb-stuttgart.png",
   "hoca": {
    "ad": "Sebastian Hoeneß",
    "foto": "assets/hoca/vfb-stuttgart.jpg"
@@ -378,7 +378,7 @@ const KULUPLER = [
   "ulke": "AUT",
   "katsayi": 21.0,
   "guc": 70,
-  "logo": null,
+  "logo": "assets/logo/lask.png",
   "hoca": {
    "ad": "Dietmar Kühbauer",
    "foto": "assets/hoca/lask.jpg"
@@ -390,7 +390,7 @@ const KULUPLER = [
   "ulke": "ITA",
   "katsayi": 19.989,
   "guc": 70,
-  "logo": null,
+  "logo": "assets/logo/como.png",
   "hoca": {
    "ad": "Cesc Fàbregas",
    "foto": "assets/hoca/como.jpg"

@@ -19,6 +19,7 @@ from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ayristir import (  # noqa: E402
     _isim_ve_sayfa,
+    sayfa_var_mi,
     bilgi_kutusu_alani,
     fifa_iso2,
     kadro_ayikla,
@@ -109,7 +110,7 @@ def sayfalar(basliklar, prop, ek=None):
             hedef = baslik
             for _ in range(3):
                 hedef = esle.get(hedef, hedef)
-            if hedef in veri["pages"] and not veri["pages"][hedef].get("missing"):
+            if sayfa_var_mi(veri["pages"].get(hedef)):
                 sonuc[baslik] = veri["pages"][hedef]
     return sonuc
 

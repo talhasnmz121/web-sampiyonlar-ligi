@@ -144,3 +144,18 @@ class BayrakTesti(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SayfaVarTesti(unittest.TestCase):
+    def test_commons_dosyasi_var_sayilir(self):
+        from ayristir import sayfa_var_mi
+        self.assertTrue(sayfa_var_mi({"missing": True, "known": True, "imageinfo": [{"thumburl": "x"}]}))
+
+    def test_gercekten_eksik_sayfa_yok_sayilir(self):
+        from ayristir import sayfa_var_mi
+        self.assertFalse(sayfa_var_mi({"missing": True}))
+        self.assertFalse(sayfa_var_mi(None))
+
+    def test_normal_sayfa_var(self):
+        from ayristir import sayfa_var_mi
+        self.assertTrue(sayfa_var_mi({"title": "A"}))

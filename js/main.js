@@ -28,8 +28,8 @@
     secili = null;
     durum = yeniOyun(KULUPLER, Math.floor(Math.random() * 2 ** 31));
     kaydet(durum, depo());
-    yenile();
     try {
+      // Ekran çark bitince çizilir; yoksa üst panel kulübü önceden gösterir.
       await kulupCarkiOynat(KULUPLER, kulupBul(durum.kulupId), durum.dizilis);
     } finally {
       mesgul = false;
