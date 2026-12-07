@@ -10,6 +10,7 @@ const ODA_HARFLERI = "ABCDEFGHJKMNPQRSTUVWXYZ";
 const ODA_KOD_UZUNLUGU = 5;
 const KAZANMA_TURU = 2;
 const RAKIP_AD_UZUNLUGU = 20;
+const SEBEP_UZUNLUGU = 120;
 const MAC_ASAMALARI = new Set(["kadro", "kadroBekliyor", "mac"]);
 
 function odaKodUret(rnd) {
@@ -20,6 +21,7 @@ function yeniOda(rol, ben, tohum) {
   return {
     rol, asama: "bekliyor", odaTohumu: tohum >>> 0, macNo: 0, tur: 0, turSkor: [0, 0],
     ben, rakip: null, kadrolar: {}, sonuclar: [], bekleyenSonuclar: {}, kazanan: null, sebep: null,
+    rakipGorduMac: 0,
   };
 }
 
@@ -43,8 +45,15 @@ function bos(oda) {
   return { oda, gonder: [] };
 }
 
-function iptal(oda, sebep) {
-  return { oda: { ...oda, asama: "iptal", sebep }, gonder: [] };
+// İptal karşı tarafa da bildirilir; böylece iki taraf da peşin kupasını geri alır.
+function iptal(oda, sebep, bildir = true) {
+  return { oda: { ...oda, asama: "iptal", sebep }, gonder: bildir ? [mesaj("iptal", { sebep })] : [] };
+}
+
+function iptalAl(oda, m) {
+  if (!MAC_ASAMALARI.has(oda.asama)) return bos(oda);
+  const sebep = String(m.sebep == null ? "" : m.sebep).slice(0, SEBEP_UZUNLUGU);
+  return iptal(oda, `Rakip maçı iptal etti. ${sebep}`.trim(), false);
 }
 
 function yeniMac(oda, odaTohumu, macNo) {
@@ -99,6 +108,9 @@ function kadroSakla(oda, tur, indeks, kadro) {
 
 function merhabaAl(oda, m) {
   if (m.surum !== PROTOKOL_SURUMU) return iptal(oda, "Oyun sürümleri farklı: iki taraf da sayfayı yenilesin.");
+  if (oda.ben.veri && m.veri && m.veri !== oda.ben.veri) {
+    return iptal(oda, "Oyun verileri farklı: iki taraf da sayfayı yenilesin.");
+  }
   const yeni = { ...oda, rakip: rakipBilgisi(m) };
   if (oda.rol !== "kurucu" || oda.asama !== "bekliyor") return bos(yeni);
   const basladi = yeniMac(yeni, oda.odaTohumu, 1);
@@ -130,7 +142,9 @@ function koptu(oda) {
   return bos(oda);
 }
 
+// Yeni maç yalnızca beklerken ya da önceki maç (sonucu işlenmiş olarak) bittiyse başlar.
 function baslaAl(oda, m) {
+  if (oda.asama !== "bekliyor" && oda.asama !== "bitti") return bos(oda);
   if (oda.rol !== "katilan" || !Number.isInteger(m.tohum) || !Number.isInteger(m.macNo)) return bos(oda);
   return bos(yeniMac(oda, m.tohum, m.macNo));
 }
@@ -143,6 +157,8 @@ function mesajAl(oda, m, oyuncular) {
   if (m.tip === "kadro") return kadroAl(oda, m, oyuncular);
   if (m.tip === "sonuc") return sonucAl(oda, m);
   if (m.tip === "ayril") return koptu(oda);
+  if (m.tip === "iptal") return iptalAl(oda, m);
+  if (m.tip === "goruldu") return gorulduAl(oda, m);
   return bos(oda);
 }
 
@@ -154,21 +170,34 @@ function kadroHazir(oda, olay, oyuncular) {
   return { oda: sonuc.oda, gonder: [mesaj("kadro", { kadro }), ...sonuc.gonder] };
 }
 
+function gorulduAl(oda, m) {
+  if (oda.rol !== "kurucu" || !Number.isInteger(m.macNo)) return bos(oda);
+  return bos({ ...oda, rakipGorduMac: m.macNo });
+}
+
+// Katılan son maçı izleyince kurucuya haber verir; kurucu rövanşı ancak bundan sonra başlatır.
 function macGosterildi(oda) {
   if (oda.asama !== "mac") return bos(oda);
   const kazanan = oda.turSkor.findIndex((s) => s >= KAZANMA_TURU);
-  if (kazanan >= 0) return bos({ ...oda, asama: "bitti", kazanan });
+  if (kazanan >= 0) {
+    const gonder = oda.rol === "katilan" ? [mesaj("goruldu", { macNo: oda.macNo })] : [];
+    return { oda: { ...oda, asama: "bitti", kazanan }, gonder };
+  }
   return bos({ ...oda, asama: "kadro", tur: oda.tur + 1 });
 }
 
 function tekrar(oda, olay) {
-  if (oda.rol !== "kurucu" || oda.asama !== "bitti") return bos(oda);
+  if (oda.rol !== "kurucu" || oda.asama !== "bitti" || oda.rakipGorduMac !== oda.macNo) return bos(oda);
   const yeni = yeniMac(oda, olay.tohum, oda.macNo + 1);
   return { oda: yeni, gonder: [mesaj("basla", { tohum: yeni.odaTohumu, macNo: yeni.macNo })] };
 }
 
+function tekrarHazirMi(oda) {
+  return oda.rol === "kurucu" && oda.asama === "bitti" && oda.rakipGorduMac === oda.macNo;
+}
+
 function odaGecis(oda, olay, oyuncular) {
-  if (olay.tip === "baglandi") return { oda, gonder: [mesaj("merhaba", { ad: oda.ben.ad, kupa: oda.ben.kupa })] };
+  if (olay.tip === "baglandi") return { oda, gonder: [mesaj("merhaba", { ad: oda.ben.ad, kupa: oda.ben.kupa, veri: oda.ben.veri })] };
   if (olay.tip === "mesaj") return mesajAl(oda, olay.mesaj, oyuncular);
   if (olay.tip === "kadroHazir") return kadroHazir(oda, olay, oyuncular);
   if (olay.tip === "macGosterildi") return macGosterildi(oda);
@@ -178,5 +207,5 @@ function odaGecis(oda, olay, oyuncular) {
 }
 
 if (typeof module !== "undefined") {
-  module.exports = { PROTOKOL_SURUMU, odaKodUret, yeniOda, benimIndeks, kuraTohumu, odaGecis };
+  module.exports = { PROTOKOL_SURUMU, odaKodUret, yeniOda, benimIndeks, kuraTohumu, odaGecis, tekrarHazirMi };
 }

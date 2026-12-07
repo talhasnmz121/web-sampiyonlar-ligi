@@ -192,3 +192,66 @@ test("rakip sonraki tur kadrosunu ben maci izlerken gonderirse kaybolmaz", () =>
   assert.equal(e.taraflar[0].oda.sonuclar.length, 2);
   assert.deepEqual(e.taraflar[0].oda.sonuclar, e.taraflar[1].oda.sonuclar);
 });
+
+// Son turu yalnız kurucu izler; katılan hâlâ maç ekranındadır.
+function sonTuraKadarOyna(e) {
+  const durumlar = [null, null];
+  for (let adim = 0; adim < 3; adim++) {
+    for (const i of [0, 1]) {
+      durumlar[i] = kadroKur(e.taraflar[i].oda, durumlar[i]);
+      e.isle(i, { tip: "kadroHazir", kadro: kadroMesaji(durumlar[i], e.taraflar[i].oda.tur) });
+    }
+    e.pompala();
+    e.isle(0, { tip: "macGosterildi" });
+    if (e.taraflar[0].oda.asama === "bitti") return;
+    e.isle(1, { tip: "macGosterildi" });
+    e.pompala();
+  }
+}
+
+test("katilan son maci izlerken rovans baslamaz, izleyince baslar", () => {
+  const e = eslesme(33);
+  baglan(e);
+  sonTuraKadarOyna(e);
+  assert.equal(e.taraflar[0].oda.asama, "bitti");
+  assert.equal(e.taraflar[1].oda.asama, "mac");
+  e.isle(0, { tip: "tekrar", tohum: 5 });
+  e.pompala();
+  assert.equal(e.taraflar[0].oda.asama, "bitti");
+  assert.equal(e.taraflar[1].oda.asama, "mac");
+  assert.equal(e.taraflar[1].oda.macNo, 1);
+  e.isle(1, { tip: "macGosterildi" });
+  e.pompala();
+  assert.equal(e.taraflar[1].oda.asama, "bitti");
+  e.isle(0, { tip: "tekrar", tohum: 5 });
+  e.pompala();
+  for (const t of e.taraflar) assert.equal(t.oda.macNo, 2);
+});
+
+test("basla mesaji mac sirasinda gelirse yok sayilir", () => {
+  const e = eslesme(34);
+  baglan(e);
+  sonTuraKadarOyna(e);
+  const once = e.taraflar[1].oda;
+  const basla = { tip: "mesaj", mesaj: { tip: "basla", surum: PROTOKOL_SURUMU, tohum: 9, macNo: 2 } };
+  assert.equal(odaGecis(once, basla, OYUNCU_HAVUZU).oda.asama, "mac");
+});
+
+test("iptal karsi tarafa bildirilir", () => {
+  const e = eslesme();
+  baglan(e);
+  const msj = kadroMesaji(kadroKur(e.taraflar[1].oda, null), 1);
+  const bozuk = { ...msj, ilk11: { ...msj.ilk11, kl: "YOK" } };
+  e.isle(0, { tip: "mesaj", mesaj: { tip: "kadro", surum: PROTOKOL_SURUMU, kadro: bozuk } });
+  e.pompala();
+  assert.equal(e.taraflar[1].oda.asama, "iptal");
+  assert.match(e.taraflar[1].oda.sebep, /rakip/i);
+});
+
+test("oyun verisi farkliysa iptal", () => {
+  const a = yeniOda("kurucu", { ad: "Ali", kupa: 0, veri: "aaa" }, 5);
+  const mesaj = { tip: "merhaba", surum: PROTOKOL_SURUMU, ad: "X", kupa: 0, veri: "bbb" };
+  const { oda } = odaGecis(a, { tip: "mesaj", mesaj }, OYUNCU_HAVUZU);
+  assert.equal(oda.asama, "iptal");
+  assert.match(oda.sebep, /veri/i);
+});

@@ -95,7 +95,9 @@ function agOdayaKatil(kod, olaylar) {
   let kanal = null;
   let acildi = false;
   const zamanAsimi = setTimeout(() => {
-    if (!acildi) olaylar.hata("Odaya bağlanılamadı: kodu ve internetini kontrol et.");
+    if (acildi) return;
+    peer.destroy(); // geç açılan bağlantı iptal edilmiş odada maç başlatmasın
+    olaylar.hata("Odaya bağlanılamadı: kodu ve internetini kontrol et.");
   }, AG_BAGLANTI_SURESI);
   peer.on("open", () => {
     kanal = peer.connect(AG_ONEK + kod, { reliable: true, serialization: "json" });

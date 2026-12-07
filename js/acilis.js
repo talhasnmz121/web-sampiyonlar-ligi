@@ -92,9 +92,10 @@ async function kulupCarkiOynat(kulupler, secilen, dizilis) {
   seritEl.style.transform = `translateX(${-hedef}px)`;
   await z.bekle(CARK_SURESI + 150);
   z.birak();
-  sahne.querySelector(".cark").classList.add("cark--bitti");
+  const kok = sahne.querySelector(".cark");
+  kok.classList.add("cark--bitti");
   await tiklamaYaDaSure(sahne, CARK_SONUC_SURESI);
-  sahneyiKapat();
+  if (sahne.contains(kok)) sahneyiKapat(); // sahne bu arada başka ekrana geçtiyse ona dokunma
 }
 
 async function kartAcilisiOynat(oyuncu, kulup) {
@@ -130,5 +131,5 @@ async function kartAcilisiOynat(oyuncu, kulup) {
   z.birak();
   kok.classList.add("acilis--bitti");
   await tiklamaYaDaSure(sahne, ACILIS_SURELERI.son);
-  sahneyiKapat();
+  if (sahne.contains(kok)) sahneyiKapat(); // sahne bu arada başka ekrana geçtiyse ona dokunma
 }

@@ -7,13 +7,26 @@ const MAC_MODU = (function () {
   const EK_TUR_CEKIMI = 3;
   const TUR_SAYISI = 3;
   const TOHUM_USTU = 2 ** 31;
+  const BILINMEYEN_KULUP = { id: "?", ad: "Bilinmeyen kulüp", logo: null };
   let oturum = 0;
+  let imza = null;
   let o = null; // {no, tur, oda, baglanti, bagli, sonAnahtar, gosterimde, macOncesiKupa}
 
   const rastgeleTohum = () => Math.floor(Math.random() * TOHUM_USTU);
   const kupali = () => o.tur !== "bot";
   const macId = () => `${o.oda.odaTohumu}-${o.oda.macNo}`;
   const gecerliMi = (no) => o !== null && o.no === no;
+
+  // İki tarafın oyuncu/kulüp verisi aynı olmalı; yoksa aynı kadro farklı sonuç verir.
+  function veriImzasi() {
+    if (imza) return imza;
+    let h = 2166136261;
+    for (const id of [...KULUPLER.map((k) => k.id), ...OYUNCULAR.map((p) => p.id)]) {
+      for (const c of String(id)) h = Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0;
+    }
+    imza = `${OYUNCULAR.length}-${h.toString(36)}`;
+    return imza;
+  }
 
   function profilDegistir(degistir) {
     const profil = profilAl();
@@ -92,11 +105,15 @@ const MAC_MODU = (function () {
     try {
       await macOynat({
         sonuc: oda.sonuclar[oda.sonuclar.length - 1],
-        kulupler: [kulupBul(cift[0].kulupId), kulupBul(cift[1].kulupId)],
+        kulupler: cift.map((k) => kulupBul(k.kulupId) || BILINMEYEN_KULUP),
         adlar: adlar(),
         tur: oda.tur,
         benimIndeks: benimIndeks(oda),
       });
+    } catch (hata) {
+      // Ekran çizilemese de oda ilerlemeli; yoksa iki taraf da takılı kalır.
+      console.warn("Maç ekranı gösterilemedi:", hata);
+      sahneyiKapat();
     } finally {
       if (gecerliMi(no)) o.gosterimde = false;
     }
@@ -114,7 +131,7 @@ const MAC_MODU = (function () {
         rakipGuncelle(macBitti(p, macId(), kazandim), oda.rakip.ad, oda.rakip.kupa, kazandim ? "g" : "m"));
     }
     const kurucuMu = oda.rol === "kurucu";
-    const secim = await sonucGoster({
+    const ekran = () => sonucGoster({
       kazandim,
       turSkor: oda.turSkor,
       benimIndeks: benimIndeks(oda),
@@ -125,6 +142,12 @@ const MAC_MODU = (function () {
       tekrarVar: o.bagli && kurucuMu,
       not: o.bagli && !kurucuMu ? "Oda kurucusu rövanş başlatırsa maç kendiliğinden açılır." : "",
     });
+    let secim = await ekran();
+    // Rakip son maçı hâlâ izliyorsa rövanş bekletilir.
+    while (gecerliMi(no) && secim === "tekrar" && o.bagli && !tekrarHazirMi(o.oda)) {
+      mesajGoster("Rakip son maçı izliyor, birazdan yeniden dene.");
+      secim = await ekran();
+    }
     if (!gecerliMi(no)) return;
     if (secim === "tekrar" && o.bagli) {
       gecis({ tip: "tekrar", tohum: rastgeleTohum() });
@@ -205,7 +228,7 @@ const MAC_MODU = (function () {
     const odaKodu = tur === "kur" ? odaKodUret(rastgeleUret(rastgeleTohum())) : kod;
     o = {
       no: oturum, tur, bagli: false, sonAnahtar: null, gosterimde: false, macOncesiKupa: profil.kupa, baglanti: null,
-      oda: yeniOda(rol, { ad: profil.ad, kupa: profil.kupa }, rastgeleTohum()),
+      oda: yeniOda(rol, { ad: profil.ad, kupa: profil.kupa, veri: veriImzasi() }, rastgeleTohum()),
     };
     el("oda-bilgi").textContent = "";
     if (tur !== "bot") beklemeGoster(tur, odaKodu);

@@ -8,6 +8,7 @@ const KADRO_KONTROL = (function () {
   let secili = null;
   let mesgul = false;
   let mod = null; // null = tek başına; {cekimHakki, bitis, hazirOlunca, bekliyor}
+  let odaDurumu = false; // ekrandaki kadro bir oda maçına aitse tek başına kaydına yazılmaz
   let sayac = null;
   let menuyeDon = () => {};
 
@@ -44,7 +45,7 @@ const KADRO_KONTROL = (function () {
 
   function guncelle(yeni) {
     durum = yeni;
-    if (!mod) kaydet(durum, depo());
+    if (!odaDurumu) kaydet(durum, depo());
     yenile();
   }
 
@@ -60,6 +61,7 @@ const KADRO_KONTROL = (function () {
   async function yeniOyunBaslat() {
     mesgul = true;
     secili = null;
+    odaDurumu = false;
     durum = yeniOyun(KULUPLER, Math.floor(Math.random() * 2 ** 31));
     kaydet(durum, depo());
     try {
@@ -86,7 +88,7 @@ const KADRO_KONTROL = (function () {
     secili = null;
     durum = sonuc.durum;
     if (mod && mod.cekimHakki !== null) mod = { ...mod, cekimHakki: mod.cekimHakki - 1 };
-    if (!mod) kaydet(durum, depo());
+    if (!odaDurumu) kaydet(durum, depo());
     try {
       yenile();
       await kartAcilisiOynat(sonuc.oyuncu, kulupBul(sonuc.oyuncu.kulupId));
@@ -203,6 +205,7 @@ const KADRO_KONTROL = (function () {
   function tekBasinaAc() {
     turKapat();
     ekranGoster("oyun");
+    odaDurumu = false;
     const kayit = yukle(depo());
     if (kayit && kulupBul(kayit.kulupId)) {
       try {
@@ -221,6 +224,7 @@ const KADRO_KONTROL = (function () {
   async function turAc(ayarlar) {
     sayaciDurdur();
     durum = ayarlar.durum;
+    odaDurumu = true;
     secili = null;
     mod = { cekimHakki: ayarlar.cekimHakki, bitis: Infinity, hazirOlunca: ayarlar.hazirOlunca, bekliyor: false };
     ekranGoster("oyun");
