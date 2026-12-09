@@ -173,7 +173,7 @@ def _bolumler(wikitext):
 
 def _oyunculari_oku(metin):
     kadro = []
-    for ic in _sablonlari_bul(metin, r"fs player"):
+    for ic in _sablonlari_bul(metin, r"(?:fs|football squad) player"):
         p = _parametreler(ic)
         ad, sayfa = _isim_ve_sayfa(p.get("name", ""))
         if not ad:
@@ -265,3 +265,34 @@ def sayfa_var_mi(sayfa):
     if not sayfa:
         return False
     return not sayfa.get("missing") or bool(sayfa.get("known") or sayfa.get("imageinfo"))
+
+
+TABLO_TAKIMI = re.compile(r"\|\s*name_(\w+)\s*=\s*\[\[([^\]|]+)(?:\|([^\]]+))?\]\]")
+TABLO_SIRASI = re.compile(r"\|\s*team_order\s*=\s*([^\n|]+)")
+TABLO_SABLONU = re.compile(r"\{\{\s*(\d{4}[–-]\d{2}\s+[^{}|]*?\btable)\s*\}\}")
+
+
+def lig_tablosu_ayikla(wikitext):
+    """Sports table modülünden takımlar (kod, sayfa, ad) ve varsa sıralama (kod listesi)."""
+    temiz = YORUM.sub("", wikitext)
+    takimlar = [
+        {"kod": kod, "sayfa": sayfa.strip(), "ad": (ad or sayfa).strip()}
+        for kod, sayfa, ad in TABLO_TAKIMI.findall(temiz)
+    ]
+    sira = TABLO_SIRASI.search(temiz)
+    return {"takimlar": takimlar, "sira": [k.strip() for k in sira.group(1).split(",") if k.strip()] if sira else []}
+
+
+def tablo_sablonu(wikitext):
+    """Tablo ayrı bir şablondaysa ({{2025–26 La Liga table}}) şablonun sayfa adı."""
+    if TABLO_TAKIMI.search(wikitext):
+        return None
+    bulunan = TABLO_SABLONU.search(wikitext)
+    return "Template:" + bulunan.group(1).strip() if bulunan else None
+
+
+def lig_gucu(sira, toplam, ust, alt):
+    """Ligde sıra 0 en güçlü: üst sınırdan alt sınıra doğrusal iner."""
+    if toplam <= 1:
+        return ust
+    return round(ust - _kirp(sira / (toplam - 1), 0.0, 1.0) * (ust - alt))

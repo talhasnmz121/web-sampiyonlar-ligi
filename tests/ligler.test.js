@@ -8,13 +8,13 @@ const { EN_DUSUK_REYTING, MEVKI_LIMITI } = require("../js/kura.js");
 
 const kulupler = [
   { id: "liv", ulke: "ENG" }, { id: "ars", ulke: "ENG" }, { id: "fb", ulke: "TUR" },
-  { id: "psg", ulke: "FRA" }, { id: "bvb", ulke: "GER" },
+  { id: "psg", ulke: "FRA" }, { id: "bvb", ulke: "GER" }, { id: "fcp", ulke: "POR" },
 ];
 const oyuncular = kulupler.map((k) => ({ id: `o-${k.id}`, kulupId: k.id }));
 
 test("Tum Ligler her kulubu ve oyuncuyu kapsar", () => {
-  assert.equal(ligKulupleri(kulupler, "hepsi").length, 5);
-  assert.equal(ligOyunculari(oyuncular, kulupler, "hepsi").length, 5);
+  assert.equal(ligKulupleri(kulupler, "hepsi").length, 6);
+  assert.equal(ligOyunculari(oyuncular, kulupler, "hepsi").length, 6);
 });
 
 test("tek ulkeli lig yalniz o ulkenin kulup ve oyuncularini verir", () => {
@@ -23,14 +23,14 @@ test("tek ulkeli lig yalniz o ulkenin kulup ve oyuncularini verir", () => {
 });
 
 test("Diger Ligler buyuk liglerde olmayan ulkeleri toplar", () => {
-  assert.deepEqual(ligKulupleri(kulupler, "diger").map((k) => k.id), ["psg"]);
+  assert.deepEqual(ligKulupleri(kulupler, "diger").map((k) => k.id), ["fcp"]);
 });
 
 test("bilinmeyen ya da bozuk lig kimligi Tum Ligler sayilir", () => {
   assert.equal(ligBul("yok").id, "hepsi");
   assert.equal(ligBul(undefined).id, "hepsi");
   assert.equal(ligBul("__proto__").id, "hepsi");
-  assert.equal(ligKulupleri(kulupler, "yok").length, 5);
+  assert.equal(ligKulupleri(kulupler, "yok").length, 6);
 });
 
 test("gercek veride her lig her dizilisi kurmaya yeter", () => {
@@ -46,4 +46,8 @@ test("gercek veride her lig her dizilisi kurmaya yeter", () => {
       }
     }
   }
+});
+
+test("Ligue 1 kendi ligi, Diger Ligler'e girmez", () => {
+  assert.deepEqual(ligKulupleri(kulupler, "FRA").map((k) => k.id), ["psg"]);
 });

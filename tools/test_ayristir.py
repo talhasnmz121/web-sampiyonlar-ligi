@@ -159,3 +159,52 @@ class SayfaVarTesti(unittest.TestCase):
     def test_normal_sayfa_var(self):
         from ayristir import sayfa_var_mi
         self.assertTrue(sayfa_var_mi({"title": "A"}))
+
+
+LIG_TABLOSU = """==League table==
+<onlyinclude>{{#invoke:Sports table|main|style=WDL
+|team_order=ARS, CHE, BHA
+|name_ARS=[[Arsenal F.C.|Arsenal]]
+|name_BHA=[[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]
+|name_CHE=[[Chelsea F.C.]]
+<!--|name_XXX=[[Yorum F.C.|Yorum]]-->
+}}"""
+
+
+class LigTablosuTesti(unittest.TestCase):
+    def test_takimlar_ve_sira_okunur(self):
+        from ayristir import lig_tablosu_ayikla
+        tablo = lig_tablosu_ayikla(LIG_TABLOSU)
+        self.assertEqual(tablo["takimlar"], [
+            {"kod": "ARS", "sayfa": "Arsenal F.C.", "ad": "Arsenal"},
+            {"kod": "BHA", "sayfa": "Brighton & Hove Albion F.C.", "ad": "Brighton & Hove Albion"},
+            {"kod": "CHE", "sayfa": "Chelsea F.C.", "ad": "Chelsea F.C."},
+        ])
+        self.assertEqual(tablo["sira"], ["ARS", "CHE", "BHA"])
+
+    def test_sirasiz_tablo_bos_sira_doner(self):
+        from ayristir import lig_tablosu_ayikla
+        tablo = lig_tablosu_ayikla("|name_GAL=[[Galatasaray S.K. (football)|Galatasaray]]\n")
+        self.assertEqual(tablo["sira"], [])
+        self.assertEqual(len(tablo["takimlar"]), 1)
+
+    def test_sablon_cagrisi_bulunur(self):
+        from ayristir import tablo_sablonu
+        self.assertEqual(tablo_sablonu("==League table==\n{{2025–26 La Liga table}}\n"),
+                         "Template:2025–26 La Liga table")
+        self.assertIsNone(tablo_sablonu(LIG_TABLOSU))
+
+    def test_lig_gucu_siraya_gore_azalir(self):
+        from ayristir import lig_gucu
+        self.assertEqual(lig_gucu(0, 20, 80, 72), 80)
+        self.assertEqual(lig_gucu(19, 20, 80, 72), 72)
+        self.assertTrue(80 > lig_gucu(9, 20, 80, 72) > 72)
+        self.assertEqual(lig_gucu(0, 1, 80, 72), 80)
+
+
+class UzunSablonAdiTesti(unittest.TestCase):
+    def test_football_squad_player_de_okunur(self):
+        metin = ("==Players==\n===Current squad===\n{{Fs start}}\n"
+                 "{{football squad player|no=2|nat=CIV|pos=DF|name=[[Ousmane Diomande]]}}\n"
+                 "{{Fs player|no=5|nat=BRA|pos=DF|name=[[Murillo (footballer)|Murillo]]}}\n{{Fs end}}\n")
+        self.assertEqual([o["ad"] for o in kadro_ayikla(metin)], ["Ousmane Diomande", "Murillo"])

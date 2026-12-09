@@ -1,11 +1,12 @@
 "use strict";
 // Ülke ligleri: kart ve kulüp havuzunu seçilen lige daraltır. Saf fonksiyonlar.
-// Az kulübü olan ülkeler (Fransa dahil: tek ön liberosu var) "Diğer Ligler"de toplanır.
+// Altı büyük ligin tüm kulüpleri veride var; Şampiyonlar Ligi'ndeki diğer ülkeler "Diğer Ligler"de toplanır.
 const BUYUK_LIGLER = [
   { id: "ENG", ad: "Premier Lig" },
   { id: "ESP", ad: "La Liga" },
   { id: "ITA", ad: "Serie A" },
   { id: "GER", ad: "Bundesliga" },
+  { id: "FRA", ad: "Ligue 1" },
   { id: "TUR", ad: "Süper Lig" },
 ];
 const BUYUK_LIG_ULKELERI = new Set(BUYUK_LIGLER.map((l) => l.id));
