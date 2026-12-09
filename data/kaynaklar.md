@@ -2,617 +2,1898 @@
 
 Oyuncu ve hoca fotoğrafları Wikimedia Commons / Wikipedia'dan alınmıştır; her biri kendi lisansıyla (çoğunlukla CC BY / CC BY-SA) yazarına aittir. Kulüp logoları ilgili kulüplerin tescilli markalarıdır ve yalnızca eğitim amaçlı kullanılmıştır. Bayraklar: flagcdn.com.
 
+- ["Qarabağ"_futbol_klubu_2024_Luka_Gugeshashvili.jpg](https://commons.wikimedia.org/wiki/File%3A%22Qaraba%C4%9F%22_futbol_klubu_2024_Luka_Gugeshashvili.jpg) — Voice of America (Aziz Karimov) — Public domain
+- [(추꾸미)_'울산_합류'_설영우.jpg](https://commons.wikimedia.org/wiki/File%3A%28%EC%B6%94%EA%BE%B8%EB%AF%B8%29_%27%EC%9A%B8%EC%82%B0_%ED%95%A9%EB%A5%98%27_%EC%84%A4%EC%98%81%EC%9A%B0.jpg) — OSEN SPORTS — CC BY 3.0
+- [05-05-2016_-_Sevilla_FC_-_FC_Shakhtar_Donetsk_-_3-1_(26235556264)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A05-05-2016_-_Sevilla_FC_-_FC_Shakhtar_Donetsk_-_3-1_%2826235556264%29_%28cropped%29.jpg) — Aleksandr Osipov from Ukraine — CC BY-SA 2.0
+- [0K8A7853_(53451306071)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A0K8A7853_%2853451306071%29_%28cropped%29.jpg) — Fédération Guinéenne Football — Public domain
+- [0K8A9103_(53465488802)_-_Olivier_Kemen.jpg](https://commons.wikimedia.org/wiki/File%3A0K8A9103_%2853465488802%29_-_Olivier_Kemen.jpg) — Fédération Guinéenne Football — Public domain
+- [150714_Quique_Flores_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A150714_Quique_Flores_%28cropped%29.jpg) — Franziska — CC BY 2.0
+- [1_Eddie_Nketiah_2018.jpg](https://commons.wikimedia.org/wiki/File%3A1_Eddie_Nketiah_2018.jpg) — Chensiyuan — CC BY-SA 4.0
 - [1_Jakub_Kiwior_arsenal_2025_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A1_Jakub_Kiwior_arsenal_2025_%28cropped%29.jpg) — Chensiyuan — CC BY-SA 4.0
+- [1_Pierre-Emerick_Aubameyang_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A1_Pierre-Emerick_Aubameyang_%28cropped%29.jpg) — Chensiyuan — CC BY-SA 4.0
 - [1_Riccardo_Calafiori_2026_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A1_Riccardo_Calafiori_2026_%28cropped%29.jpg) — Chensiyuan — CC BY-SA 4.0
+- [1_Sead_Kolašinac_2018_(cropped2).jpg](https://commons.wikimedia.org/wiki/File%3A1_Sead_Kola%C5%A1inac_2018_%28cropped2%29.jpg) — Chensiyuan — CC BY-SA 4.0
 - [1_hector_bellerin_2015.jpg](https://commons.wikimedia.org/wiki/File%3A1_hector_bellerin_2015.jpg) — Chensiyuan — CC BY-SA 4.0
 - [1_reiss_nelson_arsenal_2025.jpg](https://commons.wikimedia.org/wiki/File%3A1_reiss_nelson_arsenal_2025.jpg) — Chensiyuan — CC BY-SA 4.0
+- [1carlopinsoglio2015_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A1carlopinsoglio2015_%28cropped%29.jpg) — Matteo Brama — CC BY-SA 4.0
+- [2012_2013_-_Sergi_Canós_-_Flickr_-_Castroquini-FCB.jpg](https://commons.wikimedia.org/wiki/File%3A2012_2013_-_Sergi_Can%C3%B3s_-_Flickr_-_Castroquini-FCB.jpg) — Castroquini-FCB — CC BY 2.0
 - [20140905_U21_AUT_BIH_AT08_1103.jpg](https://commons.wikimedia.org/wiki/File%3A20140905_U21_AUT_BIH_AT08_1103.jpg) — Ailura — CC BY-SA 3.0 at
 - [20150331_2024_AUT_BIH_2115.jpg](https://commons.wikimedia.org/wiki/File%3A20150331_2024_AUT_BIH_2115.jpg) — Ailura — CC BY-SA 3.0 at
+- [20150331_2026_AUT_BIH_2177_Edin_Džeko_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A20150331_2026_AUT_BIH_2177_Edin_D%C5%BEeko_%28cropped%29.jpg) — Ailura — CC BY-SA 3.0 at
+- [20150616_-_Portugal_-_Italie_-_Genève_-_Daniele_Padelli_1.jpg](https://commons.wikimedia.org/wiki/File%3A20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Daniele_Padelli_1.jpg) — Clément Bucco-Lechat — CC BY-SA 3.0
+- [20150616_-_Portugal_-_Italie_-_Genève_-_Matteo_Darmian_1.jpg](https://commons.wikimedia.org/wiki/File%3A20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Matteo_Darmian_1.jpg) — Clément Bucco-Lechat — CC BY-SA 3.0
 - [20160604_AUT_NED_8876_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A20160604_AUT_NED_8876_%28cropped%29.jpg) — Ailura — CC BY-SA 3.0 at
+- [20161011_U21_AUT_GER_9295.jpg](https://commons.wikimedia.org/wiki/File%3A20161011_U21_AUT_GER_9295.jpg) — Ailura — CC BY-SA 3.0 at
+- [20161011_U21_AUT_GER_9302.jpg](https://commons.wikimedia.org/wiki/File%3A20161011_U21_AUT_GER_9302.jpg) — Ailura — CC BY-SA 3.0 at
+- [20161011_U21_AUT_GER_9305.jpg](https://commons.wikimedia.org/wiki/File%3A20161011_U21_AUT_GER_9305.jpg) — Ailura — CC BY-SA 3.0 at
+- [20161011_U21_AUT_GER_9329.jpg](https://commons.wikimedia.org/wiki/File%3A20161011_U21_AUT_GER_9329.jpg) — Ailura — CC BY-SA 3.0 at
+- [2017-08-11_TuS_Koblenz_vs._SG_Dynamo_Dresden_(DFB-Pokal)_by_Sandro_Halank–154.jpg](https://commons.wikimedia.org/wiki/File%3A2017-08-11_TuS_Koblenz_vs._SG_Dynamo_Dresden_%28DFB-Pokal%29_by_Sandro_Halank%E2%80%93154.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 3.0
+- [20171110_U21_Euro_Qualifiers_AUT-SRB_Boris_Radunović_850_4263.jpg](https://commons.wikimedia.org/wiki/File%3A20171110_U21_Euro_Qualifiers_AUT-SRB_Boris_Radunovi%C4%87_850_4263.jpg) — Granada — CC BY-SA 4.0
+- [20171114_AUT_URU_4518_-_Rodrigo_Bentancur_(cropped)_2.jpg](https://commons.wikimedia.org/wiki/File%3A20171114_AUT_URU_4518_-_Rodrigo_Bentancur_%28cropped%29_2.jpg) — Original:  Ailura / Derivative work:  Danyele — CC BY-SA 3.0 at
+- [20180602_AUTGER_4687_(cropped)_Florian_Grillitsch.jpg](https://commons.wikimedia.org/wiki/File%3A20180602_AUTGER_4687_%28cropped%29_Florian_Grillitsch.jpg) — Ailura, Derivative work by Bayernfan2003 — CC BY-SA 3.0 at
+- [20180602_FIFA_Friendly_Match_Austria_vs._Germany_Kevin_Trapp_850_0760.jpg](https://commons.wikimedia.org/wiki/File%3A20180602_FIFA_Friendly_Match_Austria_vs._Germany_Kevin_Trapp_850_0760.jpg) — Granada — CC BY-SA 4.0
 - [20180602_FIFA_Friendly_Match_Austria_vs._Germany_İlkay_Gündoğan_850_0728_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A20180602_FIFA_Friendly_Match_Austria_vs._Germany_%C4%B0lkay_G%C3%BCndo%C4%9Fan_850_0728_%28cropped%29.jpg) — Granada — CC BY-SA 4.0
+- [20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg](https://commons.wikimedia.org/wiki/File%3A20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg) — Granada — CC BY-SA 4.0
 - [20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Gabriel_Jesus_850_1688.jpg](https://commons.wikimedia.org/wiki/File%3A20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Gabriel_Jesus_850_1688.jpg) — Granada — CC BY-SA 4.0
+- [20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Xaver_Schlager_850_1680.jpg](https://commons.wikimedia.org/wiki/File%3A20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Xaver_Schlager_850_1680.jpg) — Granada — CC BY-SA 4.0
+- [2019-07-12_Fußball;_Freundschaftsspiel_RB_Leipzig_-_FC_Zürich_1DX_1009_by_Stepro_(headshot).jpg](https://commons.wikimedia.org/wiki/File%3A2019-07-12_Fu%C3%9Fball%3B_Freundschaftsspiel_RB_Leipzig_-_FC_Z%C3%BCrich_1DX_1009_by_Stepro_%28headshot%29.jpg) — Original:  Steffen Prößdorf / Derivative work:  Danyele — CC BY-SA 4.0
+- [2019-07-12_Fußball;_Freundschaftsspiel_RB_Leipzig_-_FC_Zürich_1DX_1042_by_Stepro_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2019-07-12_Fu%C3%9Fball%3B_Freundschaftsspiel_RB_Leipzig_-_FC_Z%C3%BCrich_1DX_1042_by_Stepro_%28cropped%29.jpg) — Steffen Prößdorf — CC BY-SA 4.0
 - [2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank–020.jpg](https://commons.wikimedia.org/wiki/File%3A2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank%E2%80%93020.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
+- [2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank–097.jpg](https://commons.wikimedia.org/wiki/File%3A2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank%E2%80%93097.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
+- [2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank–149.jpg](https://commons.wikimedia.org/wiki/File%3A2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank%E2%80%93149.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
+- [2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank–157_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank%E2%80%93157_%28cropped%29.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
+- [20191002_Fußball,_Männer,_UEFA_Champions_League,_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0291.jpg](https://commons.wikimedia.org/wiki/File%3A20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0291.jpg) — Steffen Prößdorf — CC BY-SA 4.0
 - [2020-03-10_Fußball,_Männer,_UEFA_Champions_League_Achtelfinale,_RB_Leipzig_-_Tottenham_Hotspur_1DX_3666_by_Stepro.jpg](https://commons.wikimedia.org/wiki/File%3A2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3666_by_Stepro.jpg) — Steffen Prößdorf — CC BY-SA 4.0
 - [2020-03-10_Fußball,_Männer,_UEFA_Champions_League_Achtelfinale,_RB_Leipzig_-_Tottenham_Hotspur_1DX_3669_by_Stepro.jpg](https://commons.wikimedia.org/wiki/File%3A2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3669_by_Stepro.jpg) — Steffen Prößdorf — CC BY-SA 4.0
+- [2020-03-10_Fußball,_Männer,_UEFA_Champions_League_Achtelfinale,_RB_Leipzig_-_Tottenham_Hotspur_1DX_3670_by_Stepro.jpg](https://commons.wikimedia.org/wiki/File%3A2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3670_by_Stepro.jpg) — Steffen Prößdorf — CC BY-SA 4.0
+- [2020-03-10_Fußball,_Männer,_UEFA_Champions_League_Achtelfinale,_RB_Leipzig_-_Tottenham_Hotspur_1DX_3672_by_Stepro.jpg](https://commons.wikimedia.org/wiki/File%3A2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3672_by_Stepro.jpg) — Steffen Prößdorf — CC BY-SA 4.0
+- [2020-03-10_Fußball,_Männer,_UEFA_Champions_League_Achtelfinale,_RB_Leipzig_-_Tottenham_Hotspur_1DX_3678_by_Stepro.jpg](https://commons.wikimedia.org/wiki/File%3A2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3678_by_Stepro.jpg) — Steffen Prößdorf — CC BY-SA 4.0
+- [2020-03-10_Fußball,_Männer,_UEFA_Champions_League_Achtelfinale,_RB_Leipzig_-_Tottenham_Hotspur_1DX_3691_by_Stepro.jpg](https://commons.wikimedia.org/wiki/File%3A2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3691_by_Stepro.jpg) — Steffen Prößdorf — CC BY-SA 4.0
+- [2020-03-10_Fußball,_Männer,_UEFA_Champions_League_Achtelfinale,_RB_Leipzig_-_Tottenham_Hotspur_1DX_3701_by_Stepro.jpg](https://commons.wikimedia.org/wiki/File%3A2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3701_by_Stepro.jpg) — Steffen Prößdorf — CC BY-SA 4.0
+- [2020-09-20_Fußball,_Männer,_1._Bundesliga,_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1208_by_Stepro.jpg](https://commons.wikimedia.org/wiki/File%3A2020-09-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1208_by_Stepro.jpg) — Steffen Prößdorf — CC BY-SA 4.0
 - [2020-09-20_Fußball,_Männer,_1._Bundesliga,_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1433_b_by_Stepro.jpg](https://commons.wikimedia.org/wiki/File%3A2020-09-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1433_b_by_Stepro.jpg) — Steffen Prößdorf — CC BY-SA 4.0
+- [2021-05-12_SG_Dynamo_Dresden_gegen_Bischofswerdaer_FV_08_(Wernesgrüner_Sachsenpokal_2020-21)_by_Sandro_Halank–160.jpg](https://commons.wikimedia.org/wiki/File%3A2021-05-12_SG_Dynamo_Dresden_gegen_Bischofswerdaer_FV_08_%28Wernesgr%C3%BCner_Sachsenpokal_2020-21%29_by_Sandro_Halank%E2%80%93160.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
+- [2021-05-29_1._FC_Lokomotive_Leipzig_gegen_Chemnitzer_FC_(Finale_Wernesgrüner_Sachsenpokal_2020-21)_by_Sandro_Halank–040_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2021-05-29_1._FC_Lokomotive_Leipzig_gegen_Chemnitzer_FC_%28Finale_Wernesgr%C3%BCner_Sachsenpokal_2020-21%29_by_Sandro_Halank%E2%80%93040_%28cropped%29.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
+- [2021-08-08_FC_Carl_Zeiss_Jena_gegen_1._FC_Köln_(DFB-Pokal)_by_Sandro_Halank–051.jpg](https://commons.wikimedia.org/wiki/File%3A2021-08-08_FC_Carl_Zeiss_Jena_gegen_1._FC_K%C3%B6ln_%28DFB-Pokal%29_by_Sandro_Halank%E2%80%93051.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
+- [2021-08-08_FC_Carl_Zeiss_Jena_gegen_1._FC_Köln_(DFB-Pokal)_by_Sandro_Halank–100.jpg](https://commons.wikimedia.org/wiki/File%3A2021-08-08_FC_Carl_Zeiss_Jena_gegen_1._FC_K%C3%B6ln_%28DFB-Pokal%29_by_Sandro_Halank%E2%80%93100.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
+- [2021-08-08_FC_Carl_Zeiss_Jena_gegen_1._FC_Köln_(DFB-Pokal)_by_Sandro_Halank–165.jpg](https://commons.wikimedia.org/wiki/File%3A2021-08-08_FC_Carl_Zeiss_Jena_gegen_1._FC_K%C3%B6ln_%28DFB-Pokal%29_by_Sandro_Halank%E2%80%93165.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
+- [2021-08-08_FC_Carl_Zeiss_Jena_gegen_1._FC_Köln_(DFB-Pokal)_by_Sandro_Halank–178.jpg](https://commons.wikimedia.org/wiki/File%3A2021-08-08_FC_Carl_Zeiss_Jena_gegen_1._FC_K%C3%B6ln_%28DFB-Pokal%29_by_Sandro_Halank%E2%80%93178.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
+- [2021-08-08_FC_Carl_Zeiss_Jena_gegen_1._FC_Köln_(DFB-Pokal)_by_Sandro_Halank–182_(cropped2).jpg](https://commons.wikimedia.org/wiki/File%3A2021-08-08_FC_Carl_Zeiss_Jena_gegen_1._FC_K%C3%B6ln_%28DFB-Pokal%29_by_Sandro_Halank%E2%80%93182_%28cropped2%29.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
+- [2021-08-08_FC_Carl_Zeiss_Jena_gegen_1._FC_Köln_(DFB-Pokal)_by_Sandro_Halank–290.jpg](https://commons.wikimedia.org/wiki/File%3A2021-08-08_FC_Carl_Zeiss_Jena_gegen_1._FC_K%C3%B6ln_%28DFB-Pokal%29_by_Sandro_Halank%E2%80%93290.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
+- [2022-04-20_Fußball,_Männer,_DFB-Pokal,_RB_Leipzig_-_1._FC_Union_Berlin_1DX_8274_by_Stepro.jpg](https://commons.wikimedia.org/wiki/File%3A2022-04-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFB-Pokal%2C_RB_Leipzig_-_1._FC_Union_Berlin_1DX_8274_by_Stepro.jpg) — Steffen Prößdorf — CC BY-SA 4.0
+- [2022-04-20_Fußball,_Männer,_DFB-Pokal,_RB_Leipzig_-_1._FC_Union_Berlin_1DX_8312_by_Stepro_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2022-04-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFB-Pokal%2C_RB_Leipzig_-_1._FC_Union_Berlin_1DX_8312_by_Stepro_%28cropped%29.jpg) — crop by Er surgi — CC BY-SA 4.0
+- [2022-04-24_Fußball,_Männer,_3._Liga,_1._FC_Magdeburg_-_FSV_Zwickau_1DX_8376_by_Stepro.jpg](https://commons.wikimedia.org/wiki/File%3A2022-04-24_Fu%C3%9Fball%2C_M%C3%A4nner%2C_3._Liga%2C_1._FC_Magdeburg_-_FSV_Zwickau_1DX_8376_by_Stepro.jpg) — Steffen Prößdorf — CC BY-SA 4.0
+- [2022-04-24_Fußball,_Männer,_3._Liga,_1._FC_Magdeburg_-_FSV_Zwickau_1DX_8484_by_Stepro_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2022-04-24_Fu%C3%9Fball%2C_M%C3%A4nner%2C_3._Liga%2C_1._FC_Magdeburg_-_FSV_Zwickau_1DX_8484_by_Stepro_%28cropped%29.jpg) — Steffen Prößdorf — CC BY-SA 4.0
+- [2022-05-21_VSG_Altglienicke_gegen_FC_Viktoria_1889_Berlin_(Finale_AOK-Landespokal_Berlin_2021-22)_by_Sandro_Halank–211.jpg](https://commons.wikimedia.org/wiki/File%3A2022-05-21_VSG_Altglienicke_gegen_FC_Viktoria_1889_Berlin_%28Finale_AOK-Landespokal_Berlin_2021-22%29_by_Sandro_Halank%E2%80%93211.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
+- [2022-07-21_Fabio_Carvalho_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2022-07-21_Fabio_Carvalho_%28cropped%29.jpg) — Steffen Prößdorf — CC BY-SA 4.0
 - [2022-07-21_Fußball,_Männer,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2137_by_Stepro_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2137_by_Stepro_%28cropped%29.jpg) — Steffen Prößdorf — CC BY-SA 4.0
 - [2022-07-21_Fußball,_Männer,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2184_by_Stepro.jpg](https://commons.wikimedia.org/wiki/File%3A2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2184_by_Stepro.jpg) — Steffen Prößdorf — CC BY-SA 4.0
+- [2022-07-21_Fußball,_Männer,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2204_by_Stepro_Hugo_Novoa(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2204_by_Stepro_Hugo_Novoa%28cropped%29.jpg) — Steffen Prößdorf — CC BY-SA 4.0
 - [2022-07-21_Fußball,_Männer,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2230_by_Stepro.jpg](https://commons.wikimedia.org/wiki/File%3A2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2230_by_Stepro.jpg) — Steffen Prößdorf — CC BY-SA 4.0
 - [2022-07-30_Fußball,_Männer,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_München_1DX_3321_by_Stepro_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3321_by_Stepro_%28cropped%29.jpg) — Steffen Prößdorf — CC BY-SA 4.0
 - [2022-07-30_Fußball,_Männer,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_München_1DX_3342_by_Stepro_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3342_by_Stepro_%28cropped%29.jpg) — crop by Sepguilherme — CC BY-SA 4.0
 - [2022-07-30_Fußball,_Männer,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_München_Matthijs_de_Ligt_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_Matthijs_de_Ligt_%28cropped%29.jpg) — Derivative work:  MajorPrince — CC BY-SA 4.0
+- [2022-11-11_Borussia_Dortund_II_gegen_FC_Erzgebirge_Aue_(3._Liga_2022-23)_by_Sandro_Halank–073.jpg](https://commons.wikimedia.org/wiki/File%3A2022-11-11_Borussia_Dortund_II_gegen_FC_Erzgebirge_Aue_%283._Liga_2022-23%29_by_Sandro_Halank%E2%80%93073.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
+- [2022-11-11_Borussia_Dortund_II_gegen_FC_Erzgebirge_Aue_(3._Liga_2022-23)_by_Sandro_Halank–074.jpg](https://commons.wikimedia.org/wiki/File%3A2022-11-11_Borussia_Dortund_II_gegen_FC_Erzgebirge_Aue_%283._Liga_2022-23%29_by_Sandro_Halank%E2%80%93074.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
 - [2022-11-11_Borussia_Dortund_II_gegen_FC_Erzgebirge_Aue_(3._Liga_2022-23)_by_Sandro_Halank–091.jpg](https://commons.wikimedia.org/wiki/File%3A2022-11-11_Borussia_Dortund_II_gegen_FC_Erzgebirge_Aue_%283._Liga_2022-23%29_by_Sandro_Halank%E2%80%93091.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
+- [2022128150908_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_Mönchengladbach_-_Sven_-_1D_X_MK_II_-_0312_-_B70I6423_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2022128150908_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_0312_-_B70I6423_%28cropped%29.jpg) — Sven Mandel — CC BY-SA 4.0
+- [2022128153147_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_Mönchengladbach_-_Sven_-_1D_X_MK_II_-_0695_-_B70I6806_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2022128153147_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_0695_-_B70I6806_%28cropped%29.jpg) — Sven Mandel — CC BY-SA 4.0
+- [2022128153308_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_Mönchengladbach_-_Sven_-_1D_X_MK_II_-_0729_-_B70I6840_(cropped)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2022128153308_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_0729_-_B70I6840_%28cropped%29_%28cropped%29.jpg) — Sven Mandel — CC BY-SA 4.0
 - [2022128154313_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_Mönchengladbach_-_Sven_-_1D_X_MK_II_-_0983_-_B70I7094_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2022128154313_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_0983_-_B70I7094_%28cropped%29.jpg) — Sven Mandel — CC BY-SA 4.0
+- [2022128173650_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_Mönchengladbach_-_Sven_-_1D_X_MK_II_-_0682_-_AK8I7417_(Ansgar_Knauff_cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2022128173650_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_0682_-_AK8I7417_%28Ansgar_Knauff_cropped%29.jpg) — Sven Mandel — CC BY-SA 4.0
 - [2022128173703_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_Mönchengladbach_-_Sven_-_1D_X_MK_II_-_0696_-_AK8I7431_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2022128173703_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_0696_-_AK8I7431_%28cropped%29.jpg) — Sven Mandel — CC BY-SA 4.0
+- [2022128173756_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_Mönchengladbach_-_Sven_-_1D_X_MK_II_-_0725_-_AK8I7460_(Daichi_Kamada_cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2022128173756_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_0725_-_AK8I7460_%28Daichi_Kamada_cropped%29.jpg) — Sven Mandel — CC BY-SA 4.0
+- [2022128173931_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_Mönchengladbach_-_Sven_-_1D_X_MK_II_-_2395_-_B70I8506_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2022128173931_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_2395_-_B70I8506_%28cropped%29.jpg) — Sven Mandel — CC BY-SA 4.0
 - [2022128173937_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_Mönchengladbach_-_Sven_-_1D_X_MK_II_-_2399_-_B70I8510_(Filip_Kostić_cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2022128173937_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_2399_-_B70I8510_%28Filip_Kosti%C4%87_cropped%29.jpg) — Sven Mandel — CC BY-SA 4.0
 - [2022_FIFA_World_Cup_England_6–2_Iran_-_(33)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2022_FIFA_World_Cup_England_6%E2%80%932_Iran_-_%2833%29_%28cropped%29.jpg) — مهدی مریزاد — CC BY 4.0
+- [2022_FIFA_World_Cup_United_States_1–1_Wales_-_(13)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2022_FIFA_World_Cup_United_States_1%E2%80%931_Wales_-_%2813%29_%28cropped%29.jpg) — حسین ظهروند — CC BY 4.0
+- [2022_FIFA_World_Cup_United_States_1–1_Wales_-_(24)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2022_FIFA_World_Cup_United_States_1%E2%80%931_Wales_-_%2824%29_%28cropped%29.jpg) — حسین ظهروند — CC BY 4.0
 - [2022_Hansi_Flick_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2022_Hansi_Flick_%28cropped%29.jpg) — Steffen Prößdorf — CC BY-SA 4.0
 - [2022_Sven_Ulreich_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2022_Sven_Ulreich_%28cropped%29.jpg) — Steffen Prößdorf — CC BY-SA 4.0
 - [2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank–018.jpg](https://commons.wikimedia.org/wiki/File%3A2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93018.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
+- [2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank–032.jpg](https://commons.wikimedia.org/wiki/File%3A2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93032.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
+- [2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank–065.jpg](https://commons.wikimedia.org/wiki/File%3A2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93065.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
 - [2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank–069.jpg](https://commons.wikimedia.org/wiki/File%3A2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93069.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
 - [2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank–074.jpg](https://commons.wikimedia.org/wiki/File%3A2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93074.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
 - [2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank–090.jpg](https://commons.wikimedia.org/wiki/File%3A2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93090.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
 - [2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank–134.jpg](https://commons.wikimedia.org/wiki/File%3A2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93134.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
+- [2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank–167.jpg](https://commons.wikimedia.org/wiki/File%3A2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93167.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
 - [2023-10-04_Fußball,_Männer,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2613,_Phil_Foden.jpg](https://commons.wikimedia.org/wiki/File%3A2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2613%2C_Phil_Foden.jpg) — Steffen Prößdorf — CC BY-SA 4.0
+- [2023-10-04_Fußball,_Männer,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2620.jpg](https://commons.wikimedia.org/wiki/File%3A2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2620.jpg) — Steffen Prößdorf — CC BY-SA 4.0
+- [2023-10-04_Fußball,_Männer,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2672_(Xavi_Simons).jpg](https://commons.wikimedia.org/wiki/File%3A2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2672_%28Xavi_Simons%29.jpg) — Original:  Steffen Prößdorf; Derivative work:  SonoGrazy — CC BY-SA 4.0
 - [2023-10-04_Fußball,_Männer,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2792_(Manuel_Akanji).jpg](https://commons.wikimedia.org/wiki/File%3A2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2792_%28Manuel_Akanji%29.jpg) — Steffen Prößdorf — CC BY-SA 4.0
+- [2023-10-04_Fußball,_Männer,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2808_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2808_%28cropped%29.jpg) — Original:  Steffen Prößdorf; Derivative work:  FMSky — CC BY-SA 4.0
+- [2023.07.19_Yokohama_F._Marinos_-_Celtic_Glasgow_(6-4)_-_53062949186_(Matt_Oriley).jpg](https://commons.wikimedia.org/wiki/File%3A2023.07.19_Yokohama_F._Marinos_-_Celtic_Glasgow_%286-4%29_-_53062949186_%28Matt_Oriley%29.jpg) — pantkiewicz — CC BY-SA 2.0
 - [2023_-_Cesc_Fabregas_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2023_-_Cesc_Fabregas_%28cropped%29.jpg) — Web Summit — CC BY 2.0
+- [2024-03-30-AcheRagnar.jpg](https://commons.wikimedia.org/wiki/File%3A2024-03-30-AcheRagnar.jpg) — MattesKoeln — CC BY-SA 4.0
+- [2025-03-05_Daniel_Heuer_Fernandes_HSV_pic1.jpg](https://commons.wikimedia.org/wiki/File%3A2025-03-05_Daniel_Heuer_Fernandes_HSV_pic1.jpg) — Lanthan2003 — CC BY-SA 4.0
+- [2025-03-05_Davie_Selke_HSV_pic1.jpg](https://commons.wikimedia.org/wiki/File%3A2025-03-05_Davie_Selke_HSV_pic1.jpg) — Lanthan2003 — CC BY-SA 4.0
+- [2025-03-05_Immanuel_Pherai_HSV_pic1.jpg](https://commons.wikimedia.org/wiki/File%3A2025-03-05_Immanuel_Pherai_HSV_pic1.jpg) — Lanthan2003 — CC BY-SA 4.0
+- [2025-03-05_Loic_Fave_Merlin_Polzin_HSV_pic1_(Merlin_Polzin).jpg](https://commons.wikimedia.org/wiki/File%3A2025-03-05_Loic_Fave_Merlin_Polzin_HSV_pic1_%28Merlin_Polzin%29.jpg) — Lanthan2003 — CC BY-SA 4.0
+- [2025-03-05_Ludovit_Reis_HSV_pic1.jpg](https://commons.wikimedia.org/wiki/File%3A2025-03-05_Ludovit_Reis_HSV_pic1.jpg) — Lanthan2003 — CC BY-SA 4.0
+- [2025-03-05_Nicolai_Remberg_Holstein_Kiel_pic2.jpg](https://commons.wikimedia.org/wiki/File%3A2025-03-05_Nicolai_Remberg_Holstein_Kiel_pic2.jpg) — Lanthan2003 — CC BY-SA 4.0
+- [2025-03-05_Otto_Stange_HSV_pic1_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2025-03-05_Otto_Stange_HSV_pic1_%28cropped%29.jpg) — Lanthan2003 — CC BY-SA 4.0
+- [2025-03-10_Alexander_Røssing-Lelesiit_HSV_1.jpg](https://commons.wikimedia.org/wiki/File%3A2025-03-10_Alexander_R%C3%B8ssing-Lelesiit_HSV_1.jpg) — Lanthan2003 — CC BY-SA 4.0
+- [2025-03-10_Fabio_Balde_HSV_1_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2025-03-10_Fabio_Balde_HSV_1_%28cropped%29.jpg) — Lanthan2003 — CC BY-SA 4.0
+- [2025-04-15_Shūto_Machino.jpg](https://commons.wikimedia.org/wiki/File%3A2025-04-15_Sh%C5%ABto_Machino.jpg) — Lanthan2003 — CC BY-SA 4.0
+- [2025-04-15_Timo_Becker.jpg](https://commons.wikimedia.org/wiki/File%3A2025-04-15_Timo_Becker.jpg) — Lanthan2003 — CC BY-SA 4.0
+- [2025-04-23_-_FC_St_Pauli_-_Alexander_Blessin.jpg](https://commons.wikimedia.org/wiki/File%3A2025-04-23_-_FC_St_Pauli_-_Alexander_Blessin.jpg) — Lanthan2003 — CC BY-SA 4.0
+- [2025-04-23_-_FC_St_Pauli_-_Philipp_Treu.jpg](https://commons.wikimedia.org/wiki/File%3A2025-04-23_-_FC_St_Pauli_-_Philipp_Treu.jpg) — Lanthan2003 — CC BY-SA 4.0
+- [2025-05-16_Hamburger_SV_Adedire_Mebude.jpg](https://commons.wikimedia.org/wiki/File%3A2025-05-16_Hamburger_SV_Adedire_Mebude.jpg) — Lanthan2003 — CC BY-SA 4.0
+- [2025-05-16_Hamburger_SV_Bakery_Jatta.jpg](https://commons.wikimedia.org/wiki/File%3A2025-05-16_Hamburger_SV_Bakery_Jatta.jpg) — Lanthan2003 — CC BY-SA 4.0
 - [2025-05-16_Hamburger_SV_Daniel_Elfadli.jpg](https://commons.wikimedia.org/wiki/File%3A2025-05-16_Hamburger_SV_Daniel_Elfadli.jpg) — Lanthan2003 — CC BY-SA 4.0
+- [2025-05-16_Hamburger_SV_Jean-Luc_Dompé.jpg](https://commons.wikimedia.org/wiki/File%3A2025-05-16_Hamburger_SV_Jean-Luc_Domp%C3%A9.jpg) — Lanthan2003 — CC BY-SA 4.0
+- [2025-05-16_Hamburger_SV_Miro_Muheim_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2025-05-16_Hamburger_SV_Miro_Muheim_%28cropped%29.jpg) — Lanthan2003 — CC BY-SA 4.0
+- [2025-12-03_-_Copa_del_Rey_de_fútbol,_C.D._Quintanar_del_Rey_contra_el_Elche_C.F_-_54962303553_(cropped)_Adam_Boayar.jpg](https://commons.wikimedia.org/wiki/File%3A2025-12-03_-_Copa_del_Rey_de_f%C3%BAtbol%2C_C.D._Quintanar_del_Rey_contra_el_Elche_C.F_-_54962303553_%28cropped%29_Adam_Boayar.jpg) — Gobierno de Castilla-La Mancha — CC BY-SA 4.0
+- [2025-12-03_-_Copa_del_Rey_de_fútbol,_C.D._Quintanar_del_Rey_contra_el_Elche_C.F_-_54962303553_(cropped)_Bambo_Diaby.jpg](https://commons.wikimedia.org/wiki/File%3A2025-12-03_-_Copa_del_Rey_de_f%C3%BAtbol%2C_C.D._Quintanar_del_Rey_contra_el_Elche_C.F_-_54962303553_%28cropped%29_Bambo_Diaby.jpg) — Gobierno de Castilla-La Mancha — CC BY-SA 4.0
+- [2025-12-03_-_Copa_del_Rey_de_fútbol,_C.D._Quintanar_del_Rey_contra_el_Elche_C.F_-_54962303553_(cropped)_Josan_Ferrández.jpg](https://commons.wikimedia.org/wiki/File%3A2025-12-03_-_Copa_del_Rey_de_f%C3%BAtbol%2C_C.D._Quintanar_del_Rey_contra_el_Elche_C.F_-_54962303553_%28cropped%29_Josan_Ferr%C3%A1ndez.jpg) — Gobierno de Castilla-La Mancha — CC BY-SA 4.0
 - [2025-12-03_-_Copa_del_Rey_de_fútbol,_C.D._Quintanar_del_Rey_contra_el_Elche_C.F_-_54962303553_(cropped)_Rodrigo_Mendoza.jpg](https://commons.wikimedia.org/wiki/File%3A2025-12-03_-_Copa_del_Rey_de_f%C3%BAtbol%2C_C.D._Quintanar_del_Rey_contra_el_Elche_C.F_-_54962303553_%28cropped%29_Rodrigo_Mendoza.jpg) — Gobierno de Castilla-La Mancha — CC BY-SA 4.0
 - [2025_04_26_Final_de_la_Copa_del_Rey_-_54482387776_-_Gerard_Martín.jpg](https://commons.wikimedia.org/wiki/File%3A2025_04_26_Final_de_la_Copa_del_Rey_-_54482387776_-_Gerard_Mart%C3%ADn.jpg) — Junta de Andalucía — CC BY-SA 2.0
+- [2026_Men's_European_Volleyball_Championship_-_Italy_vs_Finland_-_Torino,_Palavela,_23.09.2026_-_446_-_Andrea_Cambiaso_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2026_Men%27s_European_Volleyball_Championship_-_Italy_vs_Finland_-_Torino%2C_Palavela%2C_23.09.2026_-_446_-_Andrea_Cambiaso_%28cropped%29.jpg) — Original:  Dispe / Author:  Danyele — CC0
 - [230422_FC_서울_vs_수원_삼성_블루윙즈_(이한범).jpg](https://commons.wikimedia.org/wiki/File%3A230422_FC_%EC%84%9C%EC%9A%B8_vs_%EC%88%98%EC%9B%90_%EC%82%BC%EC%84%B1_%EB%B8%94%EB%A3%A8%EC%9C%99%EC%A6%88_%28%EC%9D%B4%ED%95%9C%EB%B2%94%29.jpg) — Explicit — CC BY-SA 4.0
+- [230624_수원_삼성_블루윙즈_vs_FC_서울_(황의조).jpg](https://commons.wikimedia.org/wiki/File%3A230624_%EC%88%98%EC%9B%90_%EC%82%BC%EC%84%B1_%EB%B8%94%EB%A3%A8%EC%9C%99%EC%A6%88_vs_FC_%EC%84%9C%EC%9A%B8_%28%ED%99%A9%EC%9D%98%EC%A1%B0%29.jpg) — Explicit — CC BY-SA 4.0
 - [240611_대한민국_vs_중국_(황인범).jpg](https://commons.wikimedia.org/wiki/File%3A240611_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_vs_%EC%A4%91%EA%B5%AD_%28%ED%99%A9%EC%9D%B8%EB%B2%94%29.jpg) — Explicit — CC BY-SA 4.0
+- [240622_황희찬_풋볼_페스티벌.jpg](https://commons.wikimedia.org/wiki/File%3A240622_%ED%99%A9%ED%9D%AC%EC%B0%AC_%ED%92%8B%EB%B3%BC_%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C.jpg) — Explicit — CC BY-SA 4.0
+- [240626_FC_서울_vs_강원_(양민혁).jpg](https://commons.wikimedia.org/wiki/File%3A240626_FC_%EC%84%9C%EC%9A%B8_vs_%EA%B0%95%EC%9B%90_%28%EC%96%91%EB%AF%BC%ED%98%81%29.jpg) — Explicit — CC BY-SA 4.0
 - [25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Diego_Simeone_-_240422_192621-2_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Diego_Simeone_-_240422_192621-2_%28cropped%29.jpg) — Barcex — CC BY-SA 4.0
 - [2_Cristhian_Mosquera_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A2_Cristhian_Mosquera_%28cropped%29.jpg) — Chensiyuan — CC BY-SA 4.0
+- [4822940_AE7I9740_-_Yukinari_Sugawara.jpg](https://commons.wikimedia.org/wiki/File%3A4822940_AE7I9740_-_Yukinari_Sugawara.jpg) — Foad Ashtari — CC BY 4.0
+- [4_-_2023_Union_Berlin_(Danilho_Doekhi).jpg](https://commons.wikimedia.org/wiki/File%3A4_-_2023_Union_Berlin_%28Danilho_Doekhi%29.jpg) — Lear 21 — CC BY-SA 4.0
+- [5._Islamic_Solidarity_Games_2021_Konya_8_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A5._Islamic_Solidarity_Games_2021_Konya_8_%28cropped%29.jpg) — Astro medya  Org. Ltd. ŞTİ. — CC BY 2.0
+- [977603_sPICT_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A977603_sPICT_%28cropped%29.jpg) — Вячеслав Евдокимов — CC BY-SA 3.0
+- [9Almqvist1_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A9Almqvist1_%28cropped%29.jpg) — Doktor.opi — CC BY-SA 4.0
+- [AC_Monza_2022_Serie_A_celebration_24_(Colpani).jpg](https://commons.wikimedia.org/wiki/File%3AAC_Monza_2022_Serie_A_celebration_24_%28Colpani%29.jpg) — Nehme1499 — CC BY-SA 4.0
+- [AC_Monza_2022_Serie_A_celebration_32_(Brescianini).jpg](https://commons.wikimedia.org/wiki/File%3AAC_Monza_2022_Serie_A_celebration_32_%28Brescianini%29.jpg) — Nehme1499 — CC BY-SA 4.0
+- [AC_Monza_vs._UC_Sampdoria,_20_September_2025_03_(Patrick_Ciurria).jpg](https://commons.wikimedia.org/wiki/File%3AAC_Monza_vs._UC_Sampdoria%2C_20_September_2025_03_%28Patrick_Ciurria%29.jpg) — Nehme1499 — CC BY-SA 4.0
+- [AC_Monza_vs._UC_Sampdoria,_20_September_2025_14_(Lorenzo_Lucchesi).jpg](https://commons.wikimedia.org/wiki/File%3AAC_Monza_vs._UC_Sampdoria%2C_20_September_2025_14_%28Lorenzo_Lucchesi%29.jpg) — Nehme1499 — CC BY-SA 4.0
+- [ALvaro_Djalo_2.jpg](https://commons.wikimedia.org/wiki/File%3AALvaro_Djalo_2.jpg) — Daeri — CC0
+- [ATHLETIC_-_OSASUNA_(2).jpg](https://commons.wikimedia.org/wiki/File%3AATHLETIC_-_OSASUNA_%282%29.jpg) — Maider Goikoetxea — CC BY-SA 2.0
+- [AUT_vs._SUI_2015-11-17_(173)_Silvan_Widmer.jpg](https://commons.wikimedia.org/wiki/File%3AAUT_vs._SUI_2015-11-17_%28173%29_Silvan_Widmer.jpg) — Steindy (talk) 14:51, 25 November 2015 (UTC) — CC BY-SA 3.0
+- [AUT_vs._TUR_2016-03-29_(200).jpg](https://commons.wikimedia.org/wiki/File%3AAUT_vs._TUR_2016-03-29_%28200%29.jpg) — Steindy (talk) 23:58, 10 April 2016 (UTC) — CC BY-SA 3.0
+- [AUT_vs._TUR_2016-03-29_(328).jpg](https://commons.wikimedia.org/wiki/File%3AAUT_vs._TUR_2016-03-29_%28328%29.jpg) — Steindy (talk) 10:13, 11 April 2016 (UTC) — CC BY-SA 3.0
 - [AUT_vs._TUR_2016-03-29_(342).jpg](https://commons.wikimedia.org/wiki/File%3AAUT_vs._TUR_2016-03-29_%28342%29.jpg) — Steindy (talk) 10:15, 11 April 2016 (UTC) — CC BY-SA 3.0
+- [Aaron_Anselmino_Chelsea_AC_Milan_warm_up.jpg](https://commons.wikimedia.org/wiki/File%3AAaron_Anselmino_Chelsea_AC_Milan_warm_up.jpg) — Oscar0123 — CC BY 4.0
+- [Aaron_Hickey_Scotland_v_Bolivia_6_June_2026-87_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAaron_Hickey_Scotland_v_Bolivia_6_June_2026-87_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Aaron_Wan-Bissaka_of_West_Ham_United.jpeg](https://commons.wikimedia.org/wiki/File%3AAaron_Wan-Bissaka_of_West_Ham_United.jpeg) — Egghead06 — CC BY-SA 4.0
+- [Abbosbek_Fayzullaev_11_İstanbul_Başakşehir_FK_UECL_20250821_(5).jpg](https://commons.wikimedia.org/wiki/File%3AAbbosbek_Fayzullaev_11_%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_FK_UECL_20250821_%285%29.jpg) — Zafer — CC BY 4.0
+- [Abdallah_asse_om_2425.png](https://commons.wikimedia.org/wiki/File%3AAbdallah_asse_om_2425.png) — Paté kroute — CC0
+- [Abde_rebbach_2023.jpg](https://commons.wikimedia.org/wiki/File%3AAbde_rebbach_2023.jpg) — Alberto Cabello Mayero — CC BY-SA 4.0
+- [Abdelhamid_Ait_Boudlal_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAbdelhamid_Ait_Boudlal_%28cropped%29.jpg) — Abdelali Bentarki — CC BY 4.0
+- [Abdelli_asse_sco_2425.png](https://commons.wikimedia.org/wiki/File%3AAbdelli_asse_sco_2425.png) — Paté kroute — CC0
+- [Abdelmonem_asse_ogcn_2425.png](https://commons.wikimedia.org/wiki/File%3AAbdelmonem_asse_ogcn_2425.png) — Paté kroute — CC0
 - [Abdessamad_Ezzalzouli_Morocco_v_Norway_7_June_2026-38.jpg](https://commons.wikimedia.org/wiki/File%3AAbdessamad_Ezzalzouli_Morocco_v_Norway_7_June_2026-38.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Abdi_asse_ogcn_2425.png](https://commons.wikimedia.org/wiki/File%3AAbdi_asse_ogcn_2425.png) — Paté kroute — CC0
+- [Abdoul_Ouattara_190926.jpg](https://commons.wikimedia.org/wiki/File%3AAbdoul_Ouattara_190926.jpg) — COYB123 — CC BY 4.0
 - [Abdukodir_Khusanov_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAbdukodir_Khusanov_%28cropped%29.jpg) — olympic.uz — CC BY-SA 4.0
+- [Abdul_Fatawu_England_v_Ghana_23_June_2026-277_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAbdul_Fatawu_England_v_Ghana_23_June_2026-277_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Abdus_Omur_2017_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAbdus_Omur_2017_%28cropped%29.jpg) — senolsengul at Pixabay — CC0
 - [Abdülkerim_Bardakcı_Galatasaray_20261123_(5)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AAbd%C3%BClkerim_Bardakc%C4%B1_Galatasaray_20261123_%285%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Abline_asse_fcn_2425.png](https://commons.wikimedia.org/wiki/File%3AAbline_asse_fcn_2425.png) — Paté kroute — CC0
 - [Aboubakary_Koïta_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAboubakary_Ko%C3%AFta_%28cropped%29.jpg) — Anneprudence — CC0
+- [Aboukhlal.jpg](https://commons.wikimedia.org/wiki/File%3AAboukhlal.jpg) — Nawfel Ajari — CC BY-SA 4.0
+- [Abqar.jpg](https://commons.wikimedia.org/wiki/File%3AAbqar.jpg) — Nawfel Ajari — CC BY-SA 4.0
 - [Achraf_Hakimi_Morocco_v_Norway_7_June_2026-32.jpg](https://commons.wikimedia.org/wiki/File%3AAchraf_Hakimi_Morocco_v_Norway_7_June_2026-32.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Adam_Hložek,_2022-07-31,_Saisoneröffnung_Bayer_04,_Leverkusen_(2)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAdam_Hlo%C5%BEek%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%282%29_%28cropped%29.jpg) — Pyaet — CC BY-SA 4.0
+- [Adam_Marušić.jpg](https://commons.wikimedia.org/wiki/File%3AAdam_Maru%C5%A1i%C4%87.jpg) — Biso — CC BY-SA 4.0
+- [Adam_Obert.jpg](https://commons.wikimedia.org/wiki/File%3AAdam_Obert.jpg) — SonoGrazy — CC BY-SA 4.0
+- [Adam_Smith_27122025_(2).jpg](https://commons.wikimedia.org/wiki/File%3AAdam_Smith_27122025_%282%29.jpg) — Timmy96 — CC0
+- [Adama_Traoré_14092024.jpg](https://commons.wikimedia.org/wiki/File%3AAdama_Traor%C3%A9_14092024.jpg) — Timmy96 — CC0
 - [Adamo_Nagalo_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAdamo_Nagalo_%28cropped%29.jpg) — Amir Hossein Yeganeh — CC BY 4.0
 - [Ademola_Lookman_(2019)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAdemola_Lookman_%282019%29_%28cropped%29.jpg) — Willibald11 — CC BY-SA 4.0
 - [Aden_McCarthy_in_October_2026,_as_a_player_of_Sabah_04.jpg](https://commons.wikimedia.org/wiki/File%3AAden_McCarthy_in_October_2026%2C_as_a_player_of_Sabah_04.jpg) — Aykhan Zayedzadeh — CC BY-SA 4.0
+- [Adil_Demirbağ_-_beIN-Sports-Reklam_(2021)_(cropped).png](https://commons.wikimedia.org/wiki/File%3AAdil_Demirba%C4%9F_-_beIN-Sports-Reklam_%282021%29_%28cropped%29.png) — beIN SPORTS Türkiye — CC BY 3.0
+- [Adorante.jpg](https://commons.wikimedia.org/wiki/File%3AAdorante.jpg) — DavidNeres07 — CC0
+- [Adrian_Benedyczak_2021.jpg](https://commons.wikimedia.org/wiki/File%3AAdrian_Benedyczak_2021.jpg) — Doktor.opi — CC BY-SA 4.0
+- [Adrien_Rabiot_France_v_Senegal_16_June_2026-253.jpg](https://commons.wikimedia.org/wiki/File%3AAdrien_Rabiot_France_v_Senegal_16_June_2026-253.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Adrien_Thomasson_ASSE_RCL_2425.jpg](https://commons.wikimedia.org/wiki/File%3AAdrien_Thomasson_ASSE_RCL_2425.jpg) — Paté kroute — CC0
+- [Adrien_Truffert.jpg](https://commons.wikimedia.org/wiki/File%3AAdrien_Truffert.jpg) — Timmy96 — CC BY-SA 4.0
+- [Adrià_Pedrosa_2019_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAdri%C3%A0_Pedrosa_2019_%28cropped%29.jpg) — Антон Зайцев — CC BY-SA 3.0
 - [Aguilar_rcl_asse_2425.png](https://commons.wikimedia.org/wiki/File%3AAguilar_rcl_asse_2425.png) — Paté kroute — CC0
+- [Ahmed_Kutucu_2019.jpg](https://commons.wikimedia.org/wiki/File%3AAhmed_Kutucu_2019.jpg) — Benutzer:Tobias Nüssel. — CC BY-SA 3.0
+- [Aihen.jpg](https://commons.wikimedia.org/wiki/File%3AAihen.jpg) — Giovanni Batista Rodriguez from San Sebastian-Donostia, España — CC BY-SA 2.0
+- [AitorParedes2022.jpg](https://commons.wikimedia.org/wiki/File%3AAitorParedes2022.jpg) — Montxohache — CC BY-SA 4.0
+- [Aitor_nFernandez_1.jpg](https://commons.wikimedia.org/wiki/File%3AAitor_nFernandez_1.jpg) — Daeri — CC0
+- [Ajorque_asse_sb_2425.png](https://commons.wikimedia.org/wiki/File%3AAjorque_asse_sb_2425.png) — Paté kroute — CC0
+- [Akdağ_asse_tfc_2425.png](https://commons.wikimedia.org/wiki/File%3AAkda%C4%9F_asse_tfc_2425.png) — Paté kroute — CC0
+- [Akor_Adams_December_2024.png](https://commons.wikimedia.org/wiki/File%3AAkor_Adams_December_2024.png) — MHSC TV - Montpellier Hérault Sport Club — CC BY 3.0
+- [Akpro_aja_asse_2425.png](https://commons.wikimedia.org/wiki/File%3AAkpro_aja_asse_2425.png) — Paté kroute — CC0
+- [Al_taamari_asse_mhsc_2425.png](https://commons.wikimedia.org/wiki/File%3AAl_taamari_asse_mhsc_2425.png) — Paté kroute — CC0
+- [Aladji_Bamba.png](https://commons.wikimedia.org/wiki/File%3AAladji_Bamba.png) — Perchybits — CC0
+- [Alan_Browne.jpg](https://commons.wikimedia.org/wiki/File%3AAlan_Browne.jpg) — Preston North End F.C. — CC0
+- [Alban_Lafont_Cote_D'Ivoire_v_Ecuador_14_June_2026-76.jpg](https://commons.wikimedia.org/wiki/File%3AAlban_Lafont_Cote_D%27Ivoire_v_Ecuador_14_June_2026-76.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Albert_Guðmundsson_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAlbert_Gu%C3%B0mundsson_%28cropped%29.jpg) — Светлана Бекетова — CC BY-SA 3.0
+- [Albert_Sambi_Lokonga_Arsenal_v_Everton_-_52222904853_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAlbert_Sambi_Lokonga_Arsenal_v_Everton_-_52222904853_%28cropped%29.jpg) — Maryland GovPics — CC BY 2.0
 - [Alberto_Dossena_Como_2024.jpg](https://commons.wikimedia.org/wiki/File%3AAlberto_Dossena_Como_2024.jpg) — Fra Casa — CC0
+- [Alberto_Gilardino.jpg](https://commons.wikimedia.org/wiki/File%3AAlberto_Gilardino.jpg) — Christophe95 — CC BY-SA 3.0
+- [Alec_Georgen_2017.jpg](https://commons.wikimedia.org/wiki/File%3AAlec_Georgen_2017.jpg) — Werner100359 — CC BY-SA 4.0
+- [Aleix_Garcia_Serrano_SBS_Cup_2015_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAleix_Garcia_Serrano_SBS_Cup_2015_%28cropped%29.jpg) — Tam Tam from Shizuoka, JAPAN — CC BY-SA 2.0
 - [Alejandro_Garnacho_7_August_2022_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAlejandro_Garnacho_7_August_2022_%28cropped%29.jpg) — Ardfern — CC BY-SA 4.0
 - [Aleksandar_Pavlovic_Ecuador_v_Germany_25_June_2026-036.jpg](https://commons.wikimedia.org/wiki/File%3AAleksandar_Pavlovic_Ecuador_v_Germany_25_June_2026-036.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Aleksandr_Golovin.jpg](https://commons.wikimedia.org/wiki/File%3AAleksandr_Golovin.jpg) — Кирилл Венедиктов — CC BY-SA 3.0
 - [Aleksei_Isayev_2016.jpg](https://commons.wikimedia.org/wiki/File%3AAleksei_Isayev_2016.jpg) — Екатерина Лаут — CC BY-SA 3.0
 - [Aleksey_Batrakov_Galatasaray_20261123_(2)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AAleksey_Batrakov_Galatasaray_20261123_%282%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Alemaoen2026.png](https://commons.wikimedia.org/wiki/File%3AAlemaoen2026.png) — MaestroDash — CC0
 - [Alessandro_ASSE_losc_2425_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAlessandro_ASSE_losc_2425_%28cropped%29.jpg) — Paté kroute — CC0
+- [Alessandro_Deiola.jpg](https://commons.wikimedia.org/wiki/File%3AAlessandro_Deiola.jpg) — Domenico Cucinella (Doc Cox at Italian Wikipedia) — CC BY-SA 3.0
+- [Alessandro_Rosina_and_Paolo_Zanetti_(Paolo_Zanetti).jpg](https://commons.wikimedia.org/wiki/File%3AAlessandro_Rosina_and_Paolo_Zanetti_%28Paolo_Zanetti%29.jpg) — Riccardo Sabbadini — CC BY-SA 2.5
 - [Alex_Baena_France_v_Spain_7.24.26-024.jpg](https://commons.wikimedia.org/wiki/File%3AAlex_Baena_France_v_Spain_7.24.26-024.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Alex_Cairns_13092025_(5).jpg](https://commons.wikimedia.org/wiki/File%3AAlex_Cairns_13092025_%285%29.jpg) — Timmy96 — CC0
 - [Alex_Freeman_Australia_v_USA_19_June_2026-205_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAlex_Freeman_Australia_v_USA_19_June_2026-205_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Alex_Grimaldo_Argentina_v_Spain_19_July_2026-314.jpg](https://commons.wikimedia.org/wiki/File%3AAlex_Grimaldo_Argentina_v_Spain_19_July_2026-314.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Alex_Jimenez_00-02-07.99.png](https://commons.wikimedia.org/wiki/File%3AAlex_Jimenez_00-02-07.99.png) — AFC Bournemouth — CC BY 3.0
 - [Alex_Meret_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAlex_Meret_%28cropped%29.jpg) — Rapallo80 — CC BY-SA 4.0
+- [Alex_Palmer.png](https://commons.wikimedia.org/wiki/File%3AAlex_Palmer.png) — James Cracknell — CC BY-SA 4.0
+- [Alex_Scott_09052026_(5).jpg](https://commons.wikimedia.org/wiki/File%3AAlex_Scott_09052026_%285%29.jpg) — Timmy96 — CC0
+- [Alex_Tóth_09052026_(2).jpg](https://commons.wikimedia.org/wiki/File%3AAlex_T%C3%B3th_09052026_%282%29.jpg) — Timmy96 — CC0
 - [Alex_Valle_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada.jpg](https://commons.wikimedia.org/wiki/File%3AAlex_Valle_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada.jpg) — Govern de Catalunya — Attribution
 - [Alexander_Isak_-_Sweden_-_Greece21_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAlexander_Isak_-_Sweden_-_Greece21_%28cropped%29.jpg) — Mikael Hervestad — CC BY-SA 4.0
+- [Alexander_Nubel_Ecuador_v_Germany_25_June_2026-154.jpg](https://commons.wikimedia.org/wiki/File%3AAlexander_Nubel_Ecuador_v_Germany_25_June_2026-154.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Alexander_Schwolow_2023.jpg](https://commons.wikimedia.org/wiki/File%3AAlexander_Schwolow_2023.jpg) — Nonametells — CC BY-SA 4.0
 - [Alexander_Sorloth_France_v_Norway_26_June_26-048.jpg](https://commons.wikimedia.org/wiki/File%3AAlexander_Sorloth_France_v_Norway_26_June_26-048.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Alexandre_Dujeux_2025.png](https://commons.wikimedia.org/wiki/File%3AAlexandre_Dujeux_2025.png) — DIRECT RACING — CC BY 3.0
+- [Alexandre_Penetra_in_2025.jpg](https://commons.wikimedia.org/wiki/File%3AAlexandre_Penetra_in_2025.jpg) — Biso — CC BY-SA 4.0
+- [Alexandre_Phliponeau.jpg](https://commons.wikimedia.org/wiki/File%3AAlexandre_Phliponeau.jpg) — Hypotypose1 — CC BY-SA 4.0
+- [Alexandru_Maxim_-_11_August_2018_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAlexandru_Maxim_-_11_August_2018_%28cropped%29.jpg) — Harpagornis — CC BY-SA 4.0
 - [Alexis_Mac_Allister_Argentina_v_Spain_19_July_2026-162_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAlexis_Mac_Allister_Argentina_v_Spain_19_July_2026-162_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Alexis_Saelemaekers_USMNT_v_Belgium_Mar_28_2026-13_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAlexis_Saelemaekers_USMNT_v_Belgium_Mar_28_2026-13_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Alfonso_Pedraza.jpg](https://commons.wikimedia.org/wiki/File%3AAlfonso_Pedraza.jpg) — Антон Зайцев — CC BY-SA 3.0
+- [Alfred_Duncan.jpg](https://commons.wikimedia.org/wiki/File%3AAlfred_Duncan.jpg) — Pitroipa10 — CC0
+- [Ali_Sowe.jpg](https://commons.wikimedia.org/wiki/File%3AAli_Sowe.jpg) — Артем Гусев — CC BY-SA 3.0
+- [Alieu_Fadera_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAlieu_Fadera_%28cropped%29.jpg) — feguifoot — CC0
+- [Aliou_Dieng_VS_C.F._Monterrey_in_2021_FIFA_Club_World_Cup.jpg](https://commons.wikimedia.org/wiki/File%3AAliou_Dieng_VS_C.F._Monterrey_in_2021_FIFA_Club_World_Cup.jpg) — Mohammad Amin Ansari — CC BY 4.0
 - [Alisson_Becker_Brazil_V_Morocco_13_June_2026-117_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAlisson_Becker_Brazil_V_Morocco_13_June_2026-117_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Aljoscha_Kemlein_(2022).jpg](https://commons.wikimedia.org/wiki/File%3AAljoscha_Kemlein_%282022%29.jpg) — Artur Kraus — CC BY-SA 4.0
 - [Allan-palmeiras-sport-ago-25-4.jpg](https://commons.wikimedia.org/wiki/File%3AAllan-palmeiras-sport-ago-25-4.jpg) — NullReason — CC BY-SA 4.0
+- [Allevinah_asse_sco_2425.png](https://commons.wikimedia.org/wiki/File%3AAllevinah_asse_sco_2425.png) — Paté kroute — CC0
 - [Alphonso_Davies_Canada_v_Qatar_18_June_2026-007_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAlphonso_Davies_Canada_v_Qatar_18_June_2026-007_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Altay_Bayindir_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAltay_Bayindir_%28cropped%29.jpg) — - — CC0
+- [AlvaroShkedinja.png](https://commons.wikimedia.org/wiki/File%3AAlvaroShkedinja.png) — MaestroDash — CC0
+- [Alvaro_Rodriguez_2026.jpg](https://commons.wikimedia.org/wiki/File%3AAlvaro_Rodriguez_2026.jpg) — AFC Bournemouth — CC BY 3.0
 - [Amad_Diallo_Cote_D'Ivoire_v_Ecuador_14_June_2026-256_(cropped_2).jpg](https://commons.wikimedia.org/wiki/File%3AAmad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-256_%28cropped_2%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Amadou_Onana_USMNT_v_Belgium_Mar_28_2026-96_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAmadou_Onana_USMNT_v_Belgium_Mar_28_2026-96_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Amar_Abdirahman_Ahmed_Fatah_2022.jpg](https://commons.wikimedia.org/wiki/File%3AAmar_Abdirahman_Ahmed_Fatah_2022.jpg) — ESTAC Troyes — CC BY 3.0
+- [Amar_Dedić_07112026_(5).jpg](https://commons.wikimedia.org/wiki/File%3AAmar_Dedi%C4%87_07112026_%285%29.jpg) — Timmy96 — CC0
+- [Amar_Gërxhaliu_2024.jpg](https://commons.wikimedia.org/wiki/File%3AAmar_G%C3%ABrxhaliu_2024.jpg) — ManiacOfSport — CC BY-SA 4.0
+- [Amine_Adli_27122025_(4).jpg](https://commons.wikimedia.org/wiki/File%3AAmine_Adli_27122025_%284%29.jpg) — Timmy96 — CC0
+- [Amine_Sbai_Brazil_V_Morocco_13_June_2026-64.jpg](https://commons.wikimedia.org/wiki/File%3AAmine_Sbai_Brazil_V_Morocco_13_June_2026-64.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [AmirRichardson.jpg](https://commons.wikimedia.org/wiki/File%3AAmirRichardson.jpg) — Nawfel Ajari — CC BY-SA 4.0
+- [Amir_Murillo_England_v_Panama_27_June_26-002_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAmir_Murillo_England_v_Panama_27_June_26-002_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Anan_Khalaili_RUSG_2026.jpg](https://commons.wikimedia.org/wiki/File%3AAnan_Khalaili_RUSG_2026.jpg) — Sidney.Cortez — CC BY-SA 4.0
 - [Anastasios_Douvikas_2_(06-09-2022)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAnastasios_Douvikas_2_%2806-09-2022%29_%28cropped%29.jpg) — Niels98 — CC BY-SA 4.0
+- [Anciens_du_RC_Lens_-_Anciens_du_Lille_OSC_(01-04-2017)_17.jpg](https://commons.wikimedia.org/wiki/File%3AAnciens_du_RC_Lens_-_Anciens_du_Lille_OSC_%2801-04-2017%29_17.jpg) — Supporterhéninois — CC0
+- [Ander_Barrenetxea_2018.jpg](https://commons.wikimedia.org/wiki/File%3AAnder_Barrenetxea_2018.jpg) — Giovanni Batista Rodriguez from San Sebastian-Donostia, España — CC BY-SA 2.0
+- [Ander_Gevara_1.jpg](https://commons.wikimedia.org/wiki/File%3AAnder_Gevara_1.jpg) — Giovanni Batista Rodriguez from San Sebastian-Donostia, España — CC BY-SA 2.0
 - [Anders_Bærtelsen_21_Viking_FK_UECL_20250813_(1).jpg](https://commons.wikimedia.org/wiki/File%3AAnders_B%C3%A6rtelsen_21_Viking_FK_UECL_20250813_%281%29.jpg) — Zafer — CC BY 4.0
 - [Andoni_Iraola_Liverpool_FC_20261103_(3).JPG](https://commons.wikimedia.org/wiki/File%3AAndoni_Iraola_Liverpool_FC_20261103_%283%29.JPG) — User:Zafer — CC BY-SA 4.0
 - [Andraz_Sporar.jpg](https://commons.wikimedia.org/wiki/File%3AAndraz_Sporar.jpg) — Антон Зайцев — CC BY-SA 3.0
 - [Andreas_Christensen_2019.jpg](https://commons.wikimedia.org/wiki/File%3AAndreas_Christensen_2019.jpg) — Антон Зайцев — CC BY-SA 3.0
+- [Andreas_Gianniotis_1_Kasımpaşa_SK_20260130.jpg](https://commons.wikimedia.org/wiki/File%3AAndreas_Gianniotis_1_Kas%C4%B1mpa%C5%9Fa_SK_20260130.jpg) — Zafer — CC BY 4.0
+- [Andrei_Borza_-_Petrolul_Ploiesti_vs_Rapid_Bucuresti,_15_Dec_2023.jpg](https://commons.wikimedia.org/wiki/File%3AAndrei_Borza_-_Petrolul_Ploiesti_vs_Rapid_Bucuresti%2C_15_Dec_2023.jpg) — 8Dodo8 — Public domain
+- [Andrej_Kramaric_Croatia_v_Portugal_2_July_2026-014.jpg](https://commons.wikimedia.org/wiki/File%3AAndrej_Kramaric_Croatia_v_Portugal_2_July_2026-014.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Andres_Andrade_England_v_Panama_27_June_26-107.jpg](https://commons.wikimedia.org/wiki/File%3AAndres_Andrade_England_v_Panama_27_June_26-107.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Andres_Garcia_April_2026.jpg](https://commons.wikimedia.org/wiki/File%3AAndres_Garcia_April_2026.jpg) — MintyGel — CC0
 - [Andriy_Lunin,_Real_Madrid,_2022.jpg](https://commons.wikimedia.org/wiki/File%3AAndriy_Lunin%2C_Real_Madrid%2C_2022.jpg) — Fotografías Archimadrid.es — CC BY 2.0
+- [André_Onana.jpg](https://commons.wikimedia.org/wiki/File%3AAndr%C3%A9_Onana.jpg) — Franco237 — CC BY-SA 4.0
 - [Andy_Diouf_ASSE_RCL_2425.jpg](https://commons.wikimedia.org/wiki/File%3AAndy_Diouf_ASSE_RCL_2425.jpg) — Paté kroute — CC0
+- [Andy_Robertson_Scotland_v_Bolivia_6_June_2026-43.jpg](https://commons.wikimedia.org/wiki/File%3AAndy_Robertson_Scotland_v_Bolivia_6_June_2026-43.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Ange-Yoan_Bonny_Cote_D'Ivoire_v_Ecuador_14_June_2026-54.jpg](https://commons.wikimedia.org/wiki/File%3AAnge-Yoan_Bonny_Cote_D%27Ivoire_v_Ecuador_14_June_2026-54.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Angelo_Stiller_Ecuador_v_Germany_25_June_2026-233_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAngelo_Stiller_Ecuador_v_Germany_25_June_2026-233_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Anis_Soubeir.jpg](https://commons.wikimedia.org/wiki/File%3AAnis_Soubeir.jpg) — Biso — CC BY-SA 4.0
+- [Anouar-El-Azzouzi-2025.jpg](https://commons.wikimedia.org/wiki/File%3AAnouar-El-Azzouzi-2025.jpg) — Fuguito — CC BY-SA 4.0
+- [Ante_Budimir_Croatia_v_Portugal_2_July_2026-034.jpg](https://commons.wikimedia.org/wiki/File%3AAnte_Budimir_Croatia_v_Portugal_2_July_2026-034.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Anthony_Elanga_France_v_Sweden_6.30.26-040.jpg](https://commons.wikimedia.org/wiki/File%3AAnthony_Elanga_France_v_Sweden_6.30.26-040.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Anthony_Gordon_England_v_Ghana_23_June_2026-017_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAnthony_Gordon_England_v_Ghana_23_June_2026-017_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Anthony_Jung.JPG](https://commons.wikimedia.org/wiki/File%3AAnthony_Jung.JPG) — Christian Bier — CC BY-SA 4.0
+- [Anthony_Oyono_2_G_-_Frosinone_Calcio_-_MGP_5711_AF.jpg](https://commons.wikimedia.org/wiki/File%3AAnthony_Oyono_2_G_-_Frosinone_Calcio_-_MGP_5711_AF.jpg) — Antonio Fraioli — CC BY-SA 4.0
+- [Antoine_Mendy_France_v_Senegal_16_June_2026-228_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAntoine_Mendy_France_v_Senegal_16_June_2026-228_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Antoine_Semenyo_England_v_Ghana_23_June_2026-209_(cropped2).jpg](https://commons.wikimedia.org/wiki/File%3AAntoine_Semenyo_England_v_Ghana_23_June_2026-209_%28cropped2%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Anton_Stach_13092025_(1).jpg](https://commons.wikimedia.org/wiki/File%3AAnton_Stach_13092025_%281%29.jpg) — Timmy96 — CC0
+- [Antonee_Robinson_Australia_v_USA_19_June_2026-24_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAntonee_Robinson_Australia_v_USA_19_June_2026-24_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Antoni_Milambo_22112026_(2).jpg](https://commons.wikimedia.org/wiki/File%3AAntoni_Milambo_22112026_%282%29.jpg) — Timmy96 — CC0
 - [Antonio_Nusa_Morocco_v_Norway_7_June_2026-110_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAntonio_Nusa_Morocco_v_Norway_7_June_2026-110_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Antonio_Rudiger_Ecuador_v_Germany_25_June_2026-002.jpg](https://commons.wikimedia.org/wiki/File%3AAntonio_Rudiger_Ecuador_v_Germany_25_June_2026-002.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Antonio_rcl_asse_2425.png](https://commons.wikimedia.org/wiki/File%3AAntonio_rcl_asse_2425.png) — Paté kroute — CC0
 - [Antony_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAntony_%28cropped%29.jpg) — FotosLaLiga — CC BY-SA 4.0
+- [António_Silva_USMNT_v_Portugal_Mar_31_2026-19_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAnt%C3%B3nio_Silva_USMNT_v_Portugal_Mar_31_2026-19_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Ao_Tanaka_13092025_(1)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAo_Tanaka_13092025_%281%29_%28cropped%29.jpg) — Timmy96 — CC0
 - [Archie_Brown_3_Fenerbahçe_20260805_(9)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AArchie_Brown_3_Fenerbah%C3%A7e_20260805_%289%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
 - [Arda_Güler_2025_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AArda_G%C3%BCler_2025_%28cropped%29.jpg) — LawEnthusiast — CC BY-SA 4.0
 - [Arda_Ünyay_Galatasaray_20261123_(5)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AArda_%C3%9Cnyay_Galatasaray_20261123_%285%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Argentina_national_football_team_-_2_-_2022_(Guido_Rodríguez).jpg](https://commons.wikimedia.org/wiki/File%3AArgentina_national_football_team_-_2_-_2022_%28Guido_Rodr%C3%ADguez%29.jpg) — Argentina.gob.ar — CC BY 4.0
+- [Argibide.jpg](https://commons.wikimedia.org/wiki/File%3AArgibide.jpg) — Daeri — CC0
 - [Arild_Østbø_1_Viking_FK_UECL_20250813_(1).jpg](https://commons.wikimedia.org/wiki/File%3AArild_%C3%98stb%C3%B8_1_Viking_FK_UECL_20250813_%281%29.jpg) — Zafer — CC BY 4.0
+- [Arnaut_danjuma_groeneveld-1589618839.jpg](https://commons.wikimedia.org/wiki/File%3AArnaut_danjuma_groeneveld-1589618839.jpg) — Corne van Rossum — CC BY-SA 4.0
+- [Aro_Muric.jpg](https://commons.wikimedia.org/wiki/File%3AAro_Muric.jpg) — COYB123 — CC0
+- [Arsen_Zakharyan_2021_v_Zenit.jpg](https://commons.wikimedia.org/wiki/File%3AArsen_Zakharyan_2021_v_Zenit.jpg) — Анна Нэсси — CC BY-SA 3.0
 - [Arsenal_v_Everton_-_52223142689_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AArsenal_v_Everton_-_52223142689_%28cropped%29.jpg) — Maryland GovPics — CC BY 2.0
+- [Artem_Dovbyk_2025_(cropped).jpeg](https://commons.wikimedia.org/wiki/File%3AArtem_Dovbyk_2025_%28cropped%29.jpeg) — Original:  LittleWhites / Derivative work:  Danyele — CC BY-SA 4.0
+- [Arthur-2025.jpg](https://commons.wikimedia.org/wiki/File%3AArthur-2025.jpg) — Fuguito — CC BY-SA 4.0
+- [Arthur_Atta_25072026_(2).jpg](https://commons.wikimedia.org/wiki/File%3AArthur_Atta_25072026_%282%29.jpg) — Timmy96 — CC0
+- [Arthur_Masuaku,_2023_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AArthur_Masuaku%2C_2023_%28cropped%29.jpg) — Beşiktaş JK — CC BY 2.0
+- [Arthur_Theate_USMNT_v_Belgium_Mar_28_2026-22_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AArthur_Theate_USMNT_v_Belgium_Mar_28_2026-22_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Asian_Nations_Cup_-_Jordan_and_South_Korea_(74)_(cropped)_2.jpg](https://commons.wikimedia.org/wiki/File%3AAsian_Nations_Cup_-_Jordan_and_South_Korea_%2874%29_%28cropped%29_2.jpg) — M.Sadegh Nikgostar — CC BY 4.0
+- [Asier_Otsanbela.jpg](https://commons.wikimedia.org/wiki/File%3AAsier_Otsanbela.jpg) — Daeri — CC0
+- [Asier_Villalibre_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAsier_Villalibre_%28cropped%29.jpg) — Alberto Cabello Mayero — CC BY-SA 4.0
 - [Assan_Ouedraogo_Ecuador_v_Germany_25_June_2026-155_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAssan_Ouedraogo_Ecuador_v_Germany_25_June_2026-155_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Assane_Diao_France_v_Senegal_16_June_2026-241.jpg](https://commons.wikimedia.org/wiki/File%3AAssane_Diao_France_v_Senegal_16_June_2026-241.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Assignon_asse_srfc_2425.png](https://commons.wikimedia.org/wiki/File%3AAssignon_asse_srfc_2425.png) — Paté kroute — CC0
 - [Atakan_karazor.jpg](https://commons.wikimedia.org/wiki/File%3AAtakan_karazor.jpg) — Jeollo von VfB-exklusiv.de — CC BY 3.0
+- [Audax_Italiano_v_Colo-Colo_20200209_42.jpg](https://commons.wikimedia.org/wiki/File%3AAudax_Italiano_v_Colo-Colo_20200209_42.jpg) — Carlos Figueroa — CC BY-SA 4.0
 - [Aurelien_Tchouameni_France_v_Senegal_16_June_2026-447_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAurelien_Tchouameni_France_v_Senegal_16_June_2026-447_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Austria_U-18_vs._Netherlands_U-18_2017-03-23_(060).jpg](https://commons.wikimedia.org/wiki/File%3AAustria_U-18_vs._Netherlands_U-18_2017-03-23_%28060%29.jpg) — Steindy (talk) 23:00, 30 March 2017 (UTC) — CC BY 3.0
 - [Austria_U-18_vs._Netherlands_U-18_2017-03-23_(094).jpg](https://commons.wikimedia.org/wiki/File%3AAustria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg) — Steindy (talk) 23:03, 30 March 2017 (UTC) — CC BY 3.0
+- [Austria_U21_vs._Turkey_U21_20131114_(061).jpg](https://commons.wikimedia.org/wiki/File%3AAustria_U21_vs._Turkey_U21_20131114_%28061%29.jpg) — Steindy (talk) 13:35, 18 November 2013 (UTC) — CC BY-SA 3.0
+- [Austria_national_under-21_football_team_-_Teamcamp_June_2017_(053).jpg](https://commons.wikimedia.org/wiki/File%3AAustria_national_under-21_football_team_-_Teamcamp_June_2017_%28053%29.jpg) — Steindy (talk) 10:36, 30 June 2017 (UTC) — CC BY-SA 4.0
+- [Austria_national_under-21_football_team_-_Teamcamp_June_2017_(057).jpg](https://commons.wikimedia.org/wiki/File%3AAustria_national_under-21_football_team_-_Teamcamp_June_2017_%28057%29.jpg) — Steindy (talk) 10:36, 30 June 2017 (UTC) — CC BY-SA 4.0
+- [Austria_national_under-21_football_team_-_Teamcamp_June_2017_(110).jpg](https://commons.wikimedia.org/wiki/File%3AAustria_national_under-21_football_team_-_Teamcamp_June_2017_%28110%29.jpg) — Steindy (talk) 10:41, 30 June 2017 (UTC) — CC BY-SA 4.0
 - [Austria_national_under-21_football_team_-_Teamcamp_November_2015_(114).jpg](https://commons.wikimedia.org/wiki/File%3AAustria_national_under-21_football_team_-_Teamcamp_November_2015_%28114%29.jpg) — Steindy (talk) 14:07, 12 November 2015 (UTC) — CC BY-SA 3.0
+- [Austria_national_under-21_football_team_-_Teamcamp_October_2019_(31).jpg](https://commons.wikimedia.org/wiki/File%3AAustria_national_under-21_football_team_-_Teamcamp_October_2019_%2831%29.jpg) — --Steindy (talk) 18:31, 13 October 2019 (UTC) — CC BY-SA 4.0
 - [Austria_national_under-21_football_team_-_Teamcamp_October_2019_(61)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAustria_national_under-21_football_team_-_Teamcamp_October_2019_%2861%29_%28cropped%29.jpg) — --Steindy (talk) 18:48, 13 October 2019 (UTC) — CC BY-SA 4.0
+- [AxelDisasi_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAxelDisasi_%28cropped%29.jpg) — Ksiamon — CC BY-SA 4.0
+- [Axel_Witsel_USMNT_v_Belgium_Mar_28_2026-34_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAxel_Witsel_USMNT_v_Belgium_Mar_28_2026-34_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Ayden_Heaven_2025.png](https://commons.wikimedia.org/wiki/File%3AAyden_Heaven_2025.png) — AFC Bournemouth — CC BY 4.0
+- [Ayhan_and_Holender_in_the_international_match_(November_2020)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAyhan_and_Holender_in_the_international_match_%28November_2020%29_%28cropped%29.jpg) — mlsz.hu – the official website of the Hungarian Football Federation — Attribution
+- [Aymeric_Laporte_Argentina_v_Spain_19_July_2026-067_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAymeric_Laporte_Argentina_v_Spain_19_July_2026-067_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Ayoze_Perez_20150710.jpg](https://commons.wikimedia.org/wiki/File%3AAyoze_Perez_20150710.jpg) — David J Nelson Sports Photography — CC0
 - [Ayyoub_Bouaddi_Morocco_v_Norway_7_June_2026-71_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAyyoub_Bouaddi_Morocco_v_Norway_7_June_2026-71_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Aáron_-_Espanyol_-_WMES_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AA%C3%A1ron_-_Espanyol_-_WMES_%28cropped%29.jpg) — Harpagornis — CC BY-SA 4.0
+- [B24AMSM0156_(53464507234).jpg](https://commons.wikimedia.org/wiki/File%3AB24AMSM0156_%2853464507234%29.jpg) — Fédération Guinéenne Football — Public domain
+- [BHA_5_v_Espanyol_1_pre_season_30_07_2022_03.jpg](https://commons.wikimedia.org/wiki/File%3ABHA_5_v_Espanyol_1_pre_season_30_07_2022_03.jpg) — jamesboyes — CC BY 2.0
+- [BHA_5_v_Espanyol_1_pre_season_30_07_2022_27_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABHA_5_v_Espanyol_1_pre_season_30_07_2022_27_%28cropped%29.jpg) — jamesboyes — CC BY 2.0
+- [BHA_5_v_Espanyol_1_pre_season_30_07_2022_51_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABHA_5_v_Espanyol_1_pre_season_30_07_2022_51_%28cropped%29.jpg) — jamesboyes — CC BY 2.0
+- [Bafodé_Diakité_27122025_(2).jpg](https://commons.wikimedia.org/wiki/File%3ABafod%C3%A9_Diakit%C3%A9_27122025_%282%29.jpg) — Timmy96 — CC0
+- [Bah_rcl_asse_2425.png](https://commons.wikimedia.org/wiki/File%3ABah_rcl_asse_2425.png) — Paté kroute — CC0
 - [Bakwa_asse_rcsa_2425.jpg](https://commons.wikimedia.org/wiki/File%3ABakwa_asse_rcsa_2425.jpg) — Paté kroute — CC0
 - [Balerdi_asse_om_2425.png](https://commons.wikimedia.org/wiki/File%3ABalerdi_asse_om_2425.png) — Paté kroute — CC0
+- [Bamo_Meite_MHSC.png](https://commons.wikimedia.org/wiki/File%3ABamo_Meite_MHSC.png) — MHSC TV - Montpellier Hérault Sport Club — CC BY 3.0
 - [Bara_Ndiaye_France_v_Senegal_16_June_2026-229_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABara_Ndiaye_France_v_Senegal_16_June_2026-229_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Bard_asse_ogcn_2425.png](https://commons.wikimedia.org/wiki/File%3ABard_asse_ogcn_2425.png) — Paté kroute — CC0
 - [Bart_Nieuwkoop_bij_Feyenoord_(2025).JPG](https://commons.wikimedia.org/wiki/File%3ABart_Nieuwkoop_bij_Feyenoord_%282025%29.JPG) — Hans Reefman — CC BY-SA 4.0
+- [Bart_Verbruggen.png](https://commons.wikimedia.org/wiki/File%3ABart_Verbruggen.png) — AFC Bournemouth — CC BY 4.0
+- [Bartol_Franjić.jpg](https://commons.wikimedia.org/wiki/File%3ABartol_Franji%C4%87.jpg) — Mykola Tys — CC BY 4.0
+- [Bartosz_Mrozek_Lech_Poznań_2023.jpg](https://commons.wikimedia.org/wiki/File%3ABartosz_Mrozek_Lech_Pozna%C5%84_2023.jpg) — Klapi — CC BY-SA 4.0
+- [Barça_-_Napoli_-_20140806_-_14_-_Duvan_Zapata.jpg](https://commons.wikimedia.org/wiki/File%3ABar%C3%A7a_-_Napoli_-_20140806_-_14_-_Duvan_Zapata.jpg) — Clément Bucco-Lechat — CC BY-SA 3.0
 - [Barış_Alper_Yılmaz_Galatasaray_20261123_(1)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3ABar%C4%B1%C5%9F_Alper_Y%C4%B1lmaz_Galatasaray_20261123_%281%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Bazoumana_Toure_Cote_D'Ivoire_v_Ecuador_14_June_2026-50.jpg](https://commons.wikimedia.org/wiki/File%3ABazoumana_Toure_Cote_D%27Ivoire_v_Ecuador_14_June_2026-50.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Bedirhan_Çetin_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABedirhan_%C3%87etin_%28cropped%29.jpg) — Samsunspor — CC BY 4.0
+- [Belkebla_asse_sco_2425.png](https://commons.wikimedia.org/wiki/File%3ABelkebla_asse_sco_2425.png) — Paté kroute — CC0
+- [Belkhdim_asse_sco_2425.png](https://commons.wikimedia.org/wiki/File%3ABelkhdim_asse_sco_2425.png) — Paté kroute — CC0
+- [Ben_Chilwell_2020.jpg](https://commons.wikimedia.org/wiki/File%3ABen_Chilwell_2020.jpg) — Дмитрий Пукалик — CC BY-SA 3.0
+- [Ben_Davies_in_Austria_vs._Wales_2016-10-06_(118)_02.jpg](https://commons.wikimedia.org/wiki/File%3ABen_Davies_in_Austria_vs._Wales_2016-10-06_%28118%29_02.jpg) — Steindy (talk) 16:11, 10 November 2016 (UTC) — CC BY-SA 3.0
+- [Ben_Gannon-Doak_Scotland_v_Bolivia_6_June_2026-68_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABen_Gannon-Doak_Scotland_v_Bolivia_6_June_2026-68_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Ben_White_2018.jpg](https://commons.wikimedia.org/wiki/File%3ABen_White_2018.jpg) — James Boyes from UK — CC BY 2.0
+- [Ben_Wilson_2018.jpg](https://commons.wikimedia.org/wiki/File%3ABen_Wilson_2018.jpg) — Bradford City AFC — CC BY 3.0
+- [BenarPrados2022.jpg](https://commons.wikimedia.org/wiki/File%3ABenarPrados2022.jpg) — Montxohache — CC BY-SA 4.0
+- [BenatGerenabarrena2022_1.jpg](https://commons.wikimedia.org/wiki/File%3ABenatGerenabarrena2022_1.jpg) — Montxohache — CC BY-SA 4.0
 - [Benevento_-_Milan_(brignoli).jpg](https://commons.wikimedia.org/wiki/File%3ABenevento_-_Milan_%28brignoli%29.jpg) — Alexdevil — CC BY-SA 4.0
+- [Benjamin_Bouchouari.jpg](https://commons.wikimedia.org/wiki/File%3ABenjamin_Bouchouari.jpg) — Nawfel Ajari — CC BY-SA 4.0
+- [Benjamin_Cremaschi_NE_Revolution_Inter_Miami_7.9.25-014_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABenjamin_Cremaschi_NE_Revolution_Inter_Miami_7.9.25-014_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Benjamin_Henrichs_for_RB_Leipzig_in_2022_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABenjamin_Henrichs_for_RB_Leipzig_in_2022_%28cropped%29.jpg) — Steffen Prößdorf — CC BY-SA 4.0
+- [Benjamin_Lecomte_07112026_(1).jpg](https://commons.wikimedia.org/wiki/File%3ABenjamin_Lecomte_07112026_%281%29.jpg) — Timmy96 — CC0
 - [Benjamin_Pavard_20180709.jpg](https://commons.wikimedia.org/wiki/File%3ABenjamin_Pavard_20180709.jpg) — Кирилл Венедиктов — CC BY-SA 3.0
 - [Benjamin_andre_asse_losc_2425_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABenjamin_andre_asse_losc_2425_%28cropped%29.jpg) — Paté kroute — CC0
 - [Benoît_Badiashile_FIFA_Club_World_Cup_final_extraction_2.jpg](https://commons.wikimedia.org/wiki/File%3ABeno%C3%AEt_Badiashile_FIFA_Club_World_Cup_final_extraction_2.jpg) — The White House — Public domain
 - [Beraldo_asse_psg_2425.png](https://commons.wikimedia.org/wiki/File%3ABeraldo_asse_psg_2425.png) — Paté kroute — CC0
 - [Berat_Luş_Galatasaray_20261123_(7)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3ABerat_Lu%C5%9F_Galatasaray_20261123_%287%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Berat_Özdemir_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABerat_%C3%96zdemir_%28cropped%29.jpg) — Antalyaspor A.Ş. — CC BY 2.0
+- [Berkan_Kutlu_2021.jpg](https://commons.wikimedia.org/wiki/File%3ABerkan_Kutlu_2021.jpg) — Анна Нэсси - kimdir — CC BY-SA 3.0
+- [Berkay_oezcan.jpg](https://commons.wikimedia.org/wiki/File%3ABerkay_oezcan.jpg) — Jeollo von https://www.vfb-exklusiv.de — CC BY-SA 3.0
 - [Berke_Özer_(2021-22_Süper_Lig)_(cropped).png](https://commons.wikimedia.org/wiki/File%3ABerke_%C3%96zer_%282021-22_S%C3%BCper_Lig%29_%28cropped%29.png) — beIN SPORTS Türkiye — CC BY 3.0
 - [Bernardo_Silva_Croatia_v_Portugal_2_July_2026-238.jpg](https://commons.wikimedia.org/wiki/File%3ABernardo_Silva_Croatia_v_Portugal_2_July_2026-238.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Bernd_Leno_07112026_(2).jpg](https://commons.wikimedia.org/wiki/File%3ABernd_Leno_07112026_%282%29.jpg) — Timmy96 — CC0
+- [Bertuğ_Yıldırım_2_20220810_3_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABertu%C4%9F_Y%C4%B1ld%C4%B1r%C4%B1m_2_20220810_3_%28cropped%29.jpg) — Astro medya  Org. Ltd. ŞTİ. — CC BY 2.0
+- [Besnik_Hasi_2016_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABesnik_Hasi_2016_%28cropped%29.jpg) — Богдан Заяць — CC BY-SA 3.0
+- [Biereth_asse_asm_2425.png](https://commons.wikimedia.org/wiki/File%3ABiereth_asse_asm_2425.png) — Paté kroute — CC0
+- [Bilal_Boutobba.jpg](https://commons.wikimedia.org/wiki/File%3ABilal_Boutobba.jpg) — 34 super héros — CC BY-SA 4.0
 - [Bilal_El_Khannouss_France_v_Morocco_9_July_2026-006.jpg](https://commons.wikimedia.org/wiki/File%3ABilal_El_Khannouss_France_v_Morocco_9_July_2026-006.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Billy_Gilmour_2021-08-07_1_(cropped)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABilly_Gilmour_2021-08-07_1_%28cropped%29_%28cropped%29.jpg) — Mattythewhite — CC BY-SA 4.0
 - [Bizot_asse_sb_2425.png](https://commons.wikimedia.org/wiki/File%3ABizot_asse_sb_2425.png) — Paté kroute — CC0
 - [Bjarte_Lunde_Aarsheim_Viking_FK_UECL_20250813_(2).jpg](https://commons.wikimedia.org/wiki/File%3ABjarte_Lunde_Aarsheim_Viking_FK_UECL_20250813_%282%29.jpg) — Zafer — CC BY 4.0
+- [Blas_asse_srfc_2425.png](https://commons.wikimedia.org/wiki/File%3ABlas_asse_srfc_2425.png) — Paté kroute — CC0
+- [Bobby_Thomas.png](https://commons.wikimedia.org/wiki/File%3ABobby_Thomas.png) — MilesaMFC — CC0
+- [Boga_asse_ogcn_2425.png](https://commons.wikimedia.org/wiki/File%3ABoga_asse_ogcn_2425.png) — Paté kroute — CC0
+- [Boniface_Jr.jpg](https://commons.wikimedia.org/wiki/File%3ABoniface_Jr.jpg) — Yoroudhgd — CC0
+- [Borja_Iglesias_Argentina_v_Spain_19_July_2026-253_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABorja_Iglesias_Argentina_v_Spain_19_July_2026-253_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Borja_Mayoral_2016.png](https://commons.wikimedia.org/wiki/File%3ABorja_Mayoral_2016.png) — Real Madrid — CC BY 3.0
+- [Boudaoui_asse_ogcn_2425.png](https://commons.wikimedia.org/wiki/File%3ABoudaoui_asse_ogcn_2425.png) — Paté kroute — CC0
+- [Boulaye_Dia_Reims_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABoulaye_Dia_Reims_%28cropped%29.jpg) — Bigmatbasket — CC BY-SA 4.0
+- [Boulhendi_asse_ogcn_2425.png](https://commons.wikimedia.org/wiki/File%3ABoulhendi_asse_ogcn_2425.png) — Paté kroute — CC0
 - [Bradley_Barcola_France_v_Spain_7.24.26-112_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Brahim_Diaz_Morocco_v_Norway_7_June_2026-36_(cropped_3-4).jpg](https://commons.wikimedia.org/wiki/File%3ABrahim_Diaz_Morocco_v_Norway_7_June_2026-36_%28cropped_3-4%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Brandon_Austin_in_training_25-08-2019.jpeg](https://commons.wikimedia.org/wiki/File%3ABrandon_Austin_in_training_25-08-2019.jpeg) — Govvy — CC BY-SA 4.0
 - [Brandon_Mechele_Belgium_v_USA_6_July_2026-003.jpg](https://commons.wikimedia.org/wiki/File%3ABrandon_Mechele_Belgium_v_USA_6_July_2026-003.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Brandon_Thomas-Asante_England_v_Ghana_23_June_2026-109.jpg](https://commons.wikimedia.org/wiki/File%3ABrandon_Thomas-Asante_England_v_Ghana_23_June_2026-109.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Brassier_asse_om_2425.png](https://commons.wikimedia.org/wiki/File%3ABrassier_asse_om_2425.png) — Paté kroute — CC0
+- [Bremer_Brazil_V_Morocco_13_June_2026-143_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABremer_Brazil_V_Morocco_13_June_2026-143_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Brenden_Aaronson_Australia_v_USA_19_June_2026-69.jpg](https://commons.wikimedia.org/wiki/File%3ABrenden_Aaronson_Australia_v_USA_19_June_2026-69.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Brennan_Johnson_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABrennan_Johnson_%28cropped%29.jpg) — OhNoNotYouAgain — CC BY-SA 4.0
+- [Brentford_v_AFC_Bournemouth_27122025_(Kayode).jpg](https://commons.wikimedia.org/wiki/File%3ABrentford_v_AFC_Bournemouth_27122025_%28Kayode%29.jpg) — Timmy96 — CC0
+- [Brian_Brobbey.jpg](https://commons.wikimedia.org/wiki/File%3ABrian_Brobbey.jpg) — Timmy96 — CC BY-SA 4.0
 - [Brian_Madjo_July_2026_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABrian_Madjo_July_2026_%28cropped%29.jpg) — MintyGel — CC BY 4.0
+- [Brice_Samba_France_v_Senegal_16_June_2026-280_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABrice_Samba_France_v_Senegal_16_June_2026-280_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Brooke_Norton-Cuffy_2026.jpg](https://commons.wikimedia.org/wiki/File%3ABrooke_Norton-Cuffy_2026.jpg) — Timmy96 — CC0
+- [Bruno-Petkovic.png](https://commons.wikimedia.org/wiki/File%3ABruno-Petkovic.png) — PIXSELL — CC BY 3.0
+- [BrunoGenesio2020.png](https://commons.wikimedia.org/wiki/File%3ABrunoGenesio2020.png) — Sebastien Lucas — CC BY-SA 4.0
 - [Bruno_Fernandes_USMNT_v_Portugal_Mar_31_2026-27_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABruno_Fernandes_USMNT_v_Portugal_Mar_31_2026-27_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Bruno_Guimaraes_Brazil_V_Morocco_13_June_2026-78_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABruno_Guimaraes_Brazil_V_Morocco_13_June_2026-78_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Bryan-Cristante-2023.jpg](https://commons.wikimedia.org/wiki/File%3ABryan-Cristante-2023.jpg) — Werner100359 — CC BY-SA 4.0
 - [Bryan_Mbeumo_00-02-31.18.png](https://commons.wikimedia.org/wiki/File%3ABryan_Mbeumo_00-02-31.18.png) — AFC Bournemouth — CC BY 3.0
 - [Bukayo_Saka_England_v_Ghana_23_June_2026-057_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABukayo_Saka_England_v_Ghana_23_June_2026-057_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Burak_Yılmaz_20231008_3_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABurak_Y%C4%B1lmaz_20231008_3_%28cropped%29.jpg) — Beşiktaş JK — CC BY 2.0
+- [Butland_2018.jpg](https://commons.wikimedia.org/wiki/File%3AButland_2018.jpg) — Антон Зайцев — CC BY-SA 3.0
+- [CAN_2023RD_Congo_2-1_Guinée_9939_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ACAN_2023RD_Congo_2-1_Guin%C3%A9e_9939_%28cropped%29.jpg) — feguifoot — CC0
+- [CFR_Cluj_-_Lazio_0-0_(52708190375)_(Mario_Gila).png](https://commons.wikimedia.org/wiki/File%3ACFR_Cluj_-_Lazio_0-0_%2852708190375%29_%28Mario_Gila%29.png) — Nuță Lucian from Cluj-Napoca, Romania — CC BY-SA 2.0
+- [CJ_Egan-Riley_26042025_(2).jpg](https://commons.wikimedia.org/wiki/File%3ACJ_Egan-Riley_26042025_%282%29.jpg) — Timmy96 — CC0
+- [CSC_0047_(35151419544)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ACSC_0047_%2835151419544%29_%28cropped%29.jpg) — Giovanni Batista Rodriguez from San Sebastian-Donostia, España — CC BY-SA 2.0
+- [CSC_0149_(29636216028)_Kike_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ACSC_0149_%2829636216028%29_Kike_%28cropped%29.jpg) — Giovanni Batista Rodriguez from San Sebastian-Donostia, España — CC BY-SA 2.0
 - [CSC_0149_(29636216028)_Perez_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ACSC_0149_%2829636216028%29_Perez_%28cropped%29.jpg) — Giovanni Batista Rodriguez from San Sebastian-Donostia, España — CC BY-SA 2.0
 - [CSKA-MU_2017_(15).jpg](https://commons.wikimedia.org/wiki/File%3ACSKA-MU_2017_%2815%29.jpg) — Дмитрий Голубович — CC BY-SA 3.0
+- [CSKA-Roma18_(7).jpg](https://commons.wikimedia.org/wiki/File%3ACSKA-Roma18_%287%29.jpg) — Антон Зайцев — CC BY-SA 3.0
+- [Cagliari2425_(Mattia_Felici).png](https://commons.wikimedia.org/wiki/File%3ACagliari2425_%28Mattia_Felici%29.png) — Sandrino 14 — CC BY-SA 4.0
+- [Caleb_Yirenkyi_England_v_Ghana_23_June_2026-012.jpg](https://commons.wikimedia.org/wiki/File%3ACaleb_Yirenkyi_England_v_Ghana_23_June_2026-012.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Callum_Hudson-Odoi_for_Nottingham_Forest_vs_AS_Monaco_by_Sebastian_Alston_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ACallum_Hudson-Odoi_for_Nottingham_Forest_vs_AS_Monaco_by_Sebastian_Alston_%28cropped%29.jpg) — Sebalston — CC BY 4.0
+- [Callum_Wilson_2023.png](https://commons.wikimedia.org/wiki/File%3ACallum_Wilson_2023.png) — TNT Sports — CC BY 3.0
+- [Calvin_Bassey_01112025_(1).jpg](https://commons.wikimedia.org/wiki/File%3ACalvin_Bassey_01112025_%281%29.jpg) — Timmy96 — CC0
 - [Calvin_Verdonk_(Indonesia-Philippines_11_June_2024).jpg](https://commons.wikimedia.org/wiki/File%3ACalvin_Verdonk_%28Indonesia-Philippines_11_June_2024%29.jpg) — Timnas Indonesia — CC BY 3.0
+- [Camara_asse_sb_2425.png](https://commons.wikimedia.org/wiki/File%3ACamara_asse_sb_2425.png) — Paté kroute — CC0
+- [Camara_asse_sco_2425.png](https://commons.wikimedia.org/wiki/File%3ACamara_asse_sco_2425.png) — Paté kroute — CC0
+- [Cameron_Archer_221202024.jpg](https://commons.wikimedia.org/wiki/File%3ACameron_Archer_221202024.jpg) — Timmy96 — CC0
+- [Can_Bozdoğan_(06-09-2022)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ACan_Bozdo%C4%9Fan_%2806-09-2022%29_%28cropped%29.jpg) — Niels98 — CC BY-SA 4.0
+- [Can_Keleş_20240819_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ACan_Kele%C5%9F_20240819_%28cropped%29.jpg) — ? — CC BY 2.0
+- [Canvot_asse_tfc_2425.png](https://commons.wikimedia.org/wiki/File%3ACanvot_asse_tfc_2425.png) — Paté kroute — CC0
+- [Caoimhín_Kelleher.jpg](https://commons.wikimedia.org/wiki/File%3ACaoimh%C3%ADn_Kelleher.jpg) — Timmy96 — CC BY-SA 4.0
+- [Carl_Starfelt_France_v_Sweden_6.30.26-052.jpg](https://commons.wikimedia.org/wiki/File%3ACarl_Starfelt_France_v_Sweden_6.30.26-052.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Carlos_Baleba_24012026_(2).jpg](https://commons.wikimedia.org/wiki/File%3ACarlos_Baleba_24012026_%282%29.jpg) — Timmy96 — CC0
 - [Carlos_Forbs).jpg](https://commons.wikimedia.org/wiki/File%3ACarlos_Forbs%29.jpg) — Carlo Bruil Fotografie — CC BY 2.0
+- [Carlos_Soler_2020_(cropped).png](https://commons.wikimedia.org/wiki/File%3ACarlos_Soler_2020_%28cropped%29.png) — Valencia CF — CC BY 3.0
 - [Castello_Lukeba_in_2022.png](https://commons.wikimedia.org/wiki/File%3ACastello_Lukeba_in_2022.png) — ESTAC Troyes — CC BY-SA 3.0
+- [Celebration!_(54493257432)_(Jarrad_Branthwaite).jpg](https://commons.wikimedia.org/wiki/File%3ACelebration%21_%2854493257432%29_%28Jarrad_Branthwaite%29.jpg) — Pete from Liverpool, UK — CC BY 2.0
+- [Celil_Yüksel,_27102025_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ACelil_Y%C3%BCksel%2C_27102025_%28cropped%29.jpg) — Samsunspor — CC BY 4.0
+- [Celtic-20240722-018_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ACeltic-20240722-018_%28cropped%29.jpg) — Hameltion — CC BY-SA 4.0
+- [Celtic-20240722-068_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ACeltic-20240722-068_%28cropped%29.jpg) — Hameltion — CC BY-SA 4.0
+- [Cem_Üstündag_6_Kasımpaşa_SK_20260130_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ACem_%C3%9Cst%C3%BCndag_6_Kas%C4%B1mpa%C5%9Fa_SK_20260130_%28cropped%29.jpg) — Zafer — CC BY 4.0
+- [Cengiz_Ünder_2018.jpg](https://commons.wikimedia.org/wiki/File%3ACengiz_%C3%9Cnder_2018.jpg) — Антон Зайцев — CC BY-SA 3.0
 - [Cesar_Blackman_England_v_Panama_27_June_26-177.jpg](https://commons.wikimedia.org/wiki/File%3ACesar_Blackman_England_v_Panama_27_June_26-177.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Chadi_Riad_France_v_Morocco_9_July_2026-079.jpg](https://commons.wikimedia.org/wiki/File%3AChadi_Riad_France_v_Morocco_9_July_2026-079.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Charalampos_Kostoulas_24012026_(2).jpg](https://commons.wikimedia.org/wiki/File%3ACharalampos_Kostoulas_24012026_%282%29.jpg) — Timmy96 — CC0
+- [Chardonnet_asse_sb_2425.png](https://commons.wikimedia.org/wiki/File%3AChardonnet_asse_sb_2425.png) — Paté kroute — CC0
 - [Charis_Lykogiannis_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ACharis_Lykogiannis_%28cropped%29.jpg) — Catherine Kõrtsmik from Tallinn, Estonia — CC BY 2.0
+- [Charles_De_Ketelaere_USMNT_v_Belgium_Mar_28_2026-76_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ACharles_De_Ketelaere_USMNT_v_Belgium_Mar_28_2026-76_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Charles_Vanhoutte_RUSG_2025.jpg](https://commons.wikimedia.org/wiki/File%3ACharles_Vanhoutte_RUSG_2025.jpg) — Sidney.Cortez — CC BY-SA 4.0
+- [Charlie_Hughes_22112026_(5).jpg](https://commons.wikimedia.org/wiki/File%3ACharlie_Hughes_22112026_%285%29.jpg) — Timmy96 — CC0
+- [Charlton_Athletic_v_Rochdale_(2019-05-04_-_2)_(Anfernee_Dijksteel).jpg](https://commons.wikimedia.org/wiki/File%3ACharlton_Athletic_v_Rochdale_%282019-05-04_-_2%29_%28Anfernee_Dijksteel%29.jpg) — Timmy96 — CC BY-SA 4.0
+- [Charly_Alcaraz_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ACharly_Alcaraz_%28cropped%29.jpg) — User:Furnarius in Wikimedia Commons — CC BY-SA 4.0
+- [Che_Adams_Scotland_v_Bolivia_6_June_2026-37_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AChe_Adams_Scotland_v_Bolivia_6_June_2026-37_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Chemsdine_Talbi_Brazil_V_Morocco_13_June_2026-203.jpg](https://commons.wikimedia.org/wiki/File%3AChemsdine_Talbi_Brazil_V_Morocco_13_June_2026-203.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Cher_Ndour.jpg](https://commons.wikimedia.org/wiki/File%3ACher_Ndour.jpg) — ? — CC BY 2.0
 - [Chevalier_ASSE_losc_2425_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AChevalier_ASSE_losc_2425_%28cropped%29.jpg) — Paté kroute — CC0
+- [Chidera_Ejuke_2020.jpg](https://commons.wikimedia.org/wiki/File%3AChidera_Ejuke_2020.jpg) — Антон Зайцев — CC BY-SA 3.0
+- [Chidozie_Awaziem-Nigeria.jpg](https://commons.wikimedia.org/wiki/File%3AChidozie_Awaziem-Nigeria.jpg) — Дмитрий Пукалик — CC BY-SA 3.0
+- [Chile_VS._Australia_(2)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AChile_VS._Australia_%282%29_%28cropped%29.jpg) — Дмитрий Садовников — CC BY-SA 3.0
 - [Chivu2018.jpg](https://commons.wikimedia.org/wiki/File%3AChivu2018.jpg) — Nuță Lucian from Cluj-Napoca, Romania — CC BY-SA 2.0
+- [Cho_asse_ogcn_2425_(cropped).png](https://commons.wikimedia.org/wiki/File%3ACho_asse_ogcn_2425_%28cropped%29.png) — Paté kroute — CC0
+- [Chotard_asse_mhsc_2425.png](https://commons.wikimedia.org/wiki/File%3AChotard_asse_mhsc_2425.png) — Paté kroute — CC0
+- [Chris_Richards_Australia_v_USA_19_June_2026-54_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AChris_Richards_Australia_v_USA_19_June_2026-54_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Chris_Rigg_05092026_(2).jpg](https://commons.wikimedia.org/wiki/File%3AChris_Rigg_05092026_%282%29.jpg) — Timmy96 — CC0
+- [Chris_Wood_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AChris_Wood_%28cropped%29.jpg) — Sebalston — CC BY-SA 4.0
 - [Chris_fuehrich.jpg](https://commons.wikimedia.org/wiki/File%3AChris_fuehrich.jpg) — Jeollo von VfB-exklusiv.de — CC BY 3.0
+- [Christ_Inao_Oulaï_Cote_D'Ivoire_v_Ecuador_14_June_2026-56.jpg](https://commons.wikimedia.org/wiki/File%3AChrist_Inao_Oula%C3%AF_Cote_D%27Ivoire_v_Ecuador_14_June_2026-56.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Christian-Kofane-2025.jpg](https://commons.wikimedia.org/wiki/File%3AChristian-Kofane-2025.jpg) — Fuguito — CC BY-SA 4.0
+- [Christian_Günter_(2025_-_1).jpg](https://commons.wikimedia.org/wiki/File%3AChristian_G%C3%BCnter_%282025_-_1%29.jpg) — James Steakley — CC BY 4.0
+- [Christian_Nørgaard,_Brentford_F.C._footballer,_May_2022.jpg](https://commons.wikimedia.org/wiki/File%3AChristian_N%C3%B8rgaard%2C_Brentford_F.C._footballer%2C_May_2022.jpg) — Ardfern — CC BY-SA 4.0
+- [Christian_Pulisic_USMNT_v_Belgium_Mar_28_2026-73_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AChristian_Pulisic_USMNT_v_Belgium_Mar_28_2026-73_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Christian_Walton_190926.jpg](https://commons.wikimedia.org/wiki/File%3AChristian_Walton_190926.jpg) — COYB123 — CC BY 4.0
+- [Christopher_Operi_Cote_D'Ivoire_v_Ecuador_14_June_2026-29_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AChristopher_Operi_Cote_D%27Ivoire_v_Ecuador_14_June_2026-29_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Christopher_Trimmel_(33832632510)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AChristopher_Trimmel_%2833832632510%29_%28cropped%29.jpg) — Textilvergehen from Berlin, Deutschland (DE) — CC BY 2.0
+- [Christos_Mandas_09052026_(5).jpg](https://commons.wikimedia.org/wiki/File%3AChristos_Mandas_09052026_%285%29.jpg) — Timmy96 — CC0
+- [ChubaAkpom2024.jpg](https://commons.wikimedia.org/wiki/File%3AChubaAkpom2024.jpg) — Carlo Bruil Fotografie — CC BY 2.0
+- [Claudio_winck_inter_Gabriel_Heusi.jpg](https://commons.wikimedia.org/wiki/File%3AClaudio_winck_inter_Gabriel_Heusi.jpg) — Gabriel Heusi/Portal da Copa — CC BY-SA 4.0
+- [Clauss_asse_ogcn_2425.png](https://commons.wikimedia.org/wiki/File%3AClauss_asse_ogcn_2425.png) — Paté kroute — CC0
+- [ClemensRiedel.jpg](https://commons.wikimedia.org/wiki/File%3AClemensRiedel.jpg) — Silesia711 — CC BY-SA 4.0
+- [Club_Atlético_Osasuna_(temp_22-23)_Kike_García,_foto_2.jpg](https://commons.wikimedia.org/wiki/File%3AClub_Atl%C3%A9tico_Osasuna_%28temp_22-23%29_Kike_Garc%C3%ADa%2C_foto_2.jpg) — CAOsasuna — CC BY-SA 4.0
 - [Cody_Gakpo_Liverpool_FC_20261103_(1)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3ACody_Gakpo_Liverpool_FC_20261103_%281%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Cole_Palmer_2025_FIFA_Club_World_Cup_Final.jpg](https://commons.wikimedia.org/wiki/File%3ACole_Palmer_2025_FIFA_Club_World_Cup_Final.jpg) — The White House — Public domain
 - [Conor_Bradley_in_2021.jpg](https://commons.wikimedia.org/wiki/File%3AConor_Bradley_in_2021.jpg) — Biser Todorov — CC BY 4.0
+- [Conor_Gallagher_2024_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AConor_Gallagher_2024_%28cropped%29.jpg) — GrassShoots! — Public domain
+- [Couhaib_driouech-1772637324_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3ACouhaib_driouech-1772637324_%28cropped%29.JPG) — Hans Reefman — CC BY-SA 4.0
+- [Cresswell_asse_tfc_2425.png](https://commons.wikimedia.org/wiki/File%3ACresswell_asse_tfc_2425.png) — Paté kroute — CC0
 - [Cristian_Martinez_England_v_Panama_27_June_26-083.jpg](https://commons.wikimedia.org/wiki/File%3ACristian_Martinez_England_v_Panama_27_June_26-083.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Cristian_Rivero_2021.png](https://commons.wikimedia.org/wiki/File%3ACristian_Rivero_2021.png) — Valencia CF — CC BY 3.0
 - [Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg](https://commons.wikimedia.org/wiki/File%3ACristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Cristian_Volpato_Australia_v_USA_19_June_2026-89.jpg](https://commons.wikimedia.org/wiki/File%3ACristian_Volpato_Australia_v_USA_19_June_2026-89.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Cristiano_Biraghi_Fiorentina_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ACristiano_Biraghi_Fiorentina_%28cropped%29.jpg) — Marzlee7 — CC BY-SA 4.0
+- [Cropped,_Williot_Swedberg,_Hammarby_IF_-_Brage_2021-02-07_30.jpg](https://commons.wikimedia.org/wiki/File%3ACropped%2C_Williot_Swedberg%2C_Hammarby_IF_-_Brage_2021-02-07_30.jpg) — User:Rolandhino1 — CC BY-SA 4.0
 - [Cucho_Hernández,_Colombia_NT_presidential_send-off,_Jun_2026.jpg](https://commons.wikimedia.org/wiki/File%3ACucho_Hern%C3%A1ndez%2C_Colombia_NT_presidential_send-off%2C_Jun_2026.jpg) — Fotografía oficial de la Presidencia de Colombia — Public domain
 - [Cuisance_20250416.jpg](https://commons.wikimedia.org/wiki/File%3ACuisance_20250416.jpg) — Metroit1984 — CC0
 - [Curtis_Jones_in_2022.jpg](https://commons.wikimedia.org/wiki/File%3ACurtis_Jones_in_2022.jpg) — Werner100359 — CC BY-SA 4.0
+- [Cásseres_asse_tfc_2425.png](https://commons.wikimedia.org/wiki/File%3AC%C3%A1sseres_asse_tfc_2425.png) — Paté kroute — CC0
+- [César_Palacios_17102026_(3).jpg](https://commons.wikimedia.org/wiki/File%3AC%C3%A9sar_Palacios_17102026_%283%29.jpg) — Timmy96 — CC0
+- [D'esquerra_a_dreta,_Julián_Araujo_i_Marc_Casadó,_jugadors_del_FCBarcelona_durant_la_gira_de_pretemporada_a_EUA._(05-08-2024)_(cropped2).jpg](https://commons.wikimedia.org/wiki/File%3AD%27esquerra_a_dreta%2C_Juli%C3%A1n_Araujo_i_Marc_Casad%C3%B3%2C_jugadors_del_FCBarcelona_durant_la_gira_de_pretemporada_a_EUA._%2805-08-2024%29_%28cropped2%29.jpg) — Government of Catalonia — Attribution
+- [DK-Lazio_(12).jpg](https://commons.wikimedia.org/wiki/File%3ADK-Lazio_%2812%29.jpg) — Олег Батрак — CC BY-SA 3.0
 - [DONYELL_MALEN_–_2023.08.12_(02).jpg](https://commons.wikimedia.org/wiki/File%3ADONYELL_MALEN_%E2%80%93_2023.08.12_%2802%29.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
+- [DSC_2424_(51299094836)_(gorosabel).jpg](https://commons.wikimedia.org/wiki/File%3ADSC_2424_%2851299094836%29_%28gorosabel%29.jpg) — Giovanni Batista Rodriguez from San Sebastian-Donostia, España — CC BY-SA 2.0
+- [DSC_2424_(51299094836)_(guridi).jpg](https://commons.wikimedia.org/wiki/File%3ADSC_2424_%2851299094836%29_%28guridi%29.jpg) — Giovanni Batista Rodriguez from San Sebastian-Donostia, España — CC BY-SA 2.0
+- [DSC_2448_(51300097850)_(Alex_Remiro).jpg](https://commons.wikimedia.org/wiki/File%3ADSC_2448_%2851300097850%29_%28Alex_Remiro%29.jpg) — Giovanni Batista Rodriguez from San Sebastian-Donostia, España — CC BY-SA 2.0
+- [Daiki_Hashioka_27022024.jpg](https://commons.wikimedia.org/wiki/File%3ADaiki_Hashioka_27022024.jpg) — Pinkd56 — CC0
 - [Daiki_Matsuoka_2019.jpg](https://commons.wikimedia.org/wiki/File%3ADaiki_Matsuoka_2019.jpg) — Pedro  Semitiel — CC BY 2.0
+- [Dan_Agyei_09112025.jpg](https://commons.wikimedia.org/wiki/File%3ADan_Agyei_09112025.jpg) — FootballMetrix — CC0
+- [Dan_Ballard.jpg](https://commons.wikimedia.org/wiki/File%3ADan_Ballard.jpg) — Timmy96 — CC BY-SA 4.0
+- [Dan_Bentley_01112025_(3)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ADan_Bentley_01112025_%283%29_%28cropped%29.jpg) — Timmy96 — CC0
+- [Dan_Burn_England_v_Panama_27_June_26-048.jpg](https://commons.wikimedia.org/wiki/File%3ADan_Burn_England_v_Panama_27_June_26-048.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Dan_zagadou1.jpg](https://commons.wikimedia.org/wiki/File%3ADan_zagadou1.jpg) — Jeollo von VfB-exklusiv.de — CC BY 4.0
+- [Dango_Ouattara_29112025_(1).jpg](https://commons.wikimedia.org/wiki/File%3ADango_Ouattara_29112025_%281%29.jpg) — Timmy96 — CC0
 - [Dani_Ceballos,_Real_Madrid,_2022.jpg](https://commons.wikimedia.org/wiki/File%3ADani_Ceballos%2C_Real_Madrid%2C_2022.jpg) — Fotografías Archimadrid.es — CC BY 2.0
 - [Dani_Olmo_France_v_Spain_7.24.26-176_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ADani_Olmo_France_v_Spain_7.24.26-176_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Daniel_Birligea_-_May_2022_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ADaniel_Birligea_-_May_2022_%28cropped%29.jpg) — Nuță Lucian from Cluj-Napoca, Romania — CC BY-SA 2.0
+- [Daniel_Bragança_2021.png](https://commons.wikimedia.org/wiki/File%3ADaniel_Bragan%C3%A7a_2021.png) — Sporting Clube de Portugal — CC BY 3.0
+- [Daniel_Farke.jpg](https://commons.wikimedia.org/wiki/File%3ADaniel_Farke.jpg) — ZakNelson1995 — CC BY-SA 4.0
+- [Daniel_James_13092025_(5).jpg](https://commons.wikimedia.org/wiki/File%3ADaniel_James_13092025_%285%29.jpg) — Timmy96 — CC0
+- [Daniel_Jebbison_2024.jpg](https://commons.wikimedia.org/wiki/File%3ADaniel_Jebbison_2024.jpg) — AFC Bournemouth — CC BY 3.0
+- [Daniel_Muñoz,_Colombia_NT_presidential_send-off,_Jun_2026.jpg](https://commons.wikimedia.org/wiki/File%3ADaniel_Mu%C3%B1oz%2C_Colombia_NT_presidential_send-off%2C_Jun_2026.jpg) — Fotografía oficial de la Presidencia de Colombia — Public domain
 - [Daniel_Svensson_France_v_Sweden_6.30.26-165.jpg](https://commons.wikimedia.org/wiki/File%3ADaniel_Svensson_France_v_Sweden_6.30.26-165.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Daniel_Thioune.jpg](https://commons.wikimedia.org/wiki/File%3ADaniel_Thioune.jpg) — Fuguito — CC BY 4.0
+- [Daniele_De_Rossi_BGR-ITA_2012.jpg](https://commons.wikimedia.org/wiki/File%3ADaniele_De_Rossi_BGR-ITA_2012.jpg) — Biser Todorov (original picture), Mess (derivative work) — CC BY 3.0
+- [Daniele_Sommariva_TV_SEI,_2022_(cropped).png](https://commons.wikimedia.org/wiki/File%3ADaniele_Sommariva_TV_SEI%2C_2022_%28cropped%29.png) — TV SEI — CC BY 3.0
+- [Danilo_Cataldi_2020.jpg](https://commons.wikimedia.org/wiki/File%3ADanilo_Cataldi_2020.jpg) — Кирилл Венедикто — CC BY-SA 3.0
+- [DannyDaCosta.jpg](https://commons.wikimedia.org/wiki/File%3ADannyDaCosta.jpg) — Silesia711 — CC BY-SA 4.0
+- [Danny_Welbeck_2018-06-13_1.jpg](https://commons.wikimedia.org/wiki/File%3ADanny_Welbeck_2018-06-13_1.jpg) — Кирилл Венедиктов — CC BY-SA 3.0
+- [Dany_Mota,_2020.jpg](https://commons.wikimedia.org/wiki/File%3ADany_Mota%2C_2020.jpg) — Nehme1499 — CC BY-SA 4.0
+- [Dara_O'Shea.png](https://commons.wikimedia.org/wiki/File%3ADara_O%27Shea.png) — MilesaMFC — CC0
+- [Dario_Essugo_Chelsea_AC_Milan_warm_up.jpg](https://commons.wikimedia.org/wiki/File%3ADario_Essugo_Chelsea_AC_Milan_warm_up.jpg) — Oscar0123 — CC BY 4.0
+- [Darko_Gyabi_22112026_(6).jpg](https://commons.wikimedia.org/wiki/File%3ADarko_Gyabi_22112026_%286%29.jpg) — Timmy96 — CC0
+- [Darnellfurlongqpr2017.jpg](https://commons.wikimedia.org/wiki/File%3ADarnellfurlongqpr2017.jpg) — Jrppezza — CC BY-SA 4.0
+- [Darío_Osorio_Universidad_de_Chile_v_O'Higgins_20230807_02.jpg](https://commons.wikimedia.org/wiki/File%3ADar%C3%ADo_Osorio_Universidad_de_Chile_v_O%27Higgins_20230807_02.jpg) — Carlos yo — CC BY-SA 4.0
+- [Das_Mapei_Stadium_von_Reggio_nell`Emilia_(2026)_(Sebastian_Walukiewicz).jpg](https://commons.wikimedia.org/wiki/File%3ADas_Mapei_Stadium_von_Reggio_nell%60Emilia_%282026%29_%28Sebastian_Walukiewicz%29.jpg) — Vincenzo.togni — CC BY 4.0
+- [David_Affengruber_17102026_(1).jpg](https://commons.wikimedia.org/wiki/File%3ADavid_Affengruber_17102026_%281%29.jpg) — Timmy96 — CC0
+- [David_Bates_2018.jpg](https://commons.wikimedia.org/wiki/File%3ADavid_Bates_2018.jpg) — daniel0685 — CC BY 2.0
+- [David_Brooks_in_2024.png](https://commons.wikimedia.org/wiki/File%3ADavid_Brooks_in_2024.png) — AFC Bournemouth — CC BY 3.0
+- [David_Button,_Brentford_FC,_November_2014.jpg](https://commons.wikimedia.org/wiki/File%3ADavid_Button%2C_Brentford_FC%2C_November_2014.jpg) — Jon Candy — CC BY-SA 2.0
+- [David_Herold_(2023-03-19)_72_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ADavid_Herold_%282023-03-19%29_72_%28cropped%29.jpg) — Werner100359 — CC BY-SA 4.0
+- [David_Moller_Wolfe_France_v_Norway_26_June_26-017_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ADavid_Moller_Wolfe_France_v_Norway_26_June_26-017_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [David_Moyes_2025.jpg](https://commons.wikimedia.org/wiki/File%3ADavid_Moyes_2025.jpg) — Toffee TV — CC BY 3.0
 - [David_Neres_2017.jpg](https://commons.wikimedia.org/wiki/File%3ADavid_Neres_2017.jpg) — Agencia de Noticias ANDES — CC BY-SA 2.0
 - [David_Raum_Ecuador_v_Germany_25_June_2026-117.jpg](https://commons.wikimedia.org/wiki/File%3ADavid_Raum_Ecuador_v_Germany_25_June_2026-117.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [David_Raya_Argentina_v_Spain_19_July_2026-003_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ADavid_Raya_Argentina_v_Spain_19_July_2026-003_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [David_Zima_SK_Slavia_Prague_20261019_(2).JPG](https://commons.wikimedia.org/wiki/File%3ADavid_Zima_SK_Slavia_Prague_20261019_%282%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [David_de_Gea_2017.jpg](https://commons.wikimedia.org/wiki/File%3ADavid_de_Gea_2017.jpg) — Кирилл Венедиктов — CC BY-SA 3.0
 - [Davide_Ancelotti_Brazil_V_Morocco_13_June_2026-48.jpg](https://commons.wikimedia.org/wiki/File%3ADavide_Ancelotti_Brazil_V_Morocco_13_June_2026-48.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Davide_Zappacosta_2019.jpg](https://commons.wikimedia.org/wiki/File%3ADavide_Zappacosta_2019.jpg) — Антон Зайцев — CC BY-SA 3.0
+- [Davis_220826.jpg](https://commons.wikimedia.org/wiki/File%3ADavis_220826.jpg) — COYB123 — CC BY 4.0
+- [Dayann_Methalie_05092026_(3).jpg](https://commons.wikimedia.org/wiki/File%3ADayann_Methalie_05092026_%283%29.jpg) — Timmy96 — CC0
 - [Dayot_Upamecano_France_v_Senegal_16_June_2026-402_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ADayot_Upamecano_France_v_Senegal_16_June_2026-402_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [De_Silvestri.jpg](https://commons.wikimedia.org/wiki/File%3ADe_Silvestri.jpg) — AssassinsCreed — CC BY-SA 3.0
+- [De_smet_asse_sr_2425.png](https://commons.wikimedia.org/wiki/File%3ADe_smet_asse_sr_2425.png) — Paté kroute — CC0
+- [Dean_Henderson_England_v_Panama_27_June_26-039.jpg](https://commons.wikimedia.org/wiki/File%3ADean_Henderson_England_v_Panama_27_June_26-039.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Dean_Holden_and_Sergej_Jakirović_17102026_(3)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ADean_Holden_and_Sergej_Jakirovi%C4%87_17102026_%283%29_%28cropped%29.jpg) — Timmy96 — CC0
 - [Dean_Huijsen_2024.jpg](https://commons.wikimedia.org/wiki/File%3ADean_Huijsen_2024.jpg) — AFC Bournemouth — CC BY 3.0
 - [Declan_Rice_England_v_Ghana_23_June_2026-150.jpg](https://commons.wikimedia.org/wiki/File%3ADeclan_Rice_England_v_Ghana_23_June_2026-150.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Deian_Sorescu_-_FCSB_vs_Petrolul_Ploiesti,_2_March_2023.jpg](https://commons.wikimedia.org/wiki/File%3ADeian_Sorescu_-_FCSB_vs_Petrolul_Ploiesti%2C_2_March_2023.jpg) — @8Dodo8 — Public domain
+- [Deivid_washington_nottingham_forest_2023.jpg](https://commons.wikimedia.org/wiki/File%3ADeivid_washington_nottingham_forest_2023.jpg) — Oscarfan123 — CC BY-SA 4.0
+- [Dejan_Ljubicic_-_SC_Wiener_Neustadt_(01).jpg](https://commons.wikimedia.org/wiki/File%3ADejan_Ljubicic_-_SC_Wiener_Neustadt_%2801%29.jpg) — Steindy (talk) 09:35, 19 May 2018 (UTC) — CC BY-SA 4.0
+- [Del_castillo_asse_sb_2425.png](https://commons.wikimedia.org/wiki/File%3ADel_castillo_asse_sb_2425.png) — Paté kroute — CC0
+- [Dembosylla1.jpg](https://commons.wikimedia.org/wiki/File%3ADembosylla1.jpg) — Fédération Guinéenne Football — Public domain
 - [Demichelis_Man_City_1.jpg](https://commons.wikimedia.org/wiki/File%3ADemichelis_Man_City_1.jpg) — CFCUnofficial (Chelsea Debs) — CC BY-SA 2.0
+- [Deniz_Dilmen_98_İstanbul_Başakşehir_FK_20250731_(2).jpg](https://commons.wikimedia.org/wiki/File%3ADeniz_Dilmen_98_%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_FK_20250731_%282%29.jpg) — Zafer — CC BY 4.0
 - [Deniz_Gül_Galatasaray_20261123_(4)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3ADeniz_G%C3%BCl_Galatasaray_20261123_%284%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Deniz_Türüç,_FC_RB_Salzburg_gegen_Kayseri_Spor_Kulübü_(Testspiel,_23._Juli_2019).jpg](https://commons.wikimedia.org/wiki/File%3ADeniz_T%C3%BCr%C3%BC%C3%A7%2C_FC_RB_Salzburg_gegen_Kayseri_Spor_Kul%C3%BCb%C3%BC_%28Testspiel%2C_23._Juli_2019%29.jpg) — Werner100359 — CC BY-SA 4.0
 - [Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ADeniz_Undav_Ecuador_v_Germany_25_June_2026-203_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Dennis_Man_-_23_November_2017.jpg](https://commons.wikimedia.org/wiki/File%3ADennis_Man_-_23_November_2017.jpg) — @el_loko74 — CC BY 4.0
 - [Dennis_Seimen_(2024).jpg](https://commons.wikimedia.org/wiki/File%3ADennis_Seimen_%282024%29.jpg) — FriederRöcklerII — CC0
+- [Deportivo_da_Coruña_-_CD_Castellón,_ida_da_final_da_Primeira_RFEF_2023-24_-_22.jpg](https://commons.wikimedia.org/wiki/File%3ADeportivo_da_Coru%C3%B1a_-_CD_Castell%C3%B3n%2C_ida_da_final_da_Primeira_RFEF_2023-24_-_22.jpg) — Estevoaei — CC BY-SA 4.0
+- [Deportivo_da_Coruña_-_CD_Castellón,_ida_da_final_da_Primeira_RFEF_2023-24_-_32_(Dani_Barcia).jpg](https://commons.wikimedia.org/wiki/File%3ADeportivo_da_Coru%C3%B1a_-_CD_Castell%C3%B3n%2C_ida_da_final_da_Primeira_RFEF_2023-24_-_32_%28Dani_Barcia%29.jpg) — Estevoaei — CC BY-SA 4.0
+- [Deportivo_da_Coruña_-_CD_Castellón,_ida_da_final_da_Primeira_RFEF_2023-24_-_49.jpg](https://commons.wikimedia.org/wiki/File%3ADeportivo_da_Coru%C3%B1a_-_CD_Castell%C3%B3n%2C_ida_da_final_da_Primeira_RFEF_2023-24_-_49.jpg) — Estevoaei — CC BY-SA 4.0
+- [Derek_Cornelius_Canada_v_Qatar_18_June_2026-111_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ADerek_Cornelius_Canada_v_Qatar_18_June_2026-111_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Descamps_asse_ol_2425.png](https://commons.wikimedia.org/wiki/File%3ADescamps_asse_ol_2425.png) — Paté kroute — CC0
 - [Desire_Doue_France_v_Norway_26_June_26-032.jpg](https://commons.wikimedia.org/wiki/File%3ADesire_Doue_France_v_Norway_26_June_26-032.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Di_Gregorio,_Monza_v_Alessandria_(2021)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ADi_Gregorio%2C_Monza_v_Alessandria_%282021%29_%28cropped%29.jpg) — Nehme1499 — CC BY-SA 4.0
+- [Dia_Saba.jpg](https://commons.wikimedia.org/wiki/File%3ADia_Saba.jpg) — Adir Benyamini — CC BY-SA 4.0
 - [Diakhon_asse_sr_2425.png](https://commons.wikimedia.org/wiki/File%3ADiakhon_asse_sr_2425.png) — Paté kroute — CC0
+- [Diarra_asse_ol_2425.png](https://commons.wikimedia.org/wiki/File%3ADiarra_asse_ol_2425.png) — Paté kroute — CC0
 - [Didier_Digard_18-10-2008_1.jpg](https://commons.wikimedia.org/wiki/File%3ADidier_Digard_18-10-2008_1.jpg) — Mattythewhite — CC BY-SA 3.0
+- [Diego_Carlos_2020_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ADiego_Carlos_2020_%28cropped%29.jpg) — Дмитрий Пукалик — CC BY-SA 3.0
 - [Diego_Conde.jpg](https://commons.wikimedia.org/wiki/File%3ADiego_Conde.jpg) — Comunidad de Madrid — CC BY-SA 4.0
+- [Diego_Gomez_France_v_Paraguay_4_July_2026-024.jpg](https://commons.wikimedia.org/wiki/File%3ADiego_Gomez_France_v_Paraguay_4_July_2026-024.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Diego_López_Valencia_2021.png](https://commons.wikimedia.org/wiki/File%3ADiego_L%C3%B3pez_Valencia_2021.png) — Valencia CF — CC BY 3.0
+- [Diego_Moreira_Belgium_v_USA_6_July_2026-157.jpg](https://commons.wikimedia.org/wiki/File%3ADiego_Moreira_Belgium_v_USA_6_July_2026-157.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Diego_Rico_2019.png](https://commons.wikimedia.org/wiki/File%3ADiego_Rico_2019.png) — AFC Bournemouth — CC BY 3.0
+- [Dillon_Phillips_17102026_(4).jpg](https://commons.wikimedia.org/wiki/File%3ADillon_Phillips_17102026_%284%29.jpg) — Timmy96 — CC0
+- [Dimitri_Foulquier.jpg](https://commons.wikimedia.org/wiki/File%3ADimitri_Foulquier.jpg) — Catherine Kõrtsmik from Tallinn, Estonia — CC BY 2.0
+- [Dimitrios_Goutas_05042025_(5).jpg](https://commons.wikimedia.org/wiki/File%3ADimitrios_Goutas_05042025_%285%29.jpg) — Timmy96 — CC0
 - [Diogo_Costa_Croatia_v_Portugal_2_July_2026-188_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ADiogo_Costa_Croatia_v_Portugal_2_July_2026-188_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Diogo_Dalot_USMNT_v_Portugal_Mar_31_2026-12.jpg](https://commons.wikimedia.org/wiki/File%3ADiogo_Dalot_USMNT_v_Portugal_Mar_31_2026-12.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Diogo_Gonçalves_(04.08.2021).jpg](https://commons.wikimedia.org/wiki/File%3ADiogo_Gon%C3%A7alves_%2804.08.2021%29.jpg) — Антон Зайцев — CC BY-SA 3.0
+- [Diogo_Leite.jpg](https://commons.wikimedia.org/wiki/File%3ADiogo_Leite.jpg) — Елена Рыбакова — CC BY-SA 3.0
+- [Diop_asse_ogcn_2425.png](https://commons.wikimedia.org/wiki/File%3ADiop_asse_ogcn_2425.png) — Paté kroute — CC0
+- [Diouf_asse_sr_2425.png](https://commons.wikimedia.org/wiki/File%3ADiouf_asse_sr_2425.png) — Paté kroute — CC0
 - [Djed_Spence_England_v_Ghana_23_June_2026-022.jpg](https://commons.wikimedia.org/wiki/File%3ADjed_Spence_England_v_Ghana_23_June_2026-022.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [DjibrilSow_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ADjibrilSow_%28cropped%29.jpg) — Silesia711 — CC BY-SA 4.0
 - [Dmytro_Kryskiv.jpg](https://commons.wikimedia.org/wiki/File%3ADmytro_Kryskiv.jpg) — Mykola Tys — CC BY 4.0
 - [Dmytro_Riznyk_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ADmytro_Riznyk_%28cropped%29.jpg) — Oleg Dubyna (Олег Дубина) — CC BY-SA 4.0
+- [Dodô_2024.jpg](https://commons.wikimedia.org/wiki/File%3ADod%C3%B4_2024.jpg) — Pitroipa10 — CC0
+- [Dolazak_igrača_Srbije_na_utakmicu_protiv_CG_2_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ADolazak_igra%C4%8Da_Srbije_na_utakmicu_protiv_CG_2_%28cropped%29.jpg) — Vux33 — CC BY-SA 4.0
+- [Domenico_Berardi,_Palazzo_Chigi,_2021.jpg](https://commons.wikimedia.org/wiki/File%3ADomenico_Berardi%2C_Palazzo_Chigi%2C_2021.jpg) — Palazzo Chigi — CC BY 3.0
+- [Dominic_Calvert-Lewin_13092025_(5).jpg](https://commons.wikimedia.org/wiki/File%3ADominic_Calvert-Lewin_13092025_%285%29.jpg) — Timmy96 — CC0
+- [Dominic_Solanke_at_Avatar_fire_and_ash_premiere_London_2025.jpg](https://commons.wikimedia.org/wiki/File%3ADominic_Solanke_at_Avatar_fire_and_ash_premiere_London_2025.jpg) — Amy Martin Photography — CC BY-SA 4.0
 - [Dominik_Livakovic_Croatia_v_Portugal_2_July_2026-063.jpg](https://commons.wikimedia.org/wiki/File%3ADominik_Livakovic_Croatia_v_Portugal_2_July_2026-063.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Dominik_Szoboszlai_04012026_(1).jpg](https://commons.wikimedia.org/wiki/File%3ADominik_Szoboszlai_04012026_%281%29.jpg) — Timmy96 — CC0
+- [Doncaster_Rovers_v_Harrogate_Town_(25th_January_2025)_013.jpg](https://commons.wikimedia.org/wiki/File%3ADoncaster_Rovers_v_Harrogate_Town_%2825th_January_2025%29_013.jpg) — Mtaylor848 — CC BY-SA 4.0
+- [Douglas_Luiz_April_2026_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ADouglas_Luiz_April_2026_%28cropped%29.jpg) — MintyGel — CC0
+- [Doukoure_asse_rcsa_2425.jpg](https://commons.wikimedia.org/wiki/File%3ADoukoure_asse_rcsa_2425.jpg) — Paté kroute — CC0
+- [Doumbia_asse_sb_2425.png](https://commons.wikimedia.org/wiki/File%3ADoumbia_asse_sb_2425.png) — Paté kroute — CC0
 - [Du_Queiroz_in_2025.jpg](https://commons.wikimedia.org/wiki/File%3ADu_Queiroz_in_2025.jpg) — Вячеслав Евдокимов — CC BY-SA 3.0
+- [Duje_Caleta-Car_Croatia_v_Portugal_2_July_2026-019.jpg](https://commons.wikimedia.org/wiki/File%3ADuje_Caleta-Car_Croatia_v_Portugal_2_July_2026-019.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Dušan_Vlahović_20261002_(1)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3ADu%C5%A1an_Vlahovi%C4%87_20261002_%281%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Dwight_McNeil_controls_the_ball.jpg](https://commons.wikimedia.org/wiki/File%3ADwight_McNeil_controls_the_ball.jpg) — Kelvin Stuttard — CC BY-SA 4.0
 - [Dávid_Hancko.jpg](https://commons.wikimedia.org/wiki/File%3AD%C3%A1vid_Hancko.jpg) — Carlo Bruil Fotografie — CC BY 2.0
 - [Dávinson_Sánchez,_Colombia_NT_presidential_send-off,_Jun_2026.jpg](https://commons.wikimedia.org/wiki/File%3AD%C3%A1vinson_S%C3%A1nchez%2C_Colombia_NT_presidential_send-off%2C_Jun_2026.jpg) — Fotografía oficial de la Presidencia de Colombia — Public domain
 - [Eberechi_Eze_England_v_Ghana_23_June_2026-039.jpg](https://commons.wikimedia.org/wiki/File%3AEberechi_Eze_England_v_Ghana_23_June_2026-039.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Ebosse-Jagiellonia.png](https://commons.wikimedia.org/wiki/File%3AEbosse-Jagiellonia.png) — Robert Stępkowski — CC0
+- [Ebrima_Colley_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEbrima_Colley_%28cropped%29.jpg) — Anneprudence — CC0
+- [Edan_Diop.jpg](https://commons.wikimedia.org/wiki/File%3AEdan_Diop.jpg) — Biso — CC BY-SA 4.0
 - [Eder_Militao_2021.jpg](https://commons.wikimedia.org/wiki/File%3AEder_Militao_2021.jpg) — Real Madrid — CC BY 3.0
+- [Eder_Sarabia_2016_2.png](https://commons.wikimedia.org/wiki/File%3AEder_Sarabia_2016_2.png) — Mykel — CC BY 3.0
 - [Ederson_Brazil_V_Morocco_13_June_2026-14_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEderson_Brazil_V_Morocco_13_June_2026-14_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Edin_Visca.jpg](https://commons.wikimedia.org/wiki/File%3AEdin_Visca.jpg) — AntalyasporFC — CC BY-SA 3.0
 - [Edison_ndreca_inter_egnati_(cropped_Denzel_Dumfries).jpg](https://commons.wikimedia.org/wiki/File%3AEdison_ndreca_inter_egnati_%28cropped_Denzel_Dumfries%29.jpg) — Erjonallaraj — CC BY-SA 4.0
+- [Edjouma_asse_tfc_2425.png](https://commons.wikimedia.org/wiki/File%3AEdjouma_asse_tfc_2425.png) — Paté kroute — CC0
+- [Edmond_Tapsoba,_2022-07-31,_Saisoneröffnung_Bayer_04,_Leverkusen_(1)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEdmond_Tapsoba%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29_%28cropped%29.jpg) — Pyaet — CC BY-SA 4.0
 - [Eduardo_Quaresma_2021.png](https://commons.wikimedia.org/wiki/File%3AEduardo_Quaresma_2021.png) — Sporting Clube de Portugal — CC BY 3.0
+- [Efkan_Bekiroglu_at_Antalyaspor_vs_Alanyaspor_20211127.jpg](https://commons.wikimedia.org/wiki/File%3AEfkan_Bekiroglu_at_Antalyaspor_vs_Alanyaspor_20211127.jpg) — Antalyaspor A.Ş. — CC BY 2.0
+- [Eggestein,_Maximilian_Werder_17-18_WP.jpg](https://commons.wikimedia.org/wiki/File%3AEggestein%2C_Maximilian_Werder_17-18_WP.jpg) — Northside — CC BY-SA 3.0
+- [Ekkelenkamp2022.jpg](https://commons.wikimedia.org/wiki/File%3AEkkelenkamp2022.jpg) — Metroit1984 — CC BY-SA 4.0
+- [Ekwah_asse_mhsc_2425.png](https://commons.wikimedia.org/wiki/File%3AEkwah_asse_mhsc_2425.png) — Paté kroute — CC0
 - [El_Chadaille_Bitshiabu_Galatasaray_20261123_(4)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AEl_Chadaille_Bitshiabu_Galatasaray_20261123_%284%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [El_Hadji_Malick_Diouf_France_v_Senegal_16_June_2026-384_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEl_Hadji_Malick_Diouf_France_v_Senegal_16_June_2026-384_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Eldor_Shomurodov_14_İstanbul_Başakşehir_FK_20250731_(10)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEldor_Shomurodov_14_%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_FK_20250731_%2810%29_%28cropped%29.jpg) — Zafer — CC BY 4.0
+- [Eli_Junior_Kroupi.jpg](https://commons.wikimedia.org/wiki/File%3AEli_Junior_Kroupi.jpg) — Timmy96 — CC BY-SA 4.0
+- [Elias_Baum_(SV_Elversberg)_2024-10-26_(01).jpg](https://commons.wikimedia.org/wiki/File%3AElias_Baum_%28SV_Elversberg%29_2024-10-26_%2801%29.jpg) — Simon Mannweiler — CC BY-SA 4.0
+- [Eliesse_Ben_Seghir_vs_Niger_(cropped_2).jpg](https://commons.wikimedia.org/wiki/File%3AEliesse_Ben_Seghir_vs_Niger_%28cropped_2%29.jpg) — Laloumance — CC BY 4.0
+- [Elif_Elmas_2021.jpg](https://commons.wikimedia.org/wiki/File%3AElif_Elmas_2021.jpg) — Антон Зайцев — CC BY-SA 3.0
 - [Elliot_Anderson_England_v_Ghana_23_June_2026-059_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AElliot_Anderson_England_v_Ghana_23_June_2026-059_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Elliot_Stroud_France_v_Sweden_6.30.26-039.jpg](https://commons.wikimedia.org/wiki/File%3AElliot_Stroud_France_v_Sweden_6.30.26-039.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Elliot_Watt_2019.jpg](https://commons.wikimedia.org/wiki/File%3AElliot_Watt_2019.jpg) — Pedro  Semitiel from Cehegín, España — CC BY 2.0
+- [Ellis_Reco_Simms_2016.jpg](https://commons.wikimedia.org/wiki/File%3AEllis_Reco_Simms_2016.jpg) — Werner100359 — CC BY-SA 4.0
+- [Elyamiq.jpg](https://commons.wikimedia.org/wiki/File%3AElyamiq.jpg) — Nawfel Ajari — CC BY-SA 4.0
+- [Elye_Wahi_Cote_D'Ivoire_v_Ecuador_14_June_2026-51_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AElye_Wahi_Cote_D%27Ivoire_v_Ecuador_14_June_2026-51_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Emerson_of_West_Ham_(cropped).jpeg](https://commons.wikimedia.org/wiki/File%3AEmerson_of_West_Ham_%28cropped%29.jpeg) — Egghead06 — CC BY-SA 4.0
+- [Emersonn_220826.jpg](https://commons.wikimedia.org/wiki/File%3AEmersonn_220826.jpg) — COYB123 — CC BY 4.0
+- [Emil_Audero,_2023_(cropped).png](https://commons.wikimedia.org/wiki/File%3AEmil_Audero%2C_2023_%28cropped%29.png) — Corner Sampdoriano — CC BY 3.0
+- [Emil_Holm_(Sweden_vs_Moldova,_12_October_2023).jpg](https://commons.wikimedia.org/wiki/File%3AEmil_Holm_%28Sweden_vs_Moldova%2C_12_October_2023%29.jpg) — Amanda Aikioniemi — Public domain
 - [Emilano_Buendia_April_2026_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEmilano_Buendia_April_2026_%28cropped%29.jpg) — MintyGel — CC0
+- [Emile_Smith_Rowe.jpg](https://commons.wikimedia.org/wiki/File%3AEmile_Smith_Rowe.jpg) — Quintin Soloviev — CC BY 4.0
+- [Emiliano_Martinez_Argentina_v_Spain_19_July_2026-269.jpg](https://commons.wikimedia.org/wiki/File%3AEmiliano_Martinez_Argentina_v_Spain_19_July_2026-269.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Emir_Ortakaya_2023.jpg](https://commons.wikimedia.org/wiki/File%3AEmir_Ortakaya_2023.jpg) — Kocaelispor Kulübü — CC BY 2.0
+- [Emircan_Gürlük_2025.jpg](https://commons.wikimedia.org/wiki/File%3AEmircan_G%C3%BCrl%C3%BCk_2025.jpg) — Вячеслав Евдокимов — CC BY-SA 3.0
+- [Emirhan_Topçu_20240802_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEmirhan_Top%C3%A7u_20240802_%28cropped%29.jpg) — ? — CC BY 2.0
+- [Emmanuel_Agbadou_Cote_D'Ivoire_v_Ecuador_14_June_2026-52.jpg](https://commons.wikimedia.org/wiki/File%3AEmmanuel_Agbadou_Cote_D%27Ivoire_v_Ecuador_14_June_2026-52.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Emmanuel_Latte_Lath_Red_Bull_Atlanta_5.31.25-068_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEmmanuel_Latte_Lath_Red_Bull_Atlanta_5.31.25-068_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Emre_Belözoğlu_Kasımpaşa_SK_20260130_(4).jpg](https://commons.wikimedia.org/wiki/File%3AEmre_Bel%C3%B6zo%C4%9Flu_Kas%C4%B1mpa%C5%9Fa_SK_20260130_%284%29.jpg) — Zafer — CC BY 4.0
 - [Emre_Can_in_2023.jpg](https://commons.wikimedia.org/wiki/File%3AEmre_Can_in_2023.jpg) — Sandro Halank, Wikimedia Commons — CC BY-SA 4.0
+- [Emre_Demir.png](https://commons.wikimedia.org/wiki/File%3AEmre_Demir.png) — beIN SPORTS Türkiye — CC BY 3.0
+- [Emre_Kılınç,_21122025_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEmre_K%C4%B1l%C4%B1n%C3%A7%2C_21122025_%28cropped%29.jpg) — Samsunspor — CC BY 4.0
+- [Emrecan_Bulut_20231119_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEmrecan_Bulut_20231119_%28cropped%29.jpg) — Beşiktaş JK — CC BY 2.0
+- [Enes_Keskin_Gençlerbirliği_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEnes_Keskin_Gen%C3%A7lerbirli%C4%9Fi_%28cropped%29.jpg) — Fermusten — CC BY-SA 4.0
+- [Enes_Ünal_2024.png](https://commons.wikimedia.org/wiki/File%3AEnes_%C3%9Cnal_2024.png) — AFC Bournemouth — CC BY 3.0
+- [Enis_Bardhi_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEnis_Bardhi_%28cropped%29.jpg) — Тиверополник — CC0
+- [Entraînement_du_RC_Lens_-_3_juillet_2023_35.jpg](https://commons.wikimedia.org/wiki/File%3AEntra%C3%AEnement_du_RC_Lens_-_3_juillet_2023_35.jpg) — Supporterhéninois — CC0
+- [Entraînement_du_RC_Lens_-_3_juillet_2023_38.jpg](https://commons.wikimedia.org/wiki/File%3AEntra%C3%AEnement_du_RC_Lens_-_3_juillet_2023_38.jpg) — Supporterhéninois — CC0
+- [Entraînement_du_RC_Lens_-_3_juillet_2023_47_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEntra%C3%AEnement_du_RC_Lens_-_3_juillet_2023_47_%28cropped%29.jpg) — Supporterhéninois — CC0
+- [Enzo_Bardeli,_RC_Lens_-_USL_Dunkerque_(08-07-2023)_61.jpg](https://commons.wikimedia.org/wiki/File%3AEnzo_Bardeli%2C_RC_Lens_-_USL_Dunkerque_%2808-07-2023%29_61.jpg) — Supporterhéninois — CC0
 - [Enzo_Fernandez_Argentina_v_Spain_19_July_2026-050_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEnzo_Fernandez_Argentina_v_Spain_19_July_2026-050_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Enzo_Le_Fée_SAFC_August_2025.jpg](https://commons.wikimedia.org/wiki/File%3AEnzo_Le_F%C3%A9e_SAFC_August_2025.jpg) — 13tez — CC BY-SA 4.0
+- [Enzo_Tchato_2023.jpg](https://commons.wikimedia.org/wiki/File%3AEnzo_Tchato_2023.jpg) — MHSC TV - Montpellier Hérault Sport Club — CC BY 3.0
 - [Enzo_maresca_chelsea_gent_2024_(extracted).jpg](https://commons.wikimedia.org/wiki/File%3AEnzo_maresca_chelsea_gent_2024_%28extracted%29.jpg) — Oscar0123 — CC BY-SA 4.0
+- [Equi-Fernández-2025.jpg](https://commons.wikimedia.org/wiki/File%3AEqui-Fern%C3%A1ndez-2025.jpg) — Fuguito — CC BY-SA 4.0
+- [Eray_Cömert_2019_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEray_C%C3%B6mert_2019_%28cropped%29.jpg) — Дмитрий Пукалик — CC BY-SA 3.0
+- [ErenDinkci.jpg](https://commons.wikimedia.org/wiki/File%3AErenDinkci.jpg) — Silesia711 — CC BY-SA 4.0
 - [Eren_Elmalı_Galatasaray_20261123_(3)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AEren_Elmal%C4%B1_Galatasaray_20261123_%283%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Eren_Tozlu.JPG](https://commons.wikimedia.org/wiki/File%3AEren_Tozlu.JPG) — Ultraslansi — CC BY-SA 3.0
 - [Eric_Garcia_Argentina_v_Spain_19_July_2026-313_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEric_Garcia_Argentina_v_Spain_19_July_2026-313_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Eric_Martel,_FC_RB_Salzburg_gegen_FK_Austria_Wien_(8._August_2021)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEric_Martel%2C_FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_%28cropped%29.jpg) — Werner100359 — CC0
 - [Erik_Botheim_2021_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AErik_Botheim_2021_%28cropped%29.jpg) — Jørn Sund-Henriksen — CC BY-SA 4.0
 - [Erling_Braut_Haaland_Norway.jpg](https://commons.wikimedia.org/wiki/File%3AErling_Braut_Haaland_Norway.jpg) — Jahrenvisuals — CC BY 4.0
+- [Ermal_Krasniqi_-_CFR_Cluj_-_Lazio_0-0_(52708030789)_(cropped).png](https://commons.wikimedia.org/wiki/File%3AErmal_Krasniqi_-_CFR_Cluj_-_Lazio_0-0_%2852708030789%29_%28cropped%29.png) — Nuță Lucian from Cluj-Napoca, Romania — CC BY-SA 2.0
+- [Ernest_Muçi_with_Beşiktaş.jpg](https://commons.wikimedia.org/wiki/File%3AErnest_Mu%C3%A7i_with_Be%C5%9Fikta%C5%9F.jpg) — Beşiktaş JK — CC BY 2.0
+- [Ernest_Nuamah_England_v_Ghana_23_June_2026-113.jpg](https://commons.wikimedia.org/wiki/File%3AErnest_Nuamah_England_v_Ghana_23_June_2026-113.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Ernest_Poku.png](https://commons.wikimedia.org/wiki/File%3AErnest_Poku.png) — Khoavdk — CC0
+- [Esapana-inglaterra-22_(48899953721)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEsapana-inglaterra-22_%2848899953721%29_%28cropped%29.jpg) — Pedro  Semitiel from Cehegín, España — CC BY 2.0
 - [Esapana-inglaterra-74_(48899354493).jpg](https://commons.wikimedia.org/wiki/File%3AEsapana-inglaterra-74_%2848899354493%29.jpg) — Pedro  Semitiel from Cehegín, España — CC BY 2.0
 - [Esmir_Bajraktarević_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AEsmir_Bajraktarevi%C4%87_%28cropped%29.JPG) — Hans Reefman — CC BY-SA 4.0
+- [Estevao-Palmeiras-Liverpool-abr24_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEstevao-Palmeiras-Liverpool-abr24_%28cropped%29.jpg) — NullReason — CC BY-SA 4.0
+- [Ethan_Ampadu_With_Wales_2020_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEthan_Ampadu_With_Wales_2020_%28cropped%29.jpg) — Nickb1792 — CC BY-SA 4.0
 - [Ethan_Nwaneri.png](https://commons.wikimedia.org/wiki/File%3AEthan_Nwaneri.png) — WorldWide1z — CC BY 3.0
+- [Ethan_Pinnock,_Brentford_F.C._footballer,_November_2025.jpg](https://commons.wikimedia.org/wiki/File%3AEthan_Pinnock%2C_Brentford_F.C._footballer%2C_November_2025.jpg) — Timmy96 — CC0
+- [Eupen-rupel_boom_2.jpg](https://commons.wikimedia.org/wiki/File%3AEupen-rupel_boom_2.jpg) — KAS Eupen fan — CC BY-SA 4.0
+- [Evan_Ferguson_YantsImages_-_Asatur_Yesayants_626_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEvan_Ferguson_YantsImages_-_Asatur_Yesayants_626_%28cropped%29.jpg) — YantsImages — CC BY-SA 4.0
 - [Evan_Ndicka_Cote_D'Ivoire_v_Ecuador_14_June_2026-59.jpg](https://commons.wikimedia.org/wiki/File%3AEvan_Ndicka_Cote_D%27Ivoire_v_Ecuador_14_June_2026-59.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Evanilson_29122024_(1).jpg](https://commons.wikimedia.org/wiki/File%3AEvanilson_29122024_%281%29.jpg) — Timmy96 — CC0
+- [Evann_Guessand_Cote_D'Ivoire_v_Ecuador_14_June_2026-28_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEvann_Guessand_Cote_D%27Ivoire_v_Ecuador_14_June_2026-28_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Exequiel_Palacios_Argentina_v_Spain_19_July_2026-022.jpg](https://commons.wikimedia.org/wiki/File%3AExequiel_Palacios_Argentina_v_Spain_19_July_2026-022.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Eyüp_Aydın_Galatasaray_20261123_(2)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AEy%C3%BCp_Ayd%C4%B1n_Galatasaray_20261123_%282%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
 - [Ezri_Konsa_England_v_Panama_27_June_26-259_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEzri_Konsa_England_v_Panama_27_June_26-259_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [FC_Admira_Wacker_Mödling_vs._FC_Red_Bull_Salzburg_2018-04-15_(035).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Admira_Wacker_M%C3%B6dling_vs._FC_Red_Bull_Salzburg_2018-04-15_%28035%29.jpg) — Steindy (talk) 21:08, 28 August 2018 (UTC) — CC BY-SA 4.0
+- [FC_Liefering_gegen_FC_Bayern_München_UDreiundzwanzig_37.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Liefering_gegen_FC_Bayern_M%C3%BCnchen_UDreiundzwanzig_37.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Liefering_gegen_SKN_St._Pölten_(30._Juli_2021)_55.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Liefering_gegen_SKN_St._P%C3%B6lten_%2830._Juli_2021%29_55.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Liefering_gegen_SK_Austria_Klagenfurt_(1._Juni_2019)_39.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Liefering_gegen_SK_Austria_Klagenfurt_%281._Juni_2019%29_39.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Liefering_versus_FC_Wacker_Innsbruck_(21._September_2019)_49.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Liefering_versus_FC_Wacker_Innsbruck_%2821._September_2019%29_49.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Liefering_versus_WSG_Wattens_(24._Mai_2019)_06.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Liefering_versus_WSG_Wattens_%2824._Mai_2019%29_06.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Liefering_vs.FC_Wacker_Innsbruck_(3.Oktober_2014)_17.JPG](https://commons.wikimedia.org/wiki/File%3AFC_Liefering_vs.FC_Wacker_Innsbruck_%283.Oktober_2014%29_17.JPG) — Werner100359 — CC BY-SA 4.0
 - [FC_RB_Salzburg_gegen_FC_Bayern_München_(2026-01-06_Testspiel)_14.jpg](https://commons.wikimedia.org/wiki/File%3AFC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%282026-01-06_Testspiel%29_14.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_RB_Salzburg_gegen_FC_Bayern_München_(2026-01-06_Testspiel)_40_(Luiz_Díaz).jpg](https://commons.wikimedia.org/wiki/File%3AFC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%282026-01-06_Testspiel%29_40_%28Luiz_D%C3%ADaz%29.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_RB_Salzburg_gegen_FK_Austria_Wien_(2022-04-24)_40.jpg](https://commons.wikimedia.org/wiki/File%3AFC_RB_Salzburg_gegen_FK_Austria_Wien_%282022-04-24%29_40.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_RB_Salzburg_gegen_FK_Austria_Wien_(2022-04-24)_68.jpg](https://commons.wikimedia.org/wiki/File%3AFC_RB_Salzburg_gegen_FK_Austria_Wien_%282022-04-24%29_68.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_RB_Salzburg_gegen_Feyenoord_Rotterdam_(Testspiel_2022-07-09)_39_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFC_RB_Salzburg_gegen_Feyenoord_Rotterdam_%28Testspiel_2022-07-09%29_39_%28cropped%29.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_RB_Salzburg_gegen_Hamburger_SV_(Testspiel_2023-07-15)_39.jpg](https://commons.wikimedia.org/wiki/File%3AFC_RB_Salzburg_gegen_Hamburger_SV_%28Testspiel_2023-07-15%29_39.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_RB_Salzburg_gegen_LASK_(14._Februar_2020)_50.jpg](https://commons.wikimedia.org/wiki/File%3AFC_RB_Salzburg_gegen_LASK_%2814._Februar_2020%29_50.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_RB_Salzburg_gegen_LASK_(2025-08-24_Bundesliga_Vierte_Runde)_35_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFC_RB_Salzburg_gegen_LASK_%282025-08-24_Bundesliga_Vierte_Runde%29_35_%28cropped%29.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_RB_Salzburg_gegen_LASK_77.jpg](https://commons.wikimedia.org/wiki/File%3AFC_RB_Salzburg_gegen_LASK_77.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_(2023-05-28)_38_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%282023-05-28%29_38_%28cropped%29.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_RB_Salzburg_gegen_SK_Sturm_Graz(2023-05-21)_35_(Emanuel_Emegha).jpg](https://commons.wikimedia.org/wiki/File%3AFC_RB_Salzburg_gegen_SK_Sturm_Graz%282023-05-21%29_35_%28Emanuel_Emegha%29.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_RB_Salzburg_gegen_WSG_Swarowski_Tirol_(7._Dezember_2019)_62_(Michael_Svoboda).jpg](https://commons.wikimedia.org/wiki/File%3AFC_RB_Salzburg_gegen_WSG_Swarowski_Tirol_%287._Dezember_2019%29_62_%28Michael_Svoboda%29.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_RB_Salzburg_gegen_WSG_Tirol_(_mit_Meistertellerübergabe_22._Mai_2021)_05.jpg](https://commons.wikimedia.org/wiki/File%3AFC_RB_Salzburg_gegen_WSG_Tirol_%28_mit_Meisterteller%C3%BCbergabe_22._Mai_2021%29_05.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_RB_Salzburg_gegen_WSG_Tirol_(_mit_Meistertellerübergabe_22._Mai_2021)_06.jpg](https://commons.wikimedia.org/wiki/File%3AFC_RB_Salzburg_gegen_WSG_Tirol_%28_mit_Meisterteller%C3%BCbergabe_22._Mai_2021%29_06.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_RB_Salzburg_versus_CSKA_Sofia_(Testspiel_3._Juli_2019)_18.jpg](https://commons.wikimedia.org/wiki/File%3AFC_RB_Salzburg_versus_CSKA_Sofia_%28Testspiel_3._Juli_2019%29_18.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_RB_Salzburg_vs._Liverpool_FC_(2022-07-27,_Testspiel)_19_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFC_RB_Salzburg_vs._Liverpool_FC_%282022-07-27%2C_Testspiel%29_19_%28cropped%29.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_RB_Salzburg_vs._SK_Rapid_Wien_(7._Dezember_2024)_19_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFC_RB_Salzburg_vs._SK_Rapid_Wien_%287._Dezember_2024%29_19_%28cropped%29.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_RB_salzburg_gegen_SK_Sturm_Graz_(2024-02-09)_55.jpg](https://commons.wikimedia.org/wiki/File%3AFC_RB_salzburg_gegen_SK_Sturm_Graz_%282024-02-09%29_55.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Red_Bull_Salzburg_gegen_Bayern_München_(2025-01-06_Testspiel)_26.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_26.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Red_Bull_Salzburg_gegen_Bayern_München_(2025-01-06_Testspiel)_47.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_47.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Red_Bull_Salzburg_gegen_Bayern_München_(2025-01-06_Testspiel)_53.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_53.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Red_Bull_Salzburg_gegen_CF_Barcelona_(Testspiel_4._August_2021)_45_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg) — Werner100359 — CC0
 - [FC_Red_Bull_Salzburg_gegen_FC_Blau-Weiß_Linz_(2025-04-06_Österreichische_Bundesliga)_11.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Red_Bull_Salzburg_gegen_FC_Blau-Wei%C3%9F_Linz_%282025-04-06_%C3%96sterreichische_Bundesliga%29_11.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Red_Bull_Salzburg_gegen_FC_Blau-Weiß_Linz_(2025-04-06_Österreichische_Bundesliga)_70.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Red_Bull_Salzburg_gegen_FC_Blau-Wei%C3%9F_Linz_%282025-04-06_%C3%96sterreichische_Bundesliga%29_70.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Red_Bull_Salzburg_gegen_Grazer_AK_(2025-08-09_Bundesliga_Zweite_Runde)_13.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Red_Bull_Salzburg_gegen_Grazer_AK_%282025-08-09_Bundesliga_Zweite_Runde%29_13.jpg) — Werner100359 — CC BY 4.0
+- [FC_Red_Bull_Salzburg_gegen_Linzer_ASK_(2022-10-01)_29_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Red_Bull_Salzburg_gegen_Linzer_ASK_%282022-10-01%29_29_%28cropped%29.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Red_Bull_Salzburg_gegen_SCR_Altach_(2023-10-28)_38_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Red_Bull_Salzburg_gegen_SCR_Altach_%282023-10-28%29_38_%28cropped%29.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Red_Bull_Salzburg_gegen_SK_Austria_Klagenfurt_(2024-03-03)_57.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Red_Bull_Salzburg_gegen_SK_Austria_Klagenfurt_%282024-03-03%29_57.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_(10._September_2017)_27_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_%2810._September_2017%29_27_%28cropped%29.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Red_Bull_Salzburg_gegen_SK_Sturm_Graz_(2024-04-28)_01.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Red_Bull_Salzburg_gegen_SK_Sturm_Graz_%282024-04-28%29_01.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Red_Bull_Salzburg_gegen_SK_Sturm_Graz_(2025-03-02_Österreichische_Bundesliga)_33.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Red_Bull_Salzburg_gegen_SK_Sturm_Graz_%282025-03-02_%C3%96sterreichische_Bundesliga%29_33.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Red_Bull_Salzburg_gegen_SK_Sturm_Graz_(2025-03-02_Österreichische_Bundesliga)_54.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Red_Bull_Salzburg_gegen_SK_Sturm_Graz_%282025-03-02_%C3%96sterreichische_Bundesliga%29_54.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Red_Bull_Salzburg_gegen_TSV_Hartberg_(2024-0317)_05.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Red_Bull_Salzburg_gegen_TSV_Hartberg_%282024-0317%29_05.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Red_Bull_Salzburg_gegen_WSG_Tirol_(2023-08-06)_18.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Red_Bull_Salzburg_gegen_WSG_Tirol_%282023-08-06%29_18.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Red_Bull_Salzburg_gegen_Wolfsberger_AC_(2022-02-20)_26_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Red_Bull_Salzburg_gegen_Wolfsberger_AC_%282022-02-20%29_26_%28cropped%29.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Red_Bull_Salzburg_gegen_Çaykur_Rizespor_(Testspiel)_07.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Red_Bull_Salzburg_gegen_%C3%87aykur_Rizespor_%28Testspiel%29_07.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Red_Bull_Salzburg_versus_Feyenoord_Rotterdam_(Testspiel_12._Juli_2019)_20_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Red_Bull_Salzburg_versus_Feyenoord_Rotterdam_%28Testspiel_12._Juli_2019%29_20_%28cropped%29.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Red_Bull_Salzburg_vs._SK_Rapid_Wien_(2022-09-18)_25a_(cropped)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Red_Bull_Salzburg_vs._SK_Rapid_Wien_%282022-09-18%29_25a_%28cropped%29_%28cropped%29.jpg) — Created by Werner100359; cropped Футболло — CC BY-SA 4.0
+- [FC_Red_Bull_Salzburg_vs._TSV_Hartberg_(2022-10-29)_15.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Red_Bull_Salzburg_vs._TSV_Hartberg_%282022-10-29%29_15.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Salzburg_gegen_AS_Roma_(UEFA_Euroleague_play-off,_2023-02-16)_14_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_gegen_AS_Roma_%28UEFA_Euroleague_play-off%2C_2023-02-16%29_14_%28cropped%29.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Salzburg_gegen_AS_Roma_(UEFA_Euroleague_play-off,_2023-02-16)_15_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_gegen_AS_Roma_%28UEFA_Euroleague_play-off%2C_2023-02-16%29_15_%28cropped%29.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Salzburg_gegen_AS_Roma_(UEFA_Euroleague_play-off,_2023-02-16)_39_(cropped2).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_gegen_AS_Roma_%28UEFA_Euroleague_play-off%2C_2023-02-16%29_39_%28cropped2%29.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Salzburg_gegen_AS_Roma_(UEFA_Euroleague_play-off,_2023-02-16)_39_(cropped3).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_gegen_AS_Roma_%28UEFA_Euroleague_play-off%2C_2023-02-16%29_39_%28cropped3%29.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Salzburg_gegen_AS_Roma_Pellegrini.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_gegen_AS_Roma_Pellegrini.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Salzburg_gegen_Club_Brügge_(2025-08-06_Championsleague_Qualifikation_Dritte_Runde)_103.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_gegen_Club_Br%C3%BCgge_%282025-08-06_Championsleague_Qualifikation_Dritte_Runde%29_103.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Salzburg_gegen_Club_Brügge_(2025-08-06_Championsleague_Qualifikation_Dritte_Runde)_69_(Hugo_Vetlesen).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_gegen_Club_Br%C3%BCgge_%282025-08-06_Championsleague_Qualifikation_Dritte_Runde%29_69_%28Hugo_Vetlesen%29.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Salzburg_gegen_Club_Brügge_(2025-08-06_Championsleague_Qualifikation_Dritte_Runde)_69_(Romeo_Vermant).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_gegen_Club_Br%C3%BCgge_%282025-08-06_Championsleague_Qualifikation_Dritte_Runde%29_69_%28Romeo_Vermant%29.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Salzburg_gegen_Club_Brügge_(2025-08-06_Championsleague_Qualifikation_Dritte_Runde)_99.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_gegen_Club_Br%C3%BCgge_%282025-08-06_Championsleague_Qualifikation_Dritte_Runde%29_99.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Salzburg_gegen_FC_Bayern_München_(Championsleague_Achtelfinale_Hinspiel_16._Februar_2022)_63.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%28Championsleague_Achtelfinale_Hinspiel_16._Februar_2022%29_63.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Salzburg_gegen_FC_Porto_(2025-09-25_UEFA_Euro_League_)_100_(Francisco_Moura).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_gegen_FC_Porto_%282025-09-25_UEFA_Euro_League_%29_100_%28Francisco_Moura%29.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Salzburg_gegen_FC_Porto_(2025-09-25_UEFA_Euro_League_)_63_(Alan_Varela).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_gegen_FC_Porto_%282025-09-25_UEFA_Euro_League_%29_63_%28Alan_Varela%29.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Salzburg_gegen_FC_Porto_(2025-09-25_UEFA_Euro_League_)_87_(Victor_Froholdt).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_gegen_FC_Porto_%282025-09-25_UEFA_Euro_League_%29_87_%28Victor_Froholdt%29.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Salzburg_gegen_GNK_Dinamo_Zagreb_(2024-10-23_Championsleague_Dritte_Runde)_04.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_gegen_GNK_Dinamo_Zagreb_%282024-10-23_Championsleague_Dritte_Runde%29_04.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Salzburg_gegen_GNK_Dinamo_Zagreb_(2024-10-23_Championsleague_Dritte_Runde)_73_(Sandro_Kulenović).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_gegen_GNK_Dinamo_Zagreb_%282024-10-23_Championsleague_Dritte_Runde%29_73_%28Sandro_Kulenovi%C4%87%29.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Salzburg_gegen_GNK_Dinamo_Zagreb_(UEFA_Championsleague_2022-10-05)_32.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_gegen_GNK_Dinamo_Zagreb_%28UEFA_Championsleague_2022-10-05%29_32.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Salzburg_gegen_Inter_Mailand_(Testspiel_2023-08-09)_69.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_gegen_Inter_Mailand_%28Testspiel_2023-08-09%29_69.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Salzburg_gegen_Inter_Mailand_(Testspiel_2023-08-09)_93_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_gegen_Inter_Mailand_%28Testspiel_2023-08-09%29_93_%28cropped%29.jpg) — SonoGrazy — CC BY-SA 4.0
+- [FC_Salzburg_gegen_Inter_Mailand_(UEFA_Championsleague_2023-11-08)_14_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_gegen_Inter_Mailand_%28UEFA_Championsleague_2023-11-08%29_14_%28cropped%29.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Salzburg_gegen_Inter_Mailand_(UEFA_Championsleague_2023-11-08)_15.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_gegen_Inter_Mailand_%28UEFA_Championsleague_2023-11-08%29_15.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Salzburg_gegen_KRC_Genk_(UEFA_Championsleague_17._September_2019)_11_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_gegen_KRC_Genk_%28UEFA_Championsleague_17._September_2019%29_11_%28cropped%29.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Salzburg_gegen_OSC_Lille_(Cl-Gruppenphase_29._September_2021)_65_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_gegen_OSC_Lille_%28Cl-Gruppenphase_29._September_2021%29_65_%28cropped%29.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Salzburg_versus_S.S._Lazio_Rom_Euroleague-Viertelfinale_(12._April_2018)_12.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_versus_S.S._Lazio_Rom_Euroleague-Viertelfinale_%2812._April_2018%29_12.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Salzburg_vs._AC_Mailand_(UEFA_Championsleague_2022-09-06)_42.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_vs._AC_Mailand_%28UEFA_Championsleague_2022-09-06%29_42.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Salzburg_vs._AC_Mailand_(UEFA_Championsleague_2022-09-06)_60_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_vs._AC_Mailand_%28UEFA_Championsleague_2022-09-06%29_60_%28cropped%29.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Salzburg_vs._Atletico_Madrid_(2025-01-29_UEFA_Championsleague)_43_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_vs._Atletico_Madrid_%282025-01-29_UEFA_Championsleague%29_43_%28cropped%29.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Salzburg_vs._Atletico_Madrid_(2025-01-29_UEFA_Championsleague)_47.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_vs._Atletico_Madrid_%282025-01-29_UEFA_Championsleague%29_47.jpg) — Werner100359 — CC BY-SA 4.0
+- [FC_Salzburg_vs._Dynamo_Kyiv_(2024-08-27_CL-Qualifikation)_22.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_vs._Dynamo_Kyiv_%282024-08-27_CL-Qualifikation%29_22.jpg) — Werner100359 — CC BY 4.0
+- [FC_Salzburg_vs._Stade_Brest_(2024-10-01_Champions_League)_26.jpg](https://commons.wikimedia.org/wiki/File%3AFC_Salzburg_vs._Stade_Brest_%282024-10-01_Champions_League%29_26.jpg) — Werner100359 — CC BY-SA 4.0
 - [FC_Zenit_Saint_Petersburg_v_Red_Star_Belgrade,_8_July_2024_11_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Zenit_Saint_Petersburg_v_Red_Star_Belgrade%2C_8_July_2024_11_%28cropped%29.jpg) — Вячеслав Евдокимов — CC BY-SA 3.0
+- [FC_Zenit_Saint_Petersburg_vs._Juventus,_20_October_2021_17_(Federico_Bernardeschi).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Zenit_Saint_Petersburg_vs._Juventus%2C_20_October_2021_17_%28Federico_Bernardeschi%29.jpg) — Kirill Venediktov — CC BY-SA 3.0
+- [FC_Zenit_Saint_Petersburg_vs._Juventus,_20_October_2021_34_(Manuel_Locatelli).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Zenit_Saint_Petersburg_vs._Juventus%2C_20_October_2021_34_%28Manuel_Locatelli%29.jpg) — Kirill Venediktov — CC BY-SA 3.0
 - [FC_Zenit_Saint_Petersburg_vs._Juventus,_20_October_2021_64_-_Moise_Kean_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Zenit_Saint_Petersburg_vs._Juventus%2C_20_October_2021_64_-_Moise_Kean_%28cropped%29.jpg) — Original:  Kirill Venediktov / Derivative work:  Danyele / FMSky — CC BY-SA 3.0
+- [FC_Zenit_Saint_Petersburg_vs._Red_Star_Belgrade,_4_July_2023_(62)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFC_Zenit_Saint_Petersburg_vs._Red_Star_Belgrade%2C_4_July_2023_%2862%29_%28cropped%29.jpg) — Вячеслав Евдокимов — CC BY-SA 3.0
 - [FRA-ARG_(6).jpg](https://commons.wikimedia.org/wiki/File%3AFRA-ARG_%286%29.jpg) — Антон Зайцев — CC BY-SA 3.0
 - [FWC_2018_-_Group_E_-_SRB_v_BRA_-_Photo_113_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFWC_2018_-_Group_E_-_SRB_v_BRA_-_Photo_113_%28cropped%29.jpg) — Oleg Bkhambri (Voltmetro) — CC BY-SA 3.0
+- [FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_102_(cropped)_2.jpg](https://commons.wikimedia.org/wiki/File%3AFWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_102_%28cropped%29_2.jpg) — Oleg Bkhambri (Voltmetro) — CC BY-SA 4.0
+- [Fabian_Hürzeler_24012026_(8).jpg](https://commons.wikimedia.org/wiki/File%3AFabian_H%C3%BCrzeler_24012026_%288%29.jpg) — Timmy96 — CC0
 - [Fabian_Ruiz_Argentina_v_Spain_19_July_2026-315_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFabian_Ruiz_Argentina_v_Spain_19_July_2026-315_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Fabian_Schär.jpg](https://commons.wikimedia.org/wiki/File%3AFabian_Sch%C3%A4r.jpg) — Светлана Бекетова — CC BY-SA 3.0
+- [Fabinho_Brazil_V_Morocco_13_June_2026-70.jpg](https://commons.wikimedia.org/wiki/File%3AFabinho_Brazil_V_Morocco_13_June_2026-70.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Fabio_Miretti_20261002_(1)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AFabio_Miretti_20261002_%281%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
 - [Fabio_Silva_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFabio_Silva_%28cropped%29.jpg) — Bex Walton — CC BY 2.0
+- [Facundo_González_Uruguay.png](https://commons.wikimedia.org/wiki/File%3AFacundo_Gonz%C3%A1lez_Uruguay.png) — ChecoVPI — CC BY-SA 4.0
+- [Facundo_Medina_Argentina_v_Spain_19_July_2026-212_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFacundo_Medina_Argentina_v_Spain_19_July_2026-212_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Federico_Chiesa_vs_Zenit_2021-10-20_(cropped2).jpg](https://commons.wikimedia.org/wiki/File%3AFederico_Chiesa_vs_Zenit_2021-10-20_%28cropped2%29.jpg) — Kirill Venediktov — CC BY-SA 3.0
+- [Federico_Redondo_NE_Revolution_Inter_Miami_7.9.25-049_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFederico_Redondo_NE_Revolution_Inter_Miami_7.9.25-049_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Federico_Valverde_2021_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFederico_Valverde_2021_%28cropped%29.jpg) — Real Madrid — CC BY 3.0
+- [FelixAgu.jpg](https://commons.wikimedia.org/wiki/File%3AFelixAgu.jpg) — Silesia711 — CC BY-SA 4.0
+- [Felix_Bacher_(21._September_2019)_20_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFelix_Bacher_%2821._September_2019%29_20_%28cropped%29.jpg) — Werner100359 — CC BY-SA 4.0
 - [Felix_Nmecha_Ecuador_v_Germany_25_June_2026-150.jpg](https://commons.wikimedia.org/wiki/File%3AFelix_Nmecha_Ecuador_v_Germany_25_June_2026-150.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Femi_Azeez_12042025_(2).jpg](https://commons.wikimedia.org/wiki/File%3AFemi_Azeez_12042025_%282%29.jpg) — Timmy96 — CC0
+- [Ferdi_Kadıoğlu_2024.jpg](https://commons.wikimedia.org/wiki/File%3AFerdi_Kad%C4%B1o%C4%9Flu_2024.jpg) — This photo is available from Serkan Yakın and https://www.sekoloji.com/detay/.
+
+ This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license.Attribution: Serkan Yakın and https://www.sekoloji.com/detay/
+You are free:
+to share – to copy, distribute and transmit the work
+to remix – to adapt the work
+Under the following conditions:
+attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/3.0CC BY-SA 3.0 Creative Commons Attribution-Share Alike 3.0 truetrue 
+.mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warning,.mw-parser-output .mbox-speedy{border:2px solid var(--border-color-error,#b22222);background:var(--background-color-error-subtle,#ffdbdb);border-inline-start-width:8px}.mw-parser-output .mbox-serious,.mw-parser-output .mbox-delete,.mw-parser-output .mbox-stop{border:2px solid var(--border-color-error,#b22222);border-inline-start-width:8px}.mw-parser-output .mbox-issue,.mw-parser-output .mbox-content{border:2px solid #f28500;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-query,.mw-parser-output .mbox-style{border:2px solid #f4c430;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-shit{border:2px solid #960;border-inline-start-width:8px}.mw-parser-output .mbox-license{border:2px solid #88a;border-inline-start-width:initial}.mw-parser-output .mbox-legal{border:2px solid var(--border-color-notice,#666);background:var(--background-color-base,#fff);border-inline-start-width:8px}.mw-parser-output .mbox-honor{border:2px solid #ca3;background:var(--background-color-warning-subtle,#fcf4db);border-inline-start-width:8px}.mw-parser-output .mbox-growth{border:2px solid #8d4;background:var(--background-color-success-subtle,#d5fdf4);border-inline-start-width:8px}.mw-parser-output .mbox-move{border:2px solid #93c;border-inline-start-width:8px}.mw-parser-output .mbox-protection,.mw-parser-output .mbox-message{border:2px solid var(--border-color-base,#aaa);border-inline-start-width:8px}.mw-parser-output .messagebox .mbox-text{border:none;padding:0.25em 0.9em;width:100%}.mw-parser-output .messagebox .mbox-image{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0.9em;padding-inline-end:0;text-align:center}.mw-parser-output .messagebox .mbox-imageright{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0;padding-inline-end:0.9em;text-align:center}.mw-parser-output .messagebox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .messagebox .mbox-invalid-type{text-align:center}@media(min-width:720px){.mw-parser-output .messagebox{margin:4px 10%}.mw-parser-output .messagebox.mbox-small{clear:right;float:right;margin:4px 0 4px 1em;width:238px}}body.skin--responsive .mw-parser-output table.messagebox img{max-width:none!important}This work is free and may be used by anyone for any purpose. If you wish to use this content, you do not need to request permission as long as you follow any licensing requirements mentioned on this page.
+The Wikimedia Foundation has received an e-mail confirming that the copyright holder has approved publication under the terms mentioned on this page. This correspondence has been reviewed by a Volunteer Response Team (VRT) member and stored in our permission archive. The correspondence is available to trusted volunteers as ticket #2021022410007146.
+If you have questions about the archived correspondence, please use the VRT noticeboard.
+Ticket link: https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2021022410007146
+Find other files from the same ticket: — CC BY 3.0
 - [Fermín_López_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFerm%C3%ADn_L%C3%B3pez_%28cropped%29.jpg) — Biso — CC BY 4.0
+- [Ferran_Jutglà_-_UE_Sant_Andreu.jpg](https://commons.wikimedia.org/wiki/File%3AFerran_Jutgl%C3%A0_-_UE_Sant_Andreu.jpg) — Marc Santaeugenia Ribas from Barcelona — CC BY-SA 2.0
 - [Ferran_Torres_France_v_Spain_7.24.26-237_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFerran_Torres_France_v_Spain_7.24.26-237_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Festy_Ebosele_36_İstanbul_Başakşehir_FK_UECL_20250813_(5)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFesty_Ebosele_36_%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_FK_UECL_20250813_%285%29_%28cropped%29.jpg) — Zafer — CC BY 4.0
+- [Feyenoord_-_GAE_-_53333388957_(Igor_Paixão).jpg](https://commons.wikimedia.org/wiki/File%3AFeyenoord_-_GAE_-_53333388957_%28Igor_Paix%C3%A3o%29.jpg) — Carlo Bruil Fotografie — CC BY 2.0
 - [Feyenoord_-_GAE_-_53333390907_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFeyenoord_-_GAE_-_53333390907_%28cropped%29.jpg) — Carlo Bruil Fotografie — CC BY 2.0
 - [Feyenoord_Rotterdam_U19_vs._FC_Salburg_U19_(Uefa_Youth_League_2024-11-06_Vierte_Runde)_37_(Shaqueel_van_Persie).jpg](https://commons.wikimedia.org/wiki/File%3AFeyenoord_Rotterdam_U19_vs._FC_Salburg_U19_%28Uefa_Youth_League_2024-11-06_Vierte_Runde%29_37_%28Shaqueel_van_Persie%29.jpg) — Werner100359 — CC BY-SA 4.0
+- [Filip_Jörgensen_20042025_(1).jpg](https://commons.wikimedia.org/wiki/File%3AFilip_J%C3%B6rgensen_20042025_%281%29.jpg) — Timmy96 — CC0
+- [Filip_Stanković_-_Go_Ahead_Eagles_-_FC_Volendam_-_52914784046_(2023).jpg](https://commons.wikimedia.org/wiki/File%3AFilip_Stankovi%C4%87_-_Go_Ahead_Eagles_-_FC_Volendam_-_52914784046_%282023%29.jpg) — Carlo Bruil Fotografie — CC BY 2.0
+- [Filipe_Luís.jpg](https://commons.wikimedia.org/wiki/File%3AFilipe_Lu%C3%ADs.jpg) — Biso — CC BY-SA 4.0
+- [FinnPorath_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFinnPorath_%28cropped%29.jpg) — Silesia711 — CC BY-SA 4.0
+- [Fisnik_Asllani_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFisnik_Asllani_%28cropped%29.jpg) — Artur Kraus — CC BY-SA 4.0
+- [Flekken,_Mark_Greuther_Fürth_15-16_WP_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFlekken%2C_Mark_Greuther_F%C3%BCrth_15-16_WP_%28cropped%29.jpg) — Northside — CC BY-SA 3.0
+- [Florent_Muslija.jpg](https://commons.wikimedia.org/wiki/File%3AFlorent_Muslija.jpg) — Carolus requiescat — CC BY-SA 4.0
+- [Florentino_Luis_2019.png](https://commons.wikimedia.org/wiki/File%3AFlorentino_Luis_2019.png) — Sport Lisboa e Benfica — CC BY 3.0
 - [Florian_Kastenmeier_2019.jpg](https://commons.wikimedia.org/wiki/File%3AFlorian_Kastenmeier_2019.jpg) — Fuguito — CC BY-SA 4.0
+- [Florian_Le_Joncour.jpg](https://commons.wikimedia.org/wiki/File%3AFlorian_Le_Joncour.jpg) — Mikey 111 — CC BY-SA 4.0
+- [Florian_Müller.jpg](https://commons.wikimedia.org/wiki/File%3AFlorian_M%C3%BCller.jpg) — Jeollo — CC BY 3.0
+- [Florian_Neuhaus_Champions_for_Charity_2022_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFlorian_Neuhaus_Champions_for_Charity_2022_%28cropped%29.jpg) — Sven Mandel — CC BY-SA 4.0
 - [Florian_Sotoca_ASSE_rcl_2324.jpg](https://commons.wikimedia.org/wiki/File%3AFlorian_Sotoca_ASSE_rcl_2324.jpg) — Paté kroute — CC0
 - [Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFlorian_Wirtz_Ecuador_v_Germany_25_June_2026-181_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Florian_lejeune.jpg](https://commons.wikimedia.org/wiki/File%3AFlorian_lejeune.jpg) — Franck92700i — CC BY-SA 3.0
+- [Fofana_asse_ol_2425.png](https://commons.wikimedia.org/wiki/File%3AFofana_asse_ol_2425.png) — Paté kroute — CC0
 - [Foire_de_chalons_Foot_Reims_1585898_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFoire_de_chalons_Foot_Reims_1585898_%28cropped%29.jpg) — Gérald Garitan — CC BY-SA 4.0
+- [Folarin_Balogun_Australia_v_USA_19_June_2026-64.jpg](https://commons.wikimedia.org/wiki/File%3AFolarin_Balogun_Australia_v_USA_19_June_2026-64.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Football_–_2023_Africa_Cup_of_Nations_–_Finals_–_Cameroon_v_Guinea_–_Charles_Konan_Banny_Stadium_–_Yamoussoukro_–_Cote_dlvoire_(53466390846)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFootball_%E2%80%93_2023_Africa_Cup_of_Nations_%E2%80%93_Finals_%E2%80%93_Cameroon_v_Guinea_%E2%80%93_Charles_Konan_Banny_Stadium_%E2%80%93_Yamoussoukro_%E2%80%93_Cote_dlvoire_%2853466390846%29_%28cropped%29.jpg) — Fédération Guinéenne Football — Public domain
+- [Formose_Mendy_03042026_(4).jpg](https://commons.wikimedia.org/wiki/File%3AFormose_Mendy_03042026_%284%29.jpg) — Timmy96 — CC0
+- [Fot_pablito.jpg](https://commons.wikimedia.org/wiki/File%3AFot_pablito.jpg) — Galizianwiki — CC BY-SA 4.0
+- [FranPerezRayoVallecano.png](https://commons.wikimedia.org/wiki/File%3AFranPerezRayoVallecano.png) — MaestroDash — CC0
+- [Fran_Gonzalez_2023.jpg](https://commons.wikimedia.org/wiki/File%3AFran_Gonzalez_2023.jpg) — Andreaa380 — CC BY-SA 4.0
+- [France_-_England_U19,_20150331_07.JPG](https://commons.wikimedia.org/wiki/File%3AFrance_-_England_U19%2C_20150331_07.JPG) — S. Plaine — CC BY-SA 4.0
+- [France_-_England_U19,_20150331_53.jpg](https://commons.wikimedia.org/wiki/File%3AFrance_-_England_U19%2C_20150331_53.jpg) — Buff — CC BY-SA 4.0
 - [Francesco_Farioli_2025.jpg](https://commons.wikimedia.org/wiki/File%3AFrancesco_Farioli_2025.jpg) — Lusa News Agency — CC BY 3.0
 - [Francesco_Pio_Esposito_a_La_Spezia_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFrancesco_Pio_Esposito_a_La_Spezia_%28cropped%29.jpg) — NewMicrosoikos — CC0
+- [Francia-usa-60.jpg](https://commons.wikimedia.org/wiki/File%3AFrancia-usa-60.jpg) — Pedro  Semitiel — CC BY 2.0
+- [Francisco_Conceicao_Croatia_v_Portugal_2_July_2026-256.jpg](https://commons.wikimedia.org/wiki/File%3AFrancisco_Conceicao_Croatia_v_Portugal_2_July_2026-256.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Franck_Kessie_Cote_D'Ivoire_v_Ecuador_14_June_2026-15_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFranck_Kessie_Cote_D%27Ivoire_v_Ecuador_14_June_2026-15_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Franco_Mastantuono_in_2025_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFranco_Mastantuono_in_2025_%28cropped%29.jpg) — Crispybeatle — CC0
+- [Frank_Lampard_2019.jpg](https://commons.wikimedia.org/wiki/File%3AFrank_Lampard_2019.jpg) — Mehdi Bolourian — CC BY 4.0
+- [Frank_Onyeka_2025.jpg](https://commons.wikimedia.org/wiki/File%3AFrank_Onyeka_2025.jpg) — Timmy96 — CC0
+- [Fraser_Forster_09052026_(1).jpg](https://commons.wikimedia.org/wiki/File%3AFraser_Forster_09052026_%281%29.jpg) — Timmy96 — CC0
 - [Freddie_Potts_(cropped).jpeg](https://commons.wikimedia.org/wiki/File%3AFreddie_Potts_%28cropped%29.jpeg) — Egghead06 — CC BY-SA 4.0
 - [Freddie_Woodman_2022.png](https://commons.wikimedia.org/wiki/File%3AFreddie_Woodman_2022.png) — AFC Bournemouth — CC BY 3.0
+- [FrederikRönnow.jpg](https://commons.wikimedia.org/wiki/File%3AFrederikR%C3%B6nnow.jpg) — Silesia711 — CC BY-SA 4.0
 - [Fredrik_André_Bjørkan_Morocco_v_Norway_7_June_2026-40_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFredrik_Andr%C3%A9_Bj%C3%B8rkan_Morocco_v_Norway_7_June_2026-40_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Fredrikstad_Fotballklubb_v_Crystal_Palace_FC,_28_August_2025_A34_(Oskar_Øhlenschlæger).jpg](https://commons.wikimedia.org/wiki/File%3AFredrikstad_Fotballklubb_v_Crystal_Palace_FC%2C_28_August_2025_A34_%28Oskar_%C3%98hlenschl%C3%A6ger%29.jpg) — MichaelEmilio — CC BY 4.0
+- [Fredrikstad_Fotballklubb_v_Crystal_Palace_FC,_28_August_2025_B06_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFredrikstad_Fotballklubb_v_Crystal_Palace_FC%2C_28_August_2025_B06_%28cropped%29.jpg) — MichaelEmilio — CC BY 4.0
+- [Fredrikstad_Fotballklubb_v_Crystal_Palace_FC,_28_August_2025_B28_(Borna_Sosa).jpg](https://commons.wikimedia.org/wiki/File%3AFredrikstad_Fotballklubb_v_Crystal_Palace_FC%2C_28_August_2025_B28_%28Borna_Sosa%29.jpg) — MichaelEmilio — CC BY 4.0
+- [Fredrikstad_Fotballklubb_v_Crystal_Palace_FC,_28_August_2025_B30_(Remi_Matthews).jpg](https://commons.wikimedia.org/wiki/File%3AFredrikstad_Fotballklubb_v_Crystal_Palace_FC%2C_28_August_2025_B30_%28Remi_Matthews%29.jpg) — MichaelEmilio — CC BY 4.0
+- [Frosinone_Calcio_-_Alessio_Zerbin_FRO_1282_AF.jpg](https://commons.wikimedia.org/wiki/File%3AFrosinone_Calcio_-_Alessio_Zerbin_FRO_1282_AF.jpg) — Antonio Fraioli — CC BY-SA 4.0
+- [Frosinone_Calcio_-_Benito_Stirpe_-_vs_Ascoli_10_4_2023_-_Kone_4_AFF_1054frosinone_ascolifrosinone_ascoli_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFrosinone_Calcio_-_Benito_Stirpe_-_vs_Ascoli_10_4_2023_-_Kone_4_AFF_1054frosinone_ascolifrosinone_ascoli_%28cropped%29.jpg) — Antonio Fraioli — CC BY-SA 4.0
+- [Frosinone_Calcio_-_Benito_Stirpe_-_vs_Genoa_14_5_2023_-_Monterisi_ANT_4587.jpg](https://commons.wikimedia.org/wiki/File%3AFrosinone_Calcio_-_Benito_Stirpe_-_vs_Genoa_14_5_2023_-_Monterisi_ANT_4587.jpg) — Antonio Fraioli — CC BY-SA 4.0
+- [Frosinone_Calcio_-_Benito_Stirpe_-_vs_Venezia_5_3_2023_-_Gelli_14_Ferrieri_Caputi_AFF_8838_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AFrosinone_Calcio_-_Benito_Stirpe_-_vs_Venezia_5_3_2023_-_Gelli_14_Ferrieri_Caputi_AFF_8838_%28cropped%29.jpg) — Antonio Fraioli — CC BY-SA 4.0
+- [Frosinone_Calcio_-_Daniel_Boloca_ANF_9026.A_cut_AF.jpg](https://commons.wikimedia.org/wiki/File%3AFrosinone_Calcio_-_Daniel_Boloca_ANF_9026.A_cut_AF.jpg) — Antonio Fraioli — CC BY-SA 4.0
+- [Frosinone_Calcio_-_Federico_Gatti_-_MS_1_cut.jpg](https://commons.wikimedia.org/wiki/File%3AFrosinone_Calcio_-_Federico_Gatti_-_MS_1_cut.jpg) — Mario Salati — CC BY-SA 4.0
+- [Fulham_v_Everton_10052025_(7)_(Beto).jpg](https://commons.wikimedia.org/wiki/File%3AFulham_v_Everton_10052025_%287%29_%28Beto%29.jpg) — Timmy96 — CC0
+- [GAE_-_Ajax_-_52787513607_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AGAE_-_Ajax_-_52787513607_%28cropped%29.jpg) — Carlo Bruil Fotografie — CC BY 2.0
 - [GAE_-_Ajax_-_53464927346_(Mats_Deijl).jpg](https://commons.wikimedia.org/wiki/File%3AGAE_-_Ajax_-_53464927346_%28Mats_Deijl%29.jpg) — Carlo Bruil Fotografie — CC BY 2.0
+- [GAE_-_FC_Groningen_-_52878469158_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AGAE_-_FC_Groningen_-_52878469158_%28cropped%29.jpg) — Carlo Bruil Fotografie — CC BY 2.0
 - [GAE_-_FC_Utrecht_-_Ryan_Flamingo).jpg](https://commons.wikimedia.org/wiki/File%3AGAE_-_FC_Utrecht_-_Ryan_Flamingo%29.jpg) — Carlo Bruil Fotografie — CC BY 2.0
 - [GAE_-_PAOK_Saloniki_-_kouleriakis.jpg](https://commons.wikimedia.org/wiki/File%3AGAE_-_PAOK_Saloniki_-_kouleriakis.jpg) — Carlo Bruil Fotografie — CC BY 2.0
 - [GAE_-_Sparta_Rotterdam_-_53278200750_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AGAE_-_Sparta_Rotterdam_-_53278200750_%28cropped%29.jpg) — Carlo Bruil Fotografie — CC BY 2.0
+- [GAE_-_Vitesse_-_52498793614_(Kacper_Kozłowski).jpg](https://commons.wikimedia.org/wiki/File%3AGAE_-_Vitesse_-_52498793614_%28Kacper_Koz%C5%82owski%29.jpg) — Carlo Bruil Fotografie — CC BY 2.0
+- [GON_220826.jpg](https://commons.wikimedia.org/wiki/File%3AGON_220826.jpg) — COYB123 — CC BY 4.0
+- [Gabriel_Gudmundsson_France_v_Sweden_6.30.26-046.jpg](https://commons.wikimedia.org/wiki/File%3AGabriel_Gudmundsson_France_v_Sweden_6.30.26-046.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Gabriel_Magalhaes_Brazil_V_Morocco_13_June_2026-132_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AGabriel_Magalhaes_Brazil_V_Morocco_13_June_2026-132_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Gabriel_Sara_Galatasaray_20261123_(7)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AGabriel_Sara_Galatasaray_20261123_%287%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Gaby_Jean_Lecce_2024.jpg](https://commons.wikimedia.org/wiki/File%3AGaby_Jean_Lecce_2024.jpg) — Fra Casa — CC0
+- [Gaetano_Oristanio_(cropped).png](https://commons.wikimedia.org/wiki/File%3AGaetano_Oristanio_%28cropped%29.png) — Carlo Bruil Fotografie — CC BY-SA 4.0
+- [Gallon_asse_srfc_2425.png](https://commons.wikimedia.org/wiki/File%3AGallon_asse_srfc_2425.png) — Paté kroute — CC0
+- [Garcia_asse_om_2425_cdf.png](https://commons.wikimedia.org/wiki/File%3AGarcia_asse_om_2425_cdf.png) — Paté kroute — CC0
 - [Gavi_Argentina_v_Spain_19_July_2026-013.jpg](https://commons.wikimedia.org/wiki/File%3AGavi_Argentina_v_Spain_19_July_2026-013.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Gennaro_Borrelli_90_b_-_Frosinone_Calcio_-_DSC_4808_AF_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AGennaro_Borrelli_90_b_-_Frosinone_Calcio_-_DSC_4808_AF_%28cropped%29.jpg) — Antonio Fraioli — CC BY-SA 4.0
 - [George_Hemmings_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AGeorge_Hemmings_%28cropped%29.jpg) — MintyGel — CC BY 4.0
+- [Georginio_Rutter_(cropped).jpeg](https://commons.wikimedia.org/wiki/File%3AGeorginio_Rutter_%28cropped%29.jpeg) — Egghead06 — CC BY-SA 4.0
 - [Geronimo_Rulli_Argentina_v_Spain_19_July_2026-267_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AGeronimo_Rulli_Argentina_v_Spain_19_July_2026-267_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Gessime_Yassine_France_v_Morocco_9_July_2026-081.jpg](https://commons.wikimedia.org/wiki/File%3AGessime_Yassine_France_v_Morocco_9_July_2026-081.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Ghilardi_ASRoma_(cropped).jpeg](https://commons.wikimedia.org/wiki/File%3AGhilardi_ASRoma_%28cropped%29.jpeg) — LittleWhites — CC BY-SA 4.0
+- [Giacomo_quagliata-1648882110.jpg](https://commons.wikimedia.org/wiki/File%3AGiacomo_quagliata-1648882110.jpg) — Frank Oortwijn — CC BY-SA 4.0
 - [Gian_Piero_Gasperini,_2024.jpg](https://commons.wikimedia.org/wiki/File%3AGian_Piero_Gasperini%2C_2024.jpg) — Quirinale — Attribution
+- [Gianluca_Busio.jpg](https://commons.wikimedia.org/wiki/File%3AGianluca_Busio.jpg) — Jamie Smed — CC BY 2.0
+- [Gianluca_Gaetano_2017.png](https://commons.wikimedia.org/wiki/File%3AGianluca_Gaetano_2017.png) — LorMo1991 — CC BY-SA 4.0
 - [Gianni_Stensness.jpg](https://commons.wikimedia.org/wiki/File%3AGianni_Stensness.jpg) — Michael Turner — CC BY 2.0
+- [Gideon_Mensah_England_v_Ghana_23_June_2026-011.jpg](https://commons.wikimedia.org/wiki/File%3AGideon_Mensah_England_v_Ghana_23_June_2026-011.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Gijs_Smal_bij_Feyenoord_(2025).JPG](https://commons.wikimedia.org/wiki/File%3AGijs_Smal_bij_Feyenoord_%282025%29.JPG) — Hans Reefman — CC BY-SA 4.0
+- [Gio_Reyna_Australia_v_USA_19_June_2026-71.jpg](https://commons.wikimedia.org/wiki/File%3AGio_Reyna_Australia_v_USA_19_June_2026-71.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Giovani_Lo_Celso_Argentina_v_Spain_19_July_2026-058.jpg](https://commons.wikimedia.org/wiki/File%3AGiovani_Lo_Celso_Argentina_v_Spain_19_July_2026-058.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Giovanni_Fabbian_25072026_(2).jpg](https://commons.wikimedia.org/wiki/File%3AGiovanni_Fabbian_25072026_%282%29.jpg) — Timmy96 — CC0
+- [Giovanni_Simeone_2016-17.jpg](https://commons.wikimedia.org/wiki/File%3AGiovanni_Simeone_2016-17.jpg) — Original:  Save the Dream from Doha, Qatar
+Derivative work:  Er surgi — CC BY 2.0
 - [Giovanni_van_Brocnkhorst_20240803.jpg](https://commons.wikimedia.org/wiki/File%3AGiovanni_van_Brocnkhorst_20240803.jpg) — Beşiktaş JK — CC BY 2.0
 - [Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg](https://commons.wikimedia.org/wiki/File%3AGiuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Givairo_read-1772634849_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AGivairo_read-1772634849_%28cropped%29.JPG) — Hans Reefman — CC BY-SA 4.0
 - [GjivaiZechiël2023.jpg](https://commons.wikimedia.org/wiki/File%3AGjivaiZechi%C3%ABl2023.jpg) — Carlo Bruil Fotografie — CC BY 2.0
+- [Go_Ahead_Eagles_-_AZ_(Jens_Odgaard).jpg](https://commons.wikimedia.org/wiki/File%3AGo_Ahead_Eagles_-_AZ_%28Jens_Odgaard%29.jpg) — Carlo Bruil — CC BY 2.0
 - [Go_Ahead_Eagles_-_Feyenoord_-_53679251479_(Lutsharel_Geertruida).jpg](https://commons.wikimedia.org/wiki/File%3AGo_Ahead_Eagles_-_Feyenoord_-_53679251479_%28Lutsharel_Geertruida%29.jpg) — Carlo Bruil Fotografie — CC BY 2.0
+- [Go_Ahead_Eagles_-_Feyenoord_-_53679350950_(Justin_Bijlow).jpg](https://commons.wikimedia.org/wiki/File%3AGo_Ahead_Eagles_-_Feyenoord_-_53679350950_%28Justin_Bijlow%29.jpg) — Carlo Bruil Fotografie — CC BY 2.0
 - [Go_Ahead_Eagles_-_Feyenoord_-_53679351240_(Ayase_Ueda_02).jpg](https://commons.wikimedia.org/wiki/File%3AGo_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda_02%29.jpg) — Carlo Bruil Fotografie — CC BY 2.0
+- [Go_Ahead_Eagles_-_Royale_Union_Saint-Gillloise_-_53852967210_(Fedde_Leysen).jpg](https://commons.wikimedia.org/wiki/File%3AGo_Ahead_Eagles_-_Royale_Union_Saint-Gillloise_-_53852967210_%28Fedde_Leysen%29.jpg) — Carlo Bruil Fotografie — CC BY 2.0
+- [Godfried_frimpong-1668166496.jpg](https://commons.wikimedia.org/wiki/File%3AGodfried_frimpong-1668166496.jpg) — Luis da Silva Castanheira — CC BY-SA 4.0
+- [Goncalo_Guedes_Croatia_v_Portugal_2_July_2026-004.jpg](https://commons.wikimedia.org/wiki/File%3AGoncalo_Guedes_Croatia_v_Portugal_2_July_2026-004.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Goncalo_borges-1772633344_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AGoncalo_borges-1772633344_%28cropped%29.JPG) — Hans Reefman — CC BY-SA 4.0
+- [Gonzalo_García_17102026_(2).jpg](https://commons.wikimedia.org/wiki/File%3AGonzalo_Garc%C3%ADa_17102026_%282%29.jpg) — Timmy96 — CC0
 - [Gonçalo_Inácio_USMNT_v_Portugal_Mar_31_2026-42_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AGon%C3%A7alo_In%C3%A1cio_USMNT_v_Portugal_Mar_31_2026-42_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Gonçalo_Ramos_USMNT_v_Portugal_Mar_31_2026-32_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AGon%C3%A7alo_Ramos_USMNT_v_Portugal_Mar_31_2026-32_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Gran_Peña_-_Rápido_de_Bouzas,_no_Estadio_Municipal_de_Barreiro_91.jpg](https://commons.wikimedia.org/wiki/File%3AGran_Pe%C3%B1a_-_R%C3%A1pido_de_Bouzas%2C_no_Estadio_Municipal_de_Barreiro_91.jpg) — Estevoaei — CC BY-SA 4.0
+- [Granit_Xhaka_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AGranit_Xhaka_%28cropped%29.jpg) — @cfcunofficial (Chelsea Debs) London from London, UK — CC BY-SA 2.0
 - [Grischa_Prömel_-_Rio_2016.jpg](https://commons.wikimedia.org/wiki/File%3AGrischa_Pr%C3%B6mel_-_Rio_2016.jpg) — Fernando Frazão/Agência Brasil — CC BY 3.0 br
+- [Guela_Doue_Cote_D'Ivoire_v_Ecuador_14_June_2026-22_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AGuela_Doue_Cote_D%27Ivoire_v_Ecuador_14_June_2026-22_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Guga_Wiki_2.45.jpg](https://commons.wikimedia.org/wiki/File%3AGuga_Wiki_2.45.jpg) — KlaasHamer — CC BY-SA 4.0
+- [Guglielmo_Vicario.png](https://commons.wikimedia.org/wiki/File%3AGuglielmo_Vicario.png) — AFC Bournemouth — CC BY 4.0
+- [Gustavo_Nunes_18102026_(4).jpg](https://commons.wikimedia.org/wiki/File%3AGustavo_Nunes_18102026_%284%29.jpg) — Timmy96 — CC0
+- [Gustavo_Varela,_Monza_vs._Sassuolo_2026-09-18_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AGustavo_Varela%2C_Monza_vs._Sassuolo_2026-09-18_%28cropped%29.jpg) — Nehme1499 — CC BY-SA 4.0
 - [Guus_Til_(Spartak_Moscow,_19.08.2019).jpg](https://commons.wikimedia.org/wiki/File%3AGuus_Til_%28Spartak_Moscow%2C_19.08.2019%29.jpg) — Анна Нэнси — CC BY-SA 4.0
+- [Gyrano_Kerk_2022.jpg](https://commons.wikimedia.org/wiki/File%3AGyrano_Kerk_2022.jpg) — Антон Зайцев — CC BY-SA 3.0
+- [Gökdeniz_Bayrakdar_at_Antalyaspor_vs_Amed_SK_20211130_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AG%C3%B6kdeniz_Bayrakdar_at_Antalyaspor_vs_Amed_SK_20211130_%28cropped%29.jpg) — Antalyaspor A.Ş. — CC BY 2.0
 - [Günay_Güvenc.jpg](https://commons.wikimedia.org/wiki/File%3AG%C3%BCnay_G%C3%BCvenc.jpg) — Thomas24Stuttgart — CC BY-SA 3.0
+- [Habib_Diarra_France_v_Senegal_16_June_2026-477.jpg](https://commons.wikimedia.org/wiki/File%3AHabib_Diarra_France_v_Senegal_16_June_2026-477.jpg) — Bryan Berlin — CC0
+- [Haidara_asse_sb_2425.png](https://commons.wikimedia.org/wiki/File%3AHaidara_asse_sb_2425.png) — Paté kroute — CC0
 - [Haitam_Aleesami_2021.jpg](https://commons.wikimedia.org/wiki/File%3AHaitam_Aleesami_2021.jpg) — Артем Гусев — CC BY-SA 3.0
+- [Haji_Wright_Australia_v_USA_19_June_2026-76.jpg](https://commons.wikimedia.org/wiki/File%3AHaji_Wright_Australia_v_USA_19_June_2026-76.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Hakim_Sahabo_in_Lille_(cropped).png](https://commons.wikimedia.org/wiki/File%3AHakim_Sahabo_in_Lille_%28cropped%29.png) — E M Sports TV — CC BY 1.0
+- [Halil_Dervişoğlu,_Brentford_F.C._footballer,_July_2021.jpg](https://commons.wikimedia.org/wiki/File%3AHalil_Dervi%C5%9Fo%C4%9Flu%2C_Brentford_F.C._footballer%2C_July_2021.jpg) — Ardfern — CC BY-SA 4.0
+- [Hamed_Traorè.png](https://commons.wikimedia.org/wiki/File%3AHamed_Traor%C3%A8.png) — AFC Bournemouth — CC BY 3.0
 - [Hamza_Abdelkarim_Argentina_v_Egypt_7_July_2026-005.jpg](https://commons.wikimedia.org/wiki/File%3AHamza_Abdelkarim_Argentina_v_Egypt_7_July_2026-005.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Hamza_Igamane_2025_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AHamza_Igamane_2025_%28cropped%29.jpg) — Jim Easton — CC0
 - [Hans_Vanaken_Belgium_v_USA_6_July_2026-035.jpg](https://commons.wikimedia.org/wiki/File%3AHans_Vanaken_Belgium_v_USA_6_July_2026-035.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Harit.jpg](https://commons.wikimedia.org/wiki/File%3AHarit.jpg) — Nawfel Ajari — CC BY-SA 4.0
+- [Harrison_Reed_04012026_(1).jpg](https://commons.wikimedia.org/wiki/File%3AHarrison_Reed_04012026_%281%29.jpg) — Timmy96 — CC0
 - [Harry_Amass_18102025_(4)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AHarry_Amass_18102025_%284%29_%28cropped%29.jpg) — Timmy96 — CC0
 - [Harry_Kane_England_v_Ghana_23_June_2026-219_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AHarry_Kane_England_v_Ghana_23_June_2026-219_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Harry_Maguire_2023_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AHarry_Maguire_2023_%28cropped%29.jpg) — UK Prime Minister — CC BY 2.0
+- [Harry_Wilson_2020.jpg](https://commons.wikimedia.org/wiki/File%3AHarry_Wilson_2020.jpg) — AFC Bournemouth — CC BY 3.0
+- [Harvey_Barnes_and_Rodrigo_Muniz_24052026_(1).jpg](https://commons.wikimedia.org/wiki/File%3AHarvey_Barnes_and_Rodrigo_Muniz_24052026_%281%29.jpg) — Timmy96 — CC0
 - [Harvey_Elliott_in_2022.jpg](https://commons.wikimedia.org/wiki/File%3AHarvey_Elliott_in_2022.jpg) — crop by Indopug — CC BY-SA 4.0
+- [HasanKurucay_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AHasanKurucay_%28cropped%29.jpg) — Silesia711 — CC BY-SA 4.0
+- [Hayden_Hackney_16082025_(3).jpg](https://commons.wikimedia.org/wiki/File%3AHayden_Hackney_16082025_%283%29.jpg) — Timmy96 — CC0
 - [Heggheim_(2021).jpg](https://commons.wikimedia.org/wiki/File%3AHeggheim_%282021%29.jpg) — 3point.dk — CC BY 3.0
 - [Henrik_Falchener_France_v_Norway_26_June_26-019.jpg](https://commons.wikimedia.org/wiki/File%3AHenrik_Falchener_France_v_Norway_26_June_26-019.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Henrikh_Mkhitaryan_2017.jpg](https://commons.wikimedia.org/wiki/File%3AHenrikh_Mkhitaryan_2017.jpg) — Дмитрий Голубович — CC BY-SA 3.0
+- [Heorhiy_Tsitaishvili_Lech_Poznań_2022_rozgrzewka_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AHeorhiy_Tsitaishvili_Lech_Pozna%C5%84_2022_rozgrzewka_%28cropped%29.jpg) — Klapi — CC BY-SA 4.0
 - [Herman_Haugen_2_Viking_FK_UECL_20250813_(1).jpg](https://commons.wikimedia.org/wiki/File%3AHerman_Haugen_2_Viking_FK_UECL_20250813_%281%29.jpg) — Zafer — CC BY 4.0
+- [Hertha_BSC_vs._West_Ham_United_20190731_(029).jpg](https://commons.wikimedia.org/wiki/File%3AHertha_BSC_vs._West_Ham_United_20190731_%28029%29.jpg) — --Steindy (talk) 15:35, 29 August 2019 (UTC) — CC BY-SA 4.0
+- [Hertha_BSC_vs._West_Ham_United_20190731_(088)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AHertha_BSC_vs._West_Ham_United_20190731_%28088%29_%28cropped%29.jpg) — --Steindy (talk) 15:50, 29 August 2019 (UTC) — CC BY-SA 4.0
 - [Hertha_BSC_vs._West_Ham_United_20190731_(162).jpg](https://commons.wikimedia.org/wiki/File%3AHertha_BSC_vs._West_Ham_United_20190731_%28162%29.jpg) — --Steindy (talk) 16:08, 29 August 2019 (UTC) — CC BY-SA 4.0
+- [Hertha_BSC_vs._West_Ham_United_20190731_(194).jpg](https://commons.wikimedia.org/wiki/File%3AHertha_BSC_vs._West_Ham_United_20190731_%28194%29.jpg) — --Steindy (talk) 16:18, 29 August 2019 (UTC) — CC BY-SA 4.0
+- [Hidemasa_Morita_17102026_(4).jpg](https://commons.wikimedia.org/wiki/File%3AHidemasa_Morita_17102026_%284%29.jpg) — Timmy96 — CC0
 - [Hiroki_Ito_VfB_Stuttgart.jpg](https://commons.wikimedia.org/wiki/File%3AHiroki_Ito_VfB_Stuttgart.jpg) — Jeollo von VfB-exklusiv.de — CC BY 3.0
+- [Holstein-Kiel-Aufstiegsfeier-2024-msu-0186-(Tom-Rothe).jpg](https://commons.wikimedia.org/wiki/File%3AHolstein-Kiel-Aufstiegsfeier-2024-msu-0186-%28Tom-Rothe%29.jpg) — Matthias Süßen — CC BY-SA 4.0
+- [Horatiu_Moldovan_-_Petrolul_Ploiesti_vs_Rapid_Bucuresti,_15_Dec_2023.jpg](https://commons.wikimedia.org/wiki/File%3AHoratiu_Moldovan_-_Petrolul_Ploiesti_vs_Rapid_Bucuresti%2C_15_Dec_2023.jpg) — 8Dodo8 — Public domain
+- [Houston_Dynamo_scrimmage_2025,_14.jpg](https://commons.wikimedia.org/wiki/File%3AHouston_Dynamo_scrimmage_2025%2C_14.jpg) — u/reepers_hellcat — CC BY 4.0
+- [Hugo_Bolin.jpg](https://commons.wikimedia.org/wiki/File%3AHugo_Bolin.jpg) — Amanda Aikioniemi — Public domain
 - [Hugo_Ekitike_(PSG_2023)_(cropped2).jpg](https://commons.wikimedia.org/wiki/File%3AHugo_Ekitike_%28PSG_2023%29_%28cropped2%29.jpg) — Liondartois — CC BY-SA 4.0
+- [Hugo_Larsson_07112026_(2).jpg](https://commons.wikimedia.org/wiki/File%3AHugo_Larsson_07112026_%282%29.jpg) — Timmy96 — CC0
+- [Hugo_Picard_NYCFC_v_Columbus_10_May_2026-16_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AHugo_Picard_NYCFC_v_Columbus_10_May_2026-16_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Hugo_Siquet_Club_Brugge_2025.jpg](https://commons.wikimedia.org/wiki/File%3AHugo_Siquet_Club_Brugge_2025.jpg) — Sidney.Cortez — CC BY-SA 4.0
+- [Hugo_Sotelo_(cropped).png](https://commons.wikimedia.org/wiki/File%3AHugo_Sotelo_%28cropped%29.png) — Pigreño — CC BY-SA 4.0
+- [Husniddin_Aliqulov_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AHusniddin_Aliqulov_%28cropped%29.jpg) — Laziz Baxtiyorov — CC BY-SA 4.0
+- [Hutter_asse_asm_2425.png](https://commons.wikimedia.org/wiki/File%3AHutter_asse_asm_2425.png) — Paté kroute — CC0
+- [Hákon_Valdimarsson_29112025_(1).jpg](https://commons.wikimedia.org/wiki/File%3AH%C3%A1kon_Valdimarsson_29112025_%281%29.jpg) — Timmy96 — CC0
 - [Håkon_Evjen_2023.jpg](https://commons.wikimedia.org/wiki/File%3AH%C3%A5kon_Evjen_2023.jpg) — 3point.dk — CC BY 3.0
+- [IBRAHIM_OLAWOYIN_(2).jpg](https://commons.wikimedia.org/wiki/File%3AIBRAHIM_OLAWOYIN_%282%29.jpg) — Soccermax Nig — CC BY-SA 4.0
+- [IMG_Palladino_Atalanta.jpg](https://commons.wikimedia.org/wiki/File%3AIMG_Palladino_Atalanta.jpg) — Gabriele0921 — CC0
+- [INTER_MONZA_2025.png](https://commons.wikimedia.org/wiki/File%3AINTER_MONZA_2025.png) — Kayman2016 — CC0
+- [Ianis_Hagi_2015_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AIanis_Hagi_2015_%28cropped%29.JPG) — Colicaranica — CC BY-SA 4.0
+- [Ibrahim_Maza_27_mars_2026.png](https://commons.wikimedia.org/wiki/File%3AIbrahim_Maza_27_mars_2026.png) — Shawarmael7alouin — CC0
 - [Ibrahim_Mbaye_France_v_Senegal_16_June_2026-256.jpg](https://commons.wikimedia.org/wiki/File%3AIbrahim_Mbaye_France_v_Senegal_16_June_2026-256.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Ibrahim_Sangare_Piero_Hincapie_Cote_D'Ivoire_v_Ecuador_14_June_2026-245_(Ibrahim_Sangare).jpg](https://commons.wikimedia.org/wiki/File%3AIbrahim_Sangare_Piero_Hincapie_Cote_D%27Ivoire_v_Ecuador_14_June_2026-245_%28Ibrahim_Sangare%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Ibrahima_Konate_France_v_Senegal_16_June_2026-516_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AIbrahima_Konate_France_v_Senegal_16_June_2026-516_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Ignazio_Abate_and_Jordi_Alba_Euro_2012_final_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AIgnazio_Abate_and_Jordi_Alba_Euro_2012_final_%28cropped%29.JPG) — Олег Дубина — CC BY-SA 3.0
 - [Igoh_Ogbu.jpg](https://commons.wikimedia.org/wiki/File%3AIgoh_Ogbu.jpg) — Bjørn Erik Pedersen — CC BY-SA 4.0
+- [Igor_Jesus_22122025_(1)_(Igor_Jesus).jpg](https://commons.wikimedia.org/wiki/File%3AIgor_Jesus_22122025_%281%29_%28Igor_Jesus%29.jpg) — Timmy96 — CC0
+- [Igor_Matanovic_Croatia_v_Portugal_2_July_2026-016.jpg](https://commons.wikimedia.org/wiki/File%3AIgor_Matanovic_Croatia_v_Portugal_2_July_2026-016.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Igor_Thiago_Brazil_V_Morocco_13_June_2026-120_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AIgor_Thiago_Brazil_V_Morocco_13_June_2026-120_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Igor_Zubeldia_2018.jpg](https://commons.wikimedia.org/wiki/File%3AIgor_Zubeldia_2018.jpg) — Giovanni Batista Rodriguez from San Sebastian-Donostia, España — CC BY-SA 2.0
+- [Iker_monreal.jpg](https://commons.wikimedia.org/wiki/File%3AIker_monreal.jpg) — Daeri — CC0
+- [Ilaix1.jpg](https://commons.wikimedia.org/wiki/File%3AIlaix1.jpg) — Mamadou Saliou Barry - Fédération Guinéenne de Football — Public domain
 - [Ilias_Akhomach_at_the_Olympic_Games_2024_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AIlias_Akhomach_at_the_Olympic_Games_2024_%28cropped%29.jpg) — Photographe : Abdelali Bentarki (Ali Graphy Pic) ; recadrage : A.Nawfel — CC BY 4.0
 - [Iliman_Ndiaye_France_v_Senegal_16_June_2026-243.jpg](https://commons.wikimedia.org/wiki/File%3AIliman_Ndiaye_France_v_Senegal_16_June_2026-243.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Iliya_Gruev_jr.jpg](https://commons.wikimedia.org/wiki/File%3AIliya_Gruev_jr.jpg) — Biso — CC BY 4.0
 - [Illan_Meslier_13092025_(10)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AIllan_Meslier_13092025_%2810%29_%28cropped%29.jpg) — Timmy96 — CC0
 - [Illya_Zabarnyi_2023.jpg](https://commons.wikimedia.org/wiki/File%3AIllya_Zabarnyi_2023.jpg) — AFC Bournemouth — CC BY 3.0
+- [Ilyas_Ansah_SC_Paderborn_07_vs_Karlsruher_SC_2025_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AIlyas_Ansah_SC_Paderborn_07_vs_Karlsruher_SC_2025_%28cropped%29.jpg) — Dirk Einecke — CC BY-SA 4.0
+- [Inaki_Williams_England_v_Ghana_23_June_2026-154.jpg](https://commons.wikimedia.org/wiki/File%3AInaki_Williams_England_v_Ghana_23_June_2026-154.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Incontro_con_le_squadre_finaliste_della_Coppa_Italia_di_calcio_Frecciarossa_Atalanta_-_Juventus_01_-_Massimiliano_Allegri_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AIncontro_con_le_squadre_finaliste_della_Coppa_Italia_di_calcio_Frecciarossa_Atalanta_-_Juventus_01_-_Massimiliano_Allegri_%28cropped%29.jpg) — Original:  Quirinale / Derivative work:  Danyele — Attribution
+- [Independiente_-_Central_Norte_-_Copa_Argentina_2022_(151)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AIndependiente_-_Central_Norte_-_Copa_Argentina_2022_%28151%29_%28cropped%29.jpg) — jmmuguerza — CC BY-SA 3.0
+- [Ionuț_Radu_2023.jpg](https://commons.wikimedia.org/wiki/File%3AIonu%C8%9B_Radu_2023.jpg) — AFC Bournemouth — CC BY 3.0
+- [Iran_vs._Angola_2014-05-30_(047)_Alfredo_Kulembe_Ribeiro_(Fredy).jpg](https://commons.wikimedia.org/wiki/File%3AIran_vs._Angola_2014-05-30_%28047%29_Alfredo_Kulembe_Ribeiro_%28Fredy%29.jpg) — Steindy (talk) 00:16, 27 June 2014 (UTC) — GFDL 1.2
+- [Isac_Lidberg_-_Go_Ahead_Eagles_-_FC_Volendam_-_52914784076_(2023).jpg](https://commons.wikimedia.org/wiki/File%3AIsac_Lidberg_-_Go_Ahead_Eagles_-_FC_Volendam_-_52914784076_%282023%29.jpg) — Carlo Bruil Fotografie — CC BY 2.0
 - [Isak_dybvik_maata-1688594223.jpg](https://commons.wikimedia.org/wiki/File%3AIsak_dybvik_maata-1688594223.jpg) — Bé Speelman — CC BY-SA 4.0
+- [IsiPalazonShkedinja.png](https://commons.wikimedia.org/wiki/File%3AIsiPalazonShkedinja.png) — MaestroDash — CC0
 - [Ismael_Saibari_Brazil_V_Morocco_13_June_2026-152.jpg](https://commons.wikimedia.org/wiki/File%3AIsmael_Saibari_Brazil_V_Morocco_13_June_2026-152.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Ismail_Jakobs_France_v_Senegal_16_June_2026-237_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AIsmail_Jakobs_France_v_Senegal_16_June_2026-237_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Ismaila_Sarr_France_v_Senegal_16_June_2026-425_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AIsmaila_Sarr_France_v_Senegal_16_June_2026-425_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Ismaël_Kone_Canada_v_Qatar_18_June_2026-062_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AIsma%C3%ABl_Kone_Canada_v_Qatar_18_June_2026-062_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Issa_Diop,_Alex_Iwobi_and_Antonee_Robinson_04032026_(1)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AIssa_Diop%2C_Alex_Iwobi_and_Antonee_Robinson_04032026_%281%29_%28cropped%29.jpg) — Timmy96 — CC0
+- [Issa_Diop_Morocco_v_Norway_7_June_2026-161_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AIssa_Diop_Morocco_v_Norway_7_June_2026-161_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Ivan_Brnić_77_İstanbul_Başakşehir_FK_20250731_(6).jpg](https://commons.wikimedia.org/wiki/File%3AIvan_Brni%C4%87_77_%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_FK_20250731_%286%29.jpg) — Zafer — CC BY 4.0
+- [Ivan_Jurić_Crotone,_2016_(cropped).png](https://commons.wikimedia.org/wiki/File%3AIvan_Juri%C4%87_Crotone%2C_2016_%28cropped%29.png) — TVSEI — CC BY 3.0
 - [Ivan_Leko_(cropped).png](https://commons.wikimedia.org/wiki/File%3AIvan_Leko_%28cropped%29.png) — Ivo Čagalj/PIXSELL — CC BY 3.0
 - [Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg](https://commons.wikimedia.org/wiki/File%3AIvan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Ivan_martin_nunez.jpg](https://commons.wikimedia.org/wiki/File%3AIvan_martin_nunez.jpg) — Daeri — CC0
 - [Iván_Fresneda_Corraliza.jpg](https://commons.wikimedia.org/wiki/File%3AIv%C3%A1n_Fresneda_Corraliza.jpg) — Carloscbhe2 — CC BY-SA 4.0
+- [Iñigo_Ruiz_de_Galarreta_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AI%C3%B1igo_Ruiz_de_Galarreta_%28cropped%29.jpg) — Cristina Cifuentes — CC BY 2.0
+- [Iñigo_Vicente.jpg](https://commons.wikimedia.org/wiki/File%3AI%C3%B1igo_Vicente.jpg) — Javier.alonso.martinez — CC BY-SA 4.0
+- [JESÚS_VÁZQUEZ_2021.jpg](https://commons.wikimedia.org/wiki/File%3AJES%C3%9AS_V%C3%81ZQUEZ_2021.jpg) — Valencia CF — CC BY 3.0
 - [JURRIEN_TIMBER.jpg](https://commons.wikimedia.org/wiki/File%3AJURRIEN_TIMBER.jpg) — Carlo Bruil Fotografie — CC BY 2.0
+- [J_pacheco.jpg](https://commons.wikimedia.org/wiki/File%3AJ_pacheco.jpg) — Giovanni Batista Rodriguez from San Sebastian-Donostia, España — CC BY-SA 2.0
+- [Jacen_Russell-Rowe.png](https://commons.wikimedia.org/wiki/File%3AJacen_Russell-Rowe.png) — Stbann — CC0
+- [Jack_Clarke.jpg](https://commons.wikimedia.org/wiki/File%3AJack_Clarke.jpg) — COYB123 — CC0
+- [Jack_Hinshelwood_24012026_(2).jpg](https://commons.wikimedia.org/wiki/File%3AJack_Hinshelwood_24012026_%282%29.jpg) — Timmy96 — CC0
+- [Jack_Rudoni.png](https://commons.wikimedia.org/wiki/File%3AJack_Rudoni.png) — MilesaMFC — CC0
+- [Jack_Taylor.jpg](https://commons.wikimedia.org/wiki/File%3AJack_Taylor.jpg) — Xaneph — CC BY-SA 4.0
+- [Jackson_Muleka_20231008_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJackson_Muleka_20231008_%28cropped%29.jpg) — Beşiktaş JK — CC BY 2.0
+- [Jacob_Greaves_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJacob_Greaves_%28cropped%29.jpg) — COYB123 — CC0
+- [Jacob_Murphy_07112026_(2).jpg](https://commons.wikimedia.org/wiki/File%3AJacob_Murphy_07112026_%282%29.jpg) — Timmy96 — CC0
+- [Jacob_Ramsey_24052026_(2).jpg](https://commons.wikimedia.org/wiki/File%3AJacob_Ramsey_24052026_%282%29.jpg) — Timmy96 — CC0
 - [Jacquet_asse_srfc_2425.png](https://commons.wikimedia.org/wiki/File%3AJacquet_asse_srfc_2425.png) — Paté kroute — CC0
+- [Jaden_Philogene.jpg](https://commons.wikimedia.org/wiki/File%3AJaden_Philogene.jpg) — COYB123 — CC BY 4.0
+- [Jagoba_Arrasate_(octubre_de_2013)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJagoba_Arrasate_%28octubre_de_2013%29_%28cropped%29.jpg) — rubénortegavega — CC BY-SA 2.0
+- [Jahresbeginnfeier_FC_RB_Salzburg_(2026-01-25_RB_Arena)_10.jpg](https://commons.wikimedia.org/wiki/File%3AJahresbeginnfeier_FC_RB_Salzburg_%282026-01-25_RB_Arena%29_10.jpg) — Werner100359 — CC BY-SA 4.0
+- [Jaidon_Anthony_26042025_(3).jpg](https://commons.wikimedia.org/wiki/File%3AJaidon_Anthony_26042025_%283%29.jpg) — Timmy96 — CC0
+- [Jair_Cunha_18-11-2024.png](https://commons.wikimedia.org/wiki/File%3AJair_Cunha_18-11-2024.png) — BrazilianDude70 — CC BY 4.0
+- [Jaka_Bijol_2021.jpg](https://commons.wikimedia.org/wiki/File%3AJaka_Bijol_2021.jpg) — Артем Гусев — CC BY-SA 3.0
+- [Jake+Bidwell+QPR+2016_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJake%2BBidwell%2BQPR%2B2016_%28cropped%29.jpg) — Jrppezza — CC BY-SA 4.0
+- [Jake_O'Brien_in_2024.png](https://commons.wikimedia.org/wiki/File%3AJake_O%27Brien_in_2024.png) — Irish Football Fan TV — CC BY 3.0
 - [Jakob_Segadal_Hansen_33_Viking_FK_UECL_20250813_(3).jpg](https://commons.wikimedia.org/wiki/File%3AJakob_Segadal_Hansen_33_Viking_FK_UECL_20250813_%283%29.jpg) — Zafer — CC BY 4.0
 - [Jakub_Moder_smiling.jpg](https://commons.wikimedia.org/wiki/File%3AJakub_Moder_smiling.jpg) — Random0232r98wujewrf9w — CC BY-SA 4.0
 - [Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJamal_Musiala_Ecuador_v_Germany_25_June_2026-174_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [James_Abankwah_09082025_(5).jpg](https://commons.wikimedia.org/wiki/File%3AJames_Abankwah_09082025_%285%29.jpg) — Timmy96 — CC0
+- [James_Garner_2025.jpg](https://commons.wikimedia.org/wiki/File%3AJames_Garner_2025.jpg) — Toffee TV — CC BY 3.0
+- [James_Hill_2022.jpg](https://commons.wikimedia.org/wiki/File%3AJames_Hill_2022.jpg) — AFC Bournemouth — CC BY 3.0
+- [James_Maddison_pre-match_training_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJames_Maddison_pre-match_training_%28cropped%29.jpg) — KrispyKrumpets — CC BY 4.0
+- [James_McAtee_in_2024.jpg](https://commons.wikimedia.org/wiki/File%3AJames_McAtee_in_2024.jpg) — Hameltion — CC BY-SA 4.0
+- [James_Tarkowski_(Oct_2017).jpg](https://commons.wikimedia.org/wiki/File%3AJames_Tarkowski_%28Oct_2017%29.jpg) — Jon Harris/Press Association — CC BY-SA 4.0
+- [James_Trafford_England_v_Ghana_23_June_2026-027.jpg](https://commons.wikimedia.org/wiki/File%3AJames_Trafford_England_v_Ghana_23_June_2026-027.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Jamie_Leweling_Ecuador_v_Germany_25_June_2026-070.jpg](https://commons.wikimedia.org/wiki/File%3AJamie_Leweling_Ecuador_v_Germany_25_June_2026-070.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Jan_Bednarek_22122024_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJan_Bednarek_22122024_%28cropped%29.jpg) — Timmy96 — CC0
 - [Jan_Oblak_2019.jpg](https://commons.wikimedia.org/wiki/File%3AJan_Oblak_2019.jpg) — Анна Нэсси — CC BY-SA 3.0
+- [Jan_Paul_van_Hecke_24012026_(2)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJan_Paul_van_Hecke_24012026_%282%29_%28cropped%29.jpg) — Timmy96 — CC0
+- [JanikBachmann_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJanikBachmann_%28cropped%29.jpg) — Silesia711 — CC BY-SA 4.0
+- [Jarell_Quansah_England_v_Panama_27_June_26-046.jpg](https://commons.wikimedia.org/wiki/File%3AJarell_Quansah_England_v_Panama_27_June_26-046.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Jason_Steele_24012026_(3).jpg](https://commons.wikimedia.org/wiki/File%3AJason_Steele_24012026_%283%29.jpg) — Timmy96 — CC0
 - [Javi_lopez_alaves.jpg](https://commons.wikimedia.org/wiki/File%3AJavi_lopez_alaves.jpg) — Alberto Cabello Mayero — CC BY-SA 4.0
+- [Javier_Aguirre.png](https://commons.wikimedia.org/wiki/File%3AJavier_Aguirre.png) — Selección Nacional de México — CC BY 3.0
+- [Jay_Dasilva_2015.jpg](https://commons.wikimedia.org/wiki/File%3AJay_Dasilva_2015.jpg) — @cfcunofficial (Chelsea Debs) London — CC BY-SA 2.0
+- [Jay_Idzes_(Indonesia-China_5_June_2025).jpg](https://commons.wikimedia.org/wiki/File%3AJay_Idzes_%28Indonesia-China_5_June_2025%29.jpg) — BPMI Sekretariat Presiden/Muchlis Jr — Public domain
+- [Jay_Robinson_22112025_(1)_(cropped_2).jpg](https://commons.wikimedia.org/wiki/File%3AJay_Robinson_22112025_%281%29_%28cropped_2%29.jpg) — Timmy96 — CC0
+- [Jayden_Bogle_13092025_(4).jpg](https://commons.wikimedia.org/wiki/File%3AJayden_Bogle_13092025_%284%29.jpg) — Timmy96 — CC0
 - [Jayden_Oosterwolde_24_Fenerbahçe_20260805_(2)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AJayden_Oosterwolde_24_Fenerbah%C3%A7e_20260805_%282%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
 - [Jean-Clair_Todibo.jpg](https://commons.wikimedia.org/wiki/File%3AJean-Clair_Todibo.jpg) — Timmy96 — CC0
+- [Jean-Philippe_Mateta_France_v_Senegal_16_June_2026-408_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJean-Philippe_Mateta_France_v_Senegal_16_June_2026-408_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Jean_Butez_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJean_Butez_%28cropped%29.jpg) — Supporterhéninois — CC0
 - [Jeff_Chabot_(2018).jpg](https://commons.wikimedia.org/wiki/File%3AJeff_Chabot_%282018%29.jpg) — Victor van Werkhooven — CC BY 3.0
+- [Jefferson_Lerma_2018.png](https://commons.wikimedia.org/wiki/File%3AJefferson_Lerma_2018.png) — AFC Bournemouth — CC BY 3.0
+- [Jens_Berthel_Askou_20120323.jpg](https://commons.wikimedia.org/wiki/File%3AJens_Berthel_Askou_20120323.jpg) — Lars Schmidt — CC BY-SA 3.0
+- [Jens_Cajuste.png](https://commons.wikimedia.org/wiki/File%3AJens_Cajuste.png) — MilesaMFC — CC0
+- [Jens_Hjertø-Dahl_2026.jpg](https://commons.wikimedia.org/wiki/File%3AJens_Hjert%C3%B8-Dahl_2026.jpg) — Timmy96 — CC0
 - [Jens_Petter_Hauge_France_v_Norway_26_June_26-016.jpg](https://commons.wikimedia.org/wiki/File%3AJens_Petter_Hauge_France_v_Norway_26_June_26-016.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Jerdy_schouten-1772637173_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AJerdy_schouten-1772637173_%28cropped%29.JPG) — Hans Reefman — CC BY-SA 4.0
 - [Jeremie_Frimpong_04012026_(3)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJeremie_Frimpong_04012026_%283%29_%28cropped%29.jpg) — Timmy96 — CC0
 - [Jeremy_Monga_2025.jpg](https://commons.wikimedia.org/wiki/File%3AJeremy_Monga_2025.jpg) — Timmy96 — CC0
+- [Jerome_Opoku_England_v_Ghana_23_June_2026-234_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJerome_Opoku_England_v_Ghana_23_June_2026-234_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [JesperDalandjunui2024.jpg](https://commons.wikimedia.org/wiki/File%3AJesperDalandjunui2024.jpg) — Cercletitoke — CC0
+- [Jesper_Karlstrom_France_v_Sweden_6.30.26-053.jpg](https://commons.wikimedia.org/wiki/File%3AJesper_Karlstrom_France_v_Sweden_6.30.26-053.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Jess_Thorup,_Lens_-_La_Gantoise_(21-7-2020).jpg](https://commons.wikimedia.org/wiki/File%3AJess_Thorup%2C_Lens_-_La_Gantoise_%2821-7-2020%29.jpg) — Supporterhéninois — CC0
+- [Jessic_Ngankam.jpg](https://commons.wikimedia.org/wiki/File%3AJessic_Ngankam.jpg) — Biso — CC BY 4.0
+- [Jeyland_Mitchell_2_SK_Sturm_Graz_20260805_(3)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AJeyland_Mitchell_2_SK_Sturm_Graz_20260805_%283%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
 - [Jhoanner_Chávez_ASSE_RCL_2425.jpg](https://commons.wikimedia.org/wiki/File%3AJhoanner_Ch%C3%A1vez_ASSE_RCL_2425.jpg) — Paté kroute — CC0
+- [Jhon_Lucumí_September_2019.jpg](https://commons.wikimedia.org/wiki/File%3AJhon_Lucum%C3%AD_September_2019.jpg) — Werner100359 — CC BY-SA 4.0
 - [Jindřich_Trpišovský_SK_Slavia_Prague_20261019_(2)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AJind%C5%99ich_Trpi%C5%A1ovsk%C3%BD_SK_Slavia_Prague_20261019_%282%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Joachim_Andersen_22122024_(1).jpg](https://commons.wikimedia.org/wiki/File%3AJoachim_Andersen_22122024_%281%29.jpg) — Timmy96 — CC0
 - [Joao_Cancelo_Croatia_v_Portugal_2_July_2026-220.jpg](https://commons.wikimedia.org/wiki/File%3AJoao_Cancelo_Croatia_v_Portugal_2_July_2026-220.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Joao_Mario_2021.jpg](https://commons.wikimedia.org/wiki/File%3AJoao_Mario_2021.jpg) — Sport Lisboa e Benfica — CC BY 3.0
 - [Joao_Neves_Croatia_v_Portugal_2_July_2026-102_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJoao_Neves_Croatia_v_Portugal_2_July_2026-102_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Joaquin_Seys_Belgium_v_USA_6_July_2026-033.jpg](https://commons.wikimedia.org/wiki/File%3AJoaquin_Seys_Belgium_v_USA_6_July_2026-033.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Joaquín_Panichelli_2023.jpg](https://commons.wikimedia.org/wiki/File%3AJoaqu%C3%ADn_Panichelli_2023.jpg) — Alberto Cabello Mayero — CC BY-SA 4.0
 - [Jobe_Bellingham_Jan_2022.png](https://commons.wikimedia.org/wiki/File%3AJobe_Bellingham_Jan_2022.png) — Struway2 — CC BY-SA 4.0
+- [Jocelin_Ta_Bi_05092026_(2).jpg](https://commons.wikimedia.org/wiki/File%3AJocelin_Ta_Bi_05092026_%282%29.jpg) — Timmy96 — CC0
 - [Joe_Bell_2023.jpg](https://commons.wikimedia.org/wiki/File%3AJoe_Bell_2023.jpg) — 3point.dk — CC BY 3.0
+- [Joe_Gelhardt_17102026_(2).jpg](https://commons.wikimedia.org/wiki/File%3AJoe_Gelhardt_17102026_%282%29.jpg) — Timmy96 — CC0
 - [Joe_Gomez_UEFA_Super_Cup_2019.jpg](https://commons.wikimedia.org/wiki/File%3AJoe_Gomez_UEFA_Super_Cup_2019.jpg) — Mehdi Bolourian — CC BY 4.0
+- [Joe_Rodon_15032025_(4).jpg](https://commons.wikimedia.org/wiki/File%3AJoe_Rodon_15032025_%284%29.jpg) — Timmy96 — CC0
+- [Joe_Scally_Australia_v_USA_19_June_2026-68_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJoe_Scally_Australia_v_USA_19_June_2026-68_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Joe_Willock_24052026_(4).jpg](https://commons.wikimedia.org/wiki/File%3AJoe_Willock_24052026_%284%29.jpg) — Timmy96 — CC0
+- [Joel_Lautibaudiere.png](https://commons.wikimedia.org/wiki/File%3AJoel_Lautibaudiere.png) — MilesaMFC — CC0
 - [Joel_Mvuka.jpg](https://commons.wikimedia.org/wiki/File%3AJoel_Mvuka.jpg) — Jørn Sund-Henriksen — CC BY-SA 4.0
 - [Joel_Ordonez_Cote_D'Ivoire_v_Ecuador_14_June_2026-154_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJoel_Ordonez_Cote_D%27Ivoire_v_Ecuador_14_June_2026-154_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Joelinton_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJoelinton_%28cropped%29.jpg) — Silesia711 — CC BY-SA 4.0
 - [Joey_Veerman_sc_Heerenveen.png](https://commons.wikimedia.org/wiki/File%3AJoey_Veerman_sc_Heerenveen.png) — VVV-Venlo — CC BY 4.0
 - [Johan_Bakayoko_(2024).jpg](https://commons.wikimedia.org/wiki/File%3AJohan_Bakayoko_%282024%29.jpg) — S. Perquin — CC BY-SA 4.0
+- [Johan_Vásquez.png](https://commons.wikimedia.org/wiki/File%3AJohan_V%C3%A1squez.png) — Selección Nacional de México — CC BY 3.0
+- [JohnPeñarolxBotafogo2024.jpg](https://commons.wikimedia.org/wiki/File%3AJohnPe%C3%B1arolxBotafogo2024.jpg) — Jimmy Baikovicius — CC BY-SA 2.0
+- [John_Egan_2026.jpg](https://commons.wikimedia.org/wiki/File%3AJohn_Egan_2026.jpg) — Timmy96 — CC0
 - [John_McGinn_Scotland_v_Bolivia_6_June_2026-2.jpg](https://commons.wikimedia.org/wiki/File%3AJohn_McGinn_Scotland_v_Bolivia_6_June_2026-2.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [John_Stones_England_v_Ghana_23_June_2026-038.jpg](https://commons.wikimedia.org/wiki/File%3AJohn_Stones_England_v_Ghana_23_June_2026-038.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [John_Yeboah_Cote_D'Ivoire_v_Ecuador_14_June_2026-132_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJohn_Yeboah_Cote_D%27Ivoire_v_Ecuador_14_June_2026-132_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Johnny_Cardoso_USMNT_v_Belgium_Mar_28_2026-115_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJohnny_Cardoso_USMNT_v_Belgium_Mar_28_2026-115_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Jon_Martin_Vicente.jpg](https://commons.wikimedia.org/wiki/File%3AJon_Martin_Vicente.jpg) — Estevoaei — CC BY-SA 4.0
+- [Jon_Mikel_Aranburu.jpg](https://commons.wikimedia.org/wiki/File%3AJon_Mikel_Aranburu.jpg) — Estevoaei — CC BY-SA 4.0
+- [Jonah_Kusi-Asare_09052026_(4).jpg](https://commons.wikimedia.org/wiki/File%3AJonah_Kusi-Asare_09052026_%284%29.jpg) — Timmy96 — CC0
 - [Jonathan_David_Canada_v_Qatar_18_June_2026-242_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJonathan_David_Canada_v_Qatar_18_June_2026-242_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Jonathan_Gradit_asse_rcl_2425.jpg](https://commons.wikimedia.org/wiki/File%3AJonathan_Gradit_asse_rcl_2425.jpg) — Paté kroute — CC0
+- [Jonathan_Ikoné.jpg](https://commons.wikimedia.org/wiki/File%3AJonathan_Ikon%C3%A9.jpg) — 34 super héros — CC BY-SA 4.0
 - [Jonathan_Tah_Ecuador_v_Germany_25_June_2026-116.jpg](https://commons.wikimedia.org/wiki/File%3AJonathan_Tah_Ecuador_v_Germany_25_June_2026-116.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Jordan_Bos_Australia_v_USA_19_June_2026-188.jpg](https://commons.wikimedia.org/wiki/File%3AJordan_Bos_Australia_v_USA_19_June_2026-188.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Jordan_Henderson_England_v_Ghana_23_June_2026-029_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJordan_Henderson_England_v_Ghana_23_June_2026-029_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Jordan_Pickford_England_v_Ghana_23_June_2026-316_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJordan_Pickford_England_v_Ghana_23_June_2026-316_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Jorge_Cuenca_24082024.jpg](https://commons.wikimedia.org/wiki/File%3AJorge_Cuenca_24082024.jpg) — Timmy96 — CC0
+- [Jorgen_Strand_Larsen_France_v_Norway_26_June_26-152.jpg](https://commons.wikimedia.org/wiki/File%3AJorgen_Strand_Larsen_France_v_Norway_26_June_26-152.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Jorrel_Hato_Chelsea_AC_Milan_warm_up.jpg](https://commons.wikimedia.org/wiki/File%3AJorrel_Hato_Chelsea_AC_Milan_warm_up.jpg) — Oscar0123 — CC BY 4.0
 - [Josep_Martinez_in_Wembley.jpg](https://commons.wikimedia.org/wiki/File%3AJosep_Martinez_in_Wembley.jpg) — Byxelized — CC BY-SA 4.0
+- [Joseph_Nonge_Boende_(PSG_VS_Juventus).jpg](https://commons.wikimedia.org/wiki/File%3AJoseph_Nonge_Boende_%28PSG_VS_Juventus%29.jpg) — Saca Fútbol — CC BY 3.0
+- [Josh_Dasilva_22112026_(8).jpg](https://commons.wikimedia.org/wiki/File%3AJosh_Dasilva_22112026_%288%29.jpg) — Timmy96 — CC0
+- [Josh_King_01112025_(1).jpg](https://commons.wikimedia.org/wiki/File%3AJosh_King_01112025_%281%29.jpg) — Timmy96 — CC0
 - [Josha_vagnoman.jpg](https://commons.wikimedia.org/wiki/File%3AJosha_vagnoman.jpg) — Jeollo von VfB-exklusiv.de — CC BY 3.0
 - [Joshua_Kimmich_Ecuador_v_Germany_25_June_2026-149.jpg](https://commons.wikimedia.org/wiki/File%3AJoshua_Kimmich_Ecuador_v_Germany_25_June_2026-149.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Joshua_Zirkzee_2019.jpg](https://commons.wikimedia.org/wiki/File%3AJoshua_Zirkzee_2019.jpg) — Sven Mandel — CC BY-SA 4.0
+- [Josip_Juranovic_2022.jpg](https://commons.wikimedia.org/wiki/File%3AJosip_Juranovic_2022.jpg) — Igor Kralj/PIXSELL — CC BY 3.0
 - [Josip_Stanisic_Croatia_v_Portugal_2_July_2026-022.jpg](https://commons.wikimedia.org/wiki/File%3AJosip_Stanisic_Croatia_v_Portugal_2_July_2026-022.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Josip_Sutalo_Croatia_v_Portugal_2_July_2026-234.jpg](https://commons.wikimedia.org/wiki/File%3AJosip_Sutalo_Croatia_v_Portugal_2_July_2026-234.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Josko_Gvardiol_Croatia_v_Portugal_2_July_2026-262.jpg](https://commons.wikimedia.org/wiki/File%3AJosko_Gvardiol_Croatia_v_Portugal_2_July_2026-262.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [José_Alberto_López_2016.png](https://commons.wikimedia.org/wiki/File%3AJos%C3%A9_Alberto_L%C3%B3pez_2016.png) — Conexión Sporting — CC BY 3.0
+- [José_Bordalás_2021.png](https://commons.wikimedia.org/wiki/File%3AJos%C3%A9_Bordal%C3%A1s_2021.png) — Valencia CF — CC BY 3.0
+- [José_María_Giménez.jpg](https://commons.wikimedia.org/wiki/File%3AJos%C3%A9_Mar%C3%ADa_Gim%C3%A9nez.jpg) — Анна Нэсси — CC BY-SA 3.0
 - [José_Mourinho_20250206_(1).jpg](https://commons.wikimedia.org/wiki/File%3AJos%C3%A9_Mourinho_20250206_%281%29.jpg) — Zafer — CC BY 4.0
+- [Joueur_guinéen_et_ivoirien_04_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJoueur_guin%C3%A9en_et_ivoirien_04_%28cropped%29.jpg) — Anneprudence — CC BY 4.0
 - [Joy-Lance_Mickels.jpg](https://commons.wikimedia.org/wiki/File%3AJoy-Lance_Mickels.jpg) — Nicat49 — CC BY 4.0
 - [João_Gomes_01112025_(7)_(croped).jpg](https://commons.wikimedia.org/wiki/File%3AJo%C3%A3o_Gomes_01112025_%287%29_%28croped%29.jpg) — Timmy96 — CC0
+- [João_Pedro,_2025_FIFA_Club_World_Cup_final_(54654843615).jpg](https://commons.wikimedia.org/wiki/File%3AJo%C3%A3o_Pedro%2C_2025_FIFA_Club_World_Cup_final_%2854654843615%29.jpg) — DHSgov — Public domain
 - [Juan_Foyth_2017.jpg](https://commons.wikimedia.org/wiki/File%3AJuan_Foyth_2017.jpg) — Agencia de Noticias ANDES — CC BY-SA 2.0
+- [Juan_Jesus_Inter_(2).jpg](https://commons.wikimedia.org/wiki/File%3AJuan_Jesus_Inter_%282%29.jpg) — Илья Хохлов — CC BY-SA 3.0
+- [Juan_Miranda_031019.jpg](https://commons.wikimedia.org/wiki/File%3AJuan_Miranda_031019.jpg) — Tobias Nüssel — CC BY-SA 3.0
 - [Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg](https://commons.wikimedia.org/wiki/File%3AJuan_Musso_Argentina_v_Spain_19_July_2026-261.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Juanlu_Sánchez_October_2019.jpg](https://commons.wikimedia.org/wiki/File%3AJuanlu_S%C3%A1nchez_October_2019.jpg) — Pedro  Semitiel from Cehegín, España — CC BY 2.0
 - [Jude_Bellingham_England_v_Ghana_23_June_2026-061_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJude_Bellingham_England_v_Ghana_23_June_2026-061_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Jules_Ahoka_01082026_(2).jpg](https://commons.wikimedia.org/wiki/File%3AJules_Ahoka_01082026_%282%29.jpg) — Timmy96 — CC0
 - [Jules_Kounde_France_v_Senegal_16_June_2026-449_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJules_Kounde_France_v_Senegal_16_June_2026-449_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Julian_Alvarez_Argentina_v_Spain_19_July_2026-052_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJulian_Alvarez_Argentina_v_Spain_19_July_2026-052_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Julian_Ryerson_Morocco_v_Norway_7_June_2026-200_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJulian_Ryerson_Morocco_v_Norway_7_June_2026-200_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Julian_Schuster_-_April_2016.jpg](https://commons.wikimedia.org/wiki/File%3AJulian_Schuster_-_April_2016.jpg) — James Steakley — CC BY-SA 4.0
+- [Julio_Enciso_France_v_Paraguay_4_July_2026-039.jpg](https://commons.wikimedia.org/wiki/File%3AJulio_Enciso_France_v_Paraguay_4_July_2026-039.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Julio_Soler_2025.jpg](https://commons.wikimedia.org/wiki/File%3AJulio_Soler_2025.jpg) — AFC Bournemouth — CC BY 3.0
+- [Juninho_bacuna-1531777726.jpeg](https://commons.wikimedia.org/wiki/File%3AJuninho_bacuna-1531777726.jpeg) — FC Groningen Insider — CC BY-SA 4.0
 - [Junior_Firpo_15032025_(1).jpg](https://commons.wikimedia.org/wiki/File%3AJunior_Firpo_15032025_%281%29.jpg) — Timmy96 — CC0
+- [Junior_Messias.jpg](https://commons.wikimedia.org/wiki/File%3AJunior_Messias.jpg) — TVSEI — CC BY 3.0
+- [Junior_Olaitan.jpg](https://commons.wikimedia.org/wiki/File%3AJunior_Olaitan.jpg) — sportslivematchday — CC BY 4.0
+- [Justin_Kluivert_09052026_(1).jpg](https://commons.wikimedia.org/wiki/File%3AJustin_Kluivert_09052026_%281%29.jpg) — Timmy96 — CC0
 - [Jérémy_Doku_USMNT_v_Belgium_Mar_28_2026-27_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJ%C3%A9r%C3%A9my_Doku_USMNT_v_Belgium_Mar_28_2026-27_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Jørgensen_20250808_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AJ%C3%B8rgensen_20250808_%28cropped%29.jpg) — Quinntropy — CC BY-SA 4.0
 - [Kaan_Ayhan_Galatasaray_20261123_(2)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AKaan_Ayhan_Galatasaray_20261123_%282%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
 - [Kaan_Kairinen_2.jpg](https://commons.wikimedia.org/wiki/File%3AKaan_Kairinen_2.jpg) — IA — CC BY-SA 4.0
 - [Kai_Havertz_Ecuador_v_Germany_25_June_2026-118.jpg](https://commons.wikimedia.org/wiki/File%3AKai_Havertz_Ecuador_v_Germany_25_June_2026-118.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Kaiki-3.png](https://commons.wikimedia.org/wiki/File%3AKaiki-3.png) — Yara Fonseca — CC0
+- [Kaishu_Sano_2024_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AKaishu_Sano_2024_%28cropped%29.jpg) — RuinDig/Yuki Uchida — CC BY 4.0
+- [Kalimuendo_asse_srfc_2425.png](https://commons.wikimedia.org/wiki/File%3AKalimuendo_asse_srfc_2425.png) — Paté kroute — CC0
+- [Kamaldeen_Sulemana_England_v_Ghana_23_June_2026-231.jpg](https://commons.wikimedia.org/wiki/File%3AKamaldeen_Sulemana_England_v_Ghana_23_June_2026-231.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Kamil_Grabara_FC_København_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AKamil_Grabara_FC_K%C3%B8benhavn_%28cropped%29.jpg) — Thomas Dahlstrøm Nielsen — CC BY-SA 4.0
+- [Kandet_Diawara.jpg](https://commons.wikimedia.org/wiki/File%3AKandet_Diawara.jpg) — Hypotypose1 — CC BY-SA 4.0
+- [Kaoru_Mitoma_2026.jpg](https://commons.wikimedia.org/wiki/File%3AKaoru_Mitoma_2026.jpg) — Timmy96 — CC BY-SA 4.0
 - [Karl_Darlow_13092025_(3).jpg](https://commons.wikimedia.org/wiki/File%3AKarl_Darlow_13092025_%283%29.jpg) — Timmy96 — CC0
+- [Kassoum_Ouattara,_AS_Monaco,_2025_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AKassoum_Ouattara%2C_AS_Monaco%2C_2025_%28cropped%29.jpg) — Sebalston — CC0
+- [Kasımpaşa_SK_20260130_(7)_(Andri_Baldursson).jpg](https://commons.wikimedia.org/wiki/File%3AKas%C4%B1mpa%C5%9Fa_SK_20260130_%287%29_%28Andri_Baldursson%29.jpg) — Zafer — CC BY 4.0
+- [Kayne_van_oevelen-1700326579_(cropped).jpeg](https://commons.wikimedia.org/wiki/File%3AKayne_van_oevelen-1700326579_%28cropped%29.jpeg) — Stefan van Nierop — CC BY-SA 4.0
 - [Kazımcan_Karataş_Galatasaray_20261123_(9)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AKaz%C4%B1mcan_Karata%C5%9F_Galatasaray_20261123_%289%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Keane_Lewis-Potter_02082025_(2)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AKeane_Lewis-Potter_02082025_%282%29_%28cropped%29.jpg) — Timmy96 — CC0
+- [Keita_Baldé_2022.jpg](https://commons.wikimedia.org/wiki/File%3AKeita_Bald%C3%A9_2022.jpg) — Антон Зайцев — CC BY-SA 3.0
+- [Keith_Andrews,_Brentford_F.C._head_coach,_August_2025.jpg](https://commons.wikimedia.org/wiki/File%3AKeith_Andrews%2C_Brentford_F.C._head_coach%2C_August_2025.jpg) — Timmy96 — CC0
 - [Kenan_Bajrić.jpg](https://commons.wikimedia.org/wiki/File%3AKenan_Bajri%C4%87.jpg) — Михайло Масловський — CC BY-SA 3.0
+- [Kenan_Karaman.jpg](https://commons.wikimedia.org/wiki/File%3AKenan_Karaman.jpg) — Антон Зайцев — CC BY-SA 3.0
+- [Kenan_Yıldız_in_the_international_match_(March_2025)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AKenan_Y%C4%B1ld%C4%B1z_in_the_international_match_%28March_2025%29_%28cropped%29.jpg) — Original:  mlsz.hu – the official website of the Hungarian Football Federation / Derivative work:  Danyele — Attribution
+- [Kenny_Tete_04032026_(1)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AKenny_Tete_04032026_%281%29_%28cropped%29.jpg) — Timmy96 — CC0
 - [Kepa_Arrizabalaga_2021_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AKepa_Arrizabalaga_2021_%28cropped%29.jpg) — Vyacheslav Evdokimov — CC BY-SA 3.0
 - [Kerem_Aktürkoğlu_9_Fenerbahçe_20260805_(11).JPG](https://commons.wikimedia.org/wiki/File%3AKerem_Akt%C3%BCrko%C4%9Flu_9_Fenerbah%C3%A7e_20260805_%2811%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Kerem_Demirbay,_2022-07-31,_Saisoneröffnung_Bayer_04,_Leverkusen_(1).jpg](https://commons.wikimedia.org/wiki/File%3AKerem_Demirbay%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29.jpg) — Pyaet — CC BY-SA 4.0
+- [Kevin-Stöger-08-2019.jpg](https://commons.wikimedia.org/wiki/File%3AKevin-St%C3%B6ger-08-2019.jpg) — Fuguito — CC BY-SA 4.0
+- [KevinLomonaco2025.jpg](https://commons.wikimedia.org/wiki/File%3AKevinLomonaco2025.jpg) — Davitosch — CC BY-SA 4.0
+- [Kevin_09052026_(1).jpg](https://commons.wikimedia.org/wiki/File%3AKevin_09052026_%281%29.jpg) — Timmy96 — CC0
+- [Kevin_Danois_(cropped1).jpg](https://commons.wikimedia.org/wiki/File%3AKevin_Danois_%28cropped1%29.jpg) — Christophe.focus — CC BY-SA 4.0
+- [Kevin_Danso.png](https://commons.wikimedia.org/wiki/File%3AKevin_Danso.png) — Timmy96 — CC BY-SA 4.0
 - [Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AKevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Kevin_Diks_(Indonesia-Bahrain_25_March_2025).jpg](https://commons.wikimedia.org/wiki/File%3AKevin_Diks_%28Indonesia-Bahrain_25_March_2025%29.jpg) — BPMI Sekretariat Presiden/Muchlis Jr — Public domain
+- [Kevin_Schade_02082025_(1).jpg](https://commons.wikimedia.org/wiki/File%3AKevin_Schade_02082025_%281%29.jpg) — Timmy96 — CC0
+- [Kieran_Dowell_2021-08-07_1.jpg](https://commons.wikimedia.org/wiki/File%3AKieran_Dowell_2021-08-07_1.jpg) — Mattythewhite — CC BY-SA 4.0
+- [Kiernan_Dewsbury-Hall_FIFA_Club_World_Cup_final_extraction.jpg](https://commons.wikimedia.org/wiki/File%3AKiernan_Dewsbury-Hall_FIFA_Club_World_Cup_final_extraction.jpg) — The White House — Public domain
+- [Kiko_Femenía_at_FC_Barcelona_B.jpg](https://commons.wikimedia.org/wiki/File%3AKiko_Femen%C3%ADa_at_FC_Barcelona_B.jpg) — Castroquini-FCB — CC BY 2.0
 - [Kiliann_Sildillia.JPG](https://commons.wikimedia.org/wiki/File%3AKiliann_Sildillia.JPG) — Hans Reefman — CC BY-SA 4.0
+- [Kim_Ji-soo_18102026_(4).jpg](https://commons.wikimedia.org/wiki/File%3AKim_Ji-soo_18102026_%284%29.jpg) — Timmy96 — CC0
+- [Kipre_asse_sr_2425.png](https://commons.wikimedia.org/wiki/File%3AKipre_asse_sr_2425.png) — Paté kroute — CC0
 - [Kjetil_Knutsen_-_August_2025_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AKjetil_Knutsen_-_August_2025_%28cropped%29.jpg) — Lukaseglseer — CC BY 4.0
+- [Kleindienst,_Tim_Heidenheim_16-17_(3)_WP.jpg](https://commons.wikimedia.org/wiki/File%3AKleindienst%2C_Tim_Heidenheim_16-17_%283%29_WP.jpg) — Northside — CC BY-SA 3.0
+- [Ko_Itakura_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AKo_Itakura_%28cropped%29.jpg) — Mtjonenfa — CC BY-SA 4.0
 - [Kobbie_Mainoo_England_v_Ghana_23_June_2026-042.jpg](https://commons.wikimedia.org/wiki/File%3AKobbie_Mainoo_England_v_Ghana_23_June_2026-042.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Kodai_Sano.JPG](https://commons.wikimedia.org/wiki/File%3AKodai_Sano.JPG) — Hans Reefman — CC BY-SA 4.0
+- [Kohn_asse_asm_2425.png](https://commons.wikimedia.org/wiki/File%3AKohn_asse_asm_2425.png) — Paté kroute — CC0
 - [Kojo_Peprah_Oppong_England_v_Ghana_23_June_2026-111.jpg](https://commons.wikimedia.org/wiki/File%3AKojo_Peprah_Oppong_England_v_Ghana_23_June_2026-111.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Koke_2019.jpg](https://commons.wikimedia.org/wiki/File%3AKoke_2019.jpg) — Анна Нэсси — CC BY-SA 3.0
+- [Koki_Machida_USG_2024.jpg](https://commons.wikimedia.org/wiki/File%3AKoki_Machida_USG_2024.jpg) — Sidney.Cortez — CC BY-SA 4.0
+- [Kondogbia_asse_om_2425.png](https://commons.wikimedia.org/wiki/File%3AKondogbia_asse_om_2425.png) — Paté kroute — CC0
+- [Koni_De_Winter_USMNT_v_Belgium_Mar_28_2026-36_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AKoni_De_Winter_USMNT_v_Belgium_Mar_28_2026-36_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Konrad_Michalak_2019.jpg](https://commons.wikimedia.org/wiki/File%3AKonrad_Michalak_2019.jpg) — Екатерина Лаут — CC BY-SA 3.0
+- [Krasnodar-Real_Sosiedad_(10).jpg](https://commons.wikimedia.org/wiki/File%3AKrasnodar-Real_Sosiedad_%2810%29.jpg) — Владислав Федченко — CC BY-SA 3.0
+- [Kristian_Thorstvedt_France_v_Norway_26_June_26-015.jpg](https://commons.wikimedia.org/wiki/File%3AKristian_Thorstvedt_France_v_Norway_26_June_26-015.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Kristian_kabasele.jpg](https://commons.wikimedia.org/wiki/File%3AKristian_kabasele.jpg) — Biser Todorov — CC BY 3.0
 - [Kristoffer_Askildsen_19_Viking_FK_UECL_20250813_(1).jpg](https://commons.wikimedia.org/wiki/File%3AKristoffer_Askildsen_19_Viking_FK_UECL_20250813_%281%29.jpg) — Zafer — CC BY 4.0
 - [Kristoffer_Haugen_23_Viking_FK_UECL_20250813_(5).jpg](https://commons.wikimedia.org/wiki/File%3AKristoffer_Haugen_23_Viking_FK_UECL_20250813_%285%29.jpg) — Zafer — CC BY 4.0
+- [Kristoffer_Vassbakk_Ajer_France_v_Norway_26_June_26-013.jpg](https://commons.wikimedia.org/wiki/File%3AKristoffer_Vassbakk_Ajer_France_v_Norway_26_June_26-013.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Kryštof_Daněk.jpg](https://commons.wikimedia.org/wiki/File%3AKry%C5%A1tof_Dan%C4%9Bk.jpg) — SonoGrazy — CC BY-SA 4.0
 - [Kvaratskhelia_asse_psg_2425.png](https://commons.wikimedia.org/wiki/File%3AKvaratskhelia_asse_psg_2425.png) — Paté kroute — CC0
 - [Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AKylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Lala_asse_sb_2425.png](https://commons.wikimedia.org/wiki/File%3ALala_asse_sb_2425.png) — Paté kroute — CC0
 - [Lamare_Bogarde_July_2025.jpg](https://commons.wikimedia.org/wiki/File%3ALamare_Bogarde_July_2025.jpg) — MintyGel — CC0
+- [Lamine_Camara_France_v_Senegal_16_June_2026-445.jpg](https://commons.wikimedia.org/wiki/File%3ALamine_Camara_France_v_Senegal_16_June_2026-445.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Lamine_Yamal_France_v_Spain_7.24.26-142.jpg](https://commons.wikimedia.org/wiki/File%3ALamine_Yamal_France_v_Spain_7.24.26-142.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Lassina_Traoré.jpg](https://commons.wikimedia.org/wiki/File%3ALassina_Traor%C3%A9.jpg) — Mykola Tys — CC BY 4.0
+- [Lausanne_vs_Sion_27_february_2013_-_Gennaro_Gattuso.jpg](https://commons.wikimedia.org/wiki/File%3ALausanne_vs_Sion_27_february_2013_-_Gennaro_Gattuso.jpg) — Ludovic Péron — CC BY-SA 3.0
 - [Lautaro_Martinez_Argentina_v_Spain_19_July_2026-049_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALautaro_Martinez_Argentina_v_Spain_19_July_2026-049_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Lazar_Jovanović1.jpg](https://commons.wikimedia.org/wiki/File%3ALazar_Jovanovi%C4%871.jpg) — Вячеслав Евдокимов — CC BY-SA 3.0
 - [Lazaros_Rota_-_Romania_vs_Greece,_25_March_2022_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALazaros_Rota_-_Romania_vs_Greece%2C_25_March_2022_%28cropped%29.jpg) — @8Dodo8 — CC BY 4.0
+- [Leandro_Cabrera_2022.jpg](https://commons.wikimedia.org/wiki/File%3ALeandro_Cabrera_2022.jpg) — jamesboyes — CC BY 2.0
+- [Leandro_Trossard_Belgium_v_USA_6_July_2026-258.jpg](https://commons.wikimedia.org/wiki/File%3ALeandro_Trossard_Belgium_v_USA_6_July_2026-258.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Lech_Poznań_football_team_2022-07-21_Michał_Skóraś.jpg](https://commons.wikimedia.org/wiki/File%3ALech_Pozna%C5%84_football_team_2022-07-21_Micha%C5%82_Sk%C3%B3ra%C5%9B.jpg) — Klapi — CC BY-SA 4.0
 - [Lee_Kang-in_-_2022_(52551771501)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALee_Kang-in_-_2022_%2852551771501%29_%28cropped%29.jpg) — Republic of  Korea from Seoul, Republic of Korea — CC BY-SA 2.0
+- [Lefort_asse_sco_2425.png](https://commons.wikimedia.org/wiki/File%3ALefort_asse_sco_2425.png) — Paté kroute — CC0
+- [Leicester_1_Chelsea_2_(AET)_(39086583770)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALeicester_1_Chelsea_2_%28AET%29_%2839086583770%29_%28cropped%29.jpg) — @cfcunofficial (Chelsea Debs) London from London, UK — CC BY-SA 2.0
 - [Lemarechal_asse_rcsa_2425.jpg](https://commons.wikimedia.org/wiki/File%3ALemarechal_asse_rcsa_2425.jpg) — Paté kroute — CC0
+- [Lens_-_Angers_(29-11-2020)_25.jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Angers_%2829-11-2020%29_25.jpg) — Supporterhéninois — CC0
+- [Lens_-_Dijon_(15-08-2020)_17.jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Dijon_%2815-08-2020%29_17.jpg) — Supporterhéninois — CC0
+- [Lens_-_Dijon_(15-08-2020)_33.jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Dijon_%2815-08-2020%29_33.jpg) — Supporterhéninois — CC0
 - [Lens_-_Dijon_(21-02-2021)_28.jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Dijon_%2821-02-2021%29_28.jpg) — Supporterhéninois — CC0
+- [Lens_-_Marseille_(03-02-2021)_44.jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Marseille_%2803-02-2021%29_44.jpg) — Supporterhéninois — CC0
 - [Lens_-_Marseille_(22-01-2022)_14.jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Marseille_%2822-01-2022%29_14.jpg) — Supporterhéninois — CC0
 - [Lens_-_Marseille_(22-01-2022)_17.jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Marseille_%2822-01-2022%29_17.jpg) — Supporterhéninois — CC0
+- [Lens_-_Nice_(23-01-2021)_51.jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Nice_%2823-01-2021%29_51.jpg) — Supporterhéninois — CC0
+- [Lens_-_Nice_(23-01-2021)_52.jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Nice_%2823-01-2021%29_52.jpg) — Supporterhéninois — CC0
+- [Lens_-_Orléans_(09-03-2020)_46.jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Orl%C3%A9ans_%2809-03-2020%29_46.jpg) — Supporterhéninois — CC0
+- [Lens_-_PSG_(10-09-2020)_28.jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_PSG_%2810-09-2020%29_28.jpg) — Supporterhéninois — CC0
+- [Lens_-_PSG_(10-09-2020)_30_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_PSG_%2810-09-2020%29_30_%28cropped%29.jpg) — Supporterhéninois — CC0
+- [Lens_-_Reims_(12-05-2023)_10_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Reims_%2812-05-2023%29_10_%28cropped%29.jpg) — Supporterhéninois — CC0
+- [Lens_-_Reims_(12-05-2023)_36_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Reims_%2812-05-2023%29_36_%28cropped%29.jpg) — Supporterhéninois — CC0
+- [Lens_-_Reims_(12-05-2023)_45.jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Reims_%2812-05-2023%29_45.jpg) — Supporterhéninois — CC0
+- [Lens_-_Saint-Etienne_(03-10-2020)_9.jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Saint-Etienne_%2803-10-2020%29_9.jpg) — Supporterhéninois — CC0
+- [Lens_-_Sochaux_(15-09-2018)_175_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Sochaux_%2815-09-2018%29_175_%28cropped%29.jpg) — Supporterhéninois — CC0
+- [Lens_-_Sochaux_(15-09-2018)_78.jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Sochaux_%2815-09-2018%29_78.jpg) — Supporterhéninois — CC0
+- [Lens_-_Sochaux_(23-11-2019)_81.jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Sochaux_%2823-11-2019%29_81.jpg) — Supporterhéninois — CC0
+- [Lens_-_Stade_Rennais_(20-08-2023)_22.jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Stade_Rennais_%2820-08-2023%29_22.jpg) — Supporterhéninois — CC0
+- [Lens_-_Stade_Rennais_(20-08-2023)_56_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Stade_Rennais_%2820-08-2023%29_56_%28cropped%29.jpg) — Supporterhéninois — CC0
+- [Lens_-_Torino_FC_(02-08-2023)_11.jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Torino_FC_%2802-08-2023%29_11.jpg) — Supporterhéninois — CC0
+- [Lens_-_Torino_FC_(02-08-2023)_25.jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Torino_FC_%2802-08-2023%29_25.jpg) — Supporterhéninois — CC0
 - [Lens_-_Torino_FC_(02-08-2023)_35_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Torino_FC_%2802-08-2023%29_35_%28cropped%29.jpg) — Supporterhéninois — CC0
 - [Lens_-_Torino_FC_(02-08-2023)_47_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Torino_FC_%2802-08-2023%29_47_%28cropped%29.jpg) — Supporterhéninois — CC0
+- [Lens_-_Torino_FC_(02-08-2023)_49_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Torino_FC_%2802-08-2023%29_49_%28cropped%29.jpg) — Supporterhéninois — CC0
 - [Lens_-_Torino_FC_(02-08-2023)_50.jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Torino_FC_%2802-08-2023%29_50.jpg) — Supporterhéninois — CC0
+- [Lens_-_Torino_FC_(02-08-2023)_9_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Torino_FC_%2802-08-2023%29_9_%28cropped%29.jpg) — Supporterhéninois — CC0
+- [Lens_-_Troyes_(04-02-2020)_18.jpg](https://commons.wikimedia.org/wiki/File%3ALens_-_Troyes_%2804-02-2020%29_18.jpg) — Supporterhéninois — CC0
 - [Lens_B_-_ES_Wasquehal_(07-11-2015)_24_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3ALens_B_-_ES_Wasquehal_%2807-11-2015%29_24_%28cropped%29.JPG) — Supporterhéninois — CC0
+- [Leo_Ostigard_Morocco_v_Norway_7_June_2026-20.jpg](https://commons.wikimedia.org/wiki/File%3ALeo_Ostigard_Morocco_v_Norway_7_June_2026-20.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Leo_Sauer_2024_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALeo_Sauer_2024_%28cropped%29.jpg) — Lukas Raich — CC BY 4.0
 - [Leon_Goretzka_Ecuador_v_Germany_25_June_2026-159.jpg](https://commons.wikimedia.org/wiki/File%3ALeon_Goretzka_Ecuador_v_Germany_25_June_2026-159.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Leonardo_Spinazzola_03.jpg](https://commons.wikimedia.org/wiki/File%3ALeonardo_Spinazzola_03.jpg) — Ago76 — CC BY-SA 4.0
 - [Leroy_Sane_Ecuador_v_Germany_25_June_2026-119_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALeroy_Sane_Ecuador_v_Germany_25_June_2026-119_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Lesley_Ugochukwu_Galatasaray_20261123_(4)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3ALesley_Ugochukwu_Galatasaray_20261123_%284%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
 - [Levent_Mercan_(2019)_(cropped).png](https://commons.wikimedia.org/wiki/File%3ALevent_Mercan_%282019%29_%28cropped%29.png) — ImKäfig — CC BY 3.0
+- [Levi_Colwill_FIFA_Club_World_Cup_final_extraction.jpg](https://commons.wikimedia.org/wiki/File%3ALevi_Colwill_FIFA_Club_World_Cup_final_extraction.jpg) — The White House — Public domain
+- [Lewie_Coyle_17102026_(4)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALewie_Coyle_17102026_%284%29_%28cropped%29.jpg) — Timmy96 — CC0
+- [Lewis_Cook_29122024_(2).jpg](https://commons.wikimedia.org/wiki/File%3ALewis_Cook_29122024_%282%29.jpg) — Timmy96 — CC0
+- [Lewis_Ferguson_Scotland_v_Bolivia_6_June_2026-52.jpg](https://commons.wikimedia.org/wiki/File%3ALewis_Ferguson_Scotland_v_Bolivia_6_June_2026-52.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Lewis_Hall_24052026_(2).jpg](https://commons.wikimedia.org/wiki/File%3ALewis_Hall_24052026_%282%29.jpg) — Timmy96 — CC0
 - [Lewis_Koumas.png](https://commons.wikimedia.org/wiki/File%3ALewis_Koumas.png) — MilesaMFC — CC0
+- [Lewis_Miley_07112026_(2).jpg](https://commons.wikimedia.org/wiki/File%3ALewis_Miley_07112026_%282%29.jpg) — Timmy96 — CC0
 - [Liam_Bossin.jpg](https://commons.wikimedia.org/wiki/File%3ALiam_Bossin.jpg) — Олександр Осіпов — CC BY-SA 3.0
+- [Liam_Delap_in_2025.jpg](https://commons.wikimedia.org/wiki/File%3ALiam_Delap_in_2025.jpg) — The White House — Public domain
+- [Liam_Rosenior_Lewes_0_BHA_0_18_July_2015.jpg](https://commons.wikimedia.org/wiki/File%3ALiam_Rosenior_Lewes_0_BHA_0_18_July_2015.jpg) — James Boyes from UK — CC BY 2.0
+- [Linus_Güther_(2025–26).jpg](https://commons.wikimedia.org/wiki/File%3ALinus_G%C3%BCther_%282025%E2%80%9326%29.jpg) — FriederRöcklerII — CC0
+- [LionLauberbach.jpg](https://commons.wikimedia.org/wiki/File%3ALionLauberbach.jpg) — Silesia711 — CC BY-SA 4.0
+- [Lionel_Mpasi_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALionel_Mpasi_%28cropped%29.jpg) — feguifoot — Public domain
 - [Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-343_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALisandro_Martinez_Argentina_v_Egypt_7_July_2026-343_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Liver-RM_(5)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALiver-RM_%285%29_%28cropped%29.jpg) — Антон Зайцев — CC BY-SA 3.0
+- [Liverpool_FC_gegen_1._FSV_Mainz_05_(Testspiel_23._Juli_2021)_35.jpg](https://commons.wikimedia.org/wiki/File%3ALiverpool_FC_gegen_1._FSV_Mainz_05_%28Testspiel_23._Juli_2021%29_35.jpg) — Werner100359 — CC BY-SA 4.0
+- [Liverpool_FC_vs_AS_Roma_2014_(1)_(Łukasz_Skorupski).jpg](https://commons.wikimedia.org/wiki/File%3ALiverpool_FC_vs_AS_Roma_2014_%281%29_%28%C5%81ukasz_Skorupski%29.jpg) — md.faisalzaman from Worcester, MA — CC BY 2.0
 - [Liverpool_Players_04012026_(5)_-_Mamardashvili.jpg](https://commons.wikimedia.org/wiki/File%3ALiverpool_Players_04012026_%285%29_-_Mamardashvili.jpg) — Timmy96 — CC0
 - [Liverpool_Players_04012026_(5)_-_Ramsey_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALiverpool_Players_04012026_%285%29_-_Ramsey_%28cropped%29.jpg) — Timmy96 — CC0
+- [Lloyd_Casius_Kelly.jpg](https://commons.wikimedia.org/wiki/File%3ALloyd_Casius_Kelly.jpg) — AFC Bournemouth — CC BY 3.0
 - [Logan_Costa_-_2023-02-01_(cropped_medium_shot).jpg](https://commons.wikimedia.org/wiki/File%3ALogan_Costa_-_2023-02-01_%28cropped_medium_shot%29.jpg) — Gaillac — CC BY-SA 4.0
+- [Logi_Tómasson_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALogi_T%C3%B3masson_%28cropped%29.jpg) — Samsunspor — CC BY 4.0
 - [Longoni_Rennes_PSG_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALongoni_Rennes_PSG_%28cropped%29.jpg) — Paul Vaurie — CC0
+- [Lopes_asse_fcn_2425.png](https://commons.wikimedia.org/wiki/File%3ALopes_asse_fcn_2425.png) — Paté kroute — CC0
 - [Lorenzo_Lucca_high_five_(cropped,_head_shot).jpg](https://commons.wikimedia.org/wiki/File%3ALorenzo_Lucca_high_five_%28cropped%2C_head_shot%29.jpg) — Original:  Giova36 / Derivative work:  Danyele — CC BY-SA 4.0
+- [Loris_Karius.jpg](https://commons.wikimedia.org/wiki/File%3ALoris_Karius.jpg) — Антон Зайцев — CC BY-SA 3.0
+- [Los_Caminos_del_fútbol._Xabi_Alonso_(39666778464)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALos_Caminos_del_f%C3%BAtbol._Xabi_Alonso_%2839666778464%29_%28cropped%29.jpg) — DONOSTIA KULTURA — CC BY-SA 2.0
+- [Loum_Tchaouna_29112025_(3).jpg](https://commons.wikimedia.org/wiki/File%3ALoum_Tchaouna_29112025_%283%29.jpg) — Timmy96 — CC0
 - [Lovro-Majer.png](https://commons.wikimedia.org/wiki/File%3ALovro-Majer.png) — PIXSELL — CC BY 3.0
+- [Loïc-Badé-2025.jpg](https://commons.wikimedia.org/wiki/File%3ALo%C3%AFc-Bad%C3%A9-2025.jpg) — Fuguito — CC BY-SA 4.0
+- [Loïs_Openda_USMNT_v_Belgium_Mar_28_2026-19_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALo%C3%AFs_Openda_USMNT_v_Belgium_Mar_28_2026-19_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Luca_Koleosho_26042025_(2)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALuca_Koleosho_26042025_%282%29_%28cropped%29.jpg) — Timmy96 — CC0
+- [Luca_Lezzerini_25072026_(1).jpg](https://commons.wikimedia.org/wiki/File%3ALuca_Lezzerini_25072026_%281%29.jpg) — Timmy96 — CC0
 - [Luca_Meirelles_07-05-2025.png](https://commons.wikimedia.org/wiki/File%3ALuca_Meirelles_07-05-2025.png) — BrazilianDude70 — CC BY 4.0
+- [Luca_Williams-Barnett_No.1_31.10.26.jpg](https://commons.wikimedia.org/wiki/File%3ALuca_Williams-Barnett_No.1_31.10.26.jpg) — Ecco4k — CC BY 4.0
+- [Luca_pfeiffer.jpg](https://commons.wikimedia.org/wiki/File%3ALuca_pfeiffer.jpg) — Jeollo von VfB-exklusiv.de — CC BY 4.0
+- [Lucas-Vázquez-2025-2.jpg](https://commons.wikimedia.org/wiki/File%3ALucas-V%C3%A1zquez-2025-2.jpg) — Fuguito — CC BY-SA 4.0
+- [Lucas_Bergvall_France_v_Sweden_6.30.26-050.jpg](https://commons.wikimedia.org/wiki/File%3ALucas_Bergvall_France_v_Sweden_6.30.26-050.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Lucas_Bretelle_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALucas_Bretelle_%28cropped%29.jpg) — Pogbatinho — CC BY 4.0
+- [Lucas_Cepeda_Santiago_Wanderers_v_Unión_San_Felipe_20231115.jpg](https://commons.wikimedia.org/wiki/File%3ALucas_Cepeda_Santiago_Wanderers_v_Uni%C3%B3n_San_Felipe_20231115.jpg) — Carlos yo — CC BY-SA 4.0
 - [Lucas_Digne_France_v_Norway_26_June_26-043.jpg](https://commons.wikimedia.org/wiki/File%3ALucas_Digne_France_v_Norway_26_June_26-043.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Lucas_Hernandez_France_v_Senegal_16_June_2026-281.jpg](https://commons.wikimedia.org/wiki/File%3ALucas_Hernandez_France_v_Senegal_16_June_2026-281.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Lucas_Herrington_Australia_v_USA_19_June_2026-98_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALucas_Herrington_Australia_v_USA_19_June_2026-98_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Lucas_Höler_(2019_-_2).jpg](https://commons.wikimedia.org/wiki/File%3ALucas_H%C3%B6ler_%282019_-_2%29.jpg) — James Steakley — CC BY-SA 4.0
+- [Lucas_Perri.jpg](https://commons.wikimedia.org/wiki/File%3ALucas_Perri.jpg) — Agencia de Noticias ANDES — CC BY-SA 2.0
+- [Lucas_Stassin_USMNT_v_Belgium_Mar_28_2026-33_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALucas_Stassin_USMNT_v_Belgium_Mar_28_2026-33_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Lucas_Torreira_Galatasaray_20261123_(1)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3ALucas_Torreira_Galatasaray_20261123_%281%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
 - [Luciano_valente-1662326033_(cropped_2).jpg](https://commons.wikimedia.org/wiki/File%3ALuciano_valente-1662326033_%28cropped_2%29.jpg) — Bé Speelman — CC BY-SA 4.0
+- [Lucien_Agoumé.jpg](https://commons.wikimedia.org/wiki/File%3ALucien_Agoum%C3%A9.jpg) — Lorenzo De Leonardis2 — CC BY-SA 4.0
 - [Luis-Guilherme-Palmeiras-Liverpool-abr24-2.jpg](https://commons.wikimedia.org/wiki/File%3ALuis-Guilherme-Palmeiras-Liverpool-abr24-2.jpg) — NullReason — CC BY-SA 4.0
 - [Luis_Enrique_2014.jpg](https://commons.wikimedia.org/wiki/File%3ALuis_Enrique_2014.jpg) — Lluís from Sabadell (Barcelona), España — CC BY 2.0
+- [Luis_García_Plaza_(2013).jpg](https://commons.wikimedia.org/wiki/File%3ALuis_Garc%C3%ADa_Plaza_%282013%29.jpg) — Heradiom — CC BY-SA 3.0
 - [Luis_Javier_Suárez,_Colombia_NT_presidential_send-off,_Jun_2026.jpg](https://commons.wikimedia.org/wiki/File%3ALuis_Javier_Su%C3%A1rez%2C_Colombia_NT_presidential_send-off%2C_Jun_2026.jpg) — Fotografía oficial de la Presidencia de Colombia — Public domain
+- [Luis_Pérez_en_la_tienda_Movistar.jpg](https://commons.wikimedia.org/wiki/File%3ALuis_P%C3%A9rez_en_la_tienda_Movistar.jpg) — -jem- — CC BY-SA 4.0
+- [Luismi_Cruz_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ALuismi_Cruz_%28cropped%29.jpg) — Magno2002 — CC0
 - [Luiz_Júnior_2023.png](https://commons.wikimedia.org/wiki/File%3ALuiz_J%C3%BAnior_2023.png) — SL Benfica — CC BY 2.5
+- [Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg](https://commons.wikimedia.org/wiki/File%3ALuka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Luka_Sucic_Croatia_v_Portugal_2_July_2026-062.jpg](https://commons.wikimedia.org/wiki/File%3ALuka_Sucic_Croatia_v_Portugal_2_July_2026-062.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Luka_Vuskovic_Croatia_v_Portugal_2_July_2026-020.jpg](https://commons.wikimedia.org/wiki/File%3ALuka_Vuskovic_Croatia_v_Portugal_2_July_2026-020.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Lukas_Petkov.jpg](https://commons.wikimedia.org/wiki/File%3ALukas_Petkov.jpg) — Biso — CC BY-SA 4.0
 - [Luke_Chambers_07032026_(1).jpg](https://commons.wikimedia.org/wiki/File%3ALuke_Chambers_07032026_%281%29.jpg) — Timmy96 — CC0
+- [Luke_O'Nien_05092026_(3).jpg](https://commons.wikimedia.org/wiki/File%3ALuke_O%27Nien_05092026_%283%29.jpg) — Timmy96 — CC0
 - [Luke_Shaw,_2026.jpg](https://commons.wikimedia.org/wiki/File%3ALuke_Shaw%2C_2026.jpg) — Bennyglo — CC BY 4.0
+- [Luke_Woolfenden.jpg](https://commons.wikimedia.org/wiki/File%3ALuke_Woolfenden.jpg) — Xaneph — CC BY-SA 4.0
+- [Lukáš_Horníček_07112026_(2).jpg](https://commons.wikimedia.org/wiki/File%3ALuk%C3%A1%C5%A1_Horn%C3%AD%C4%8Dek_07112026_%282%29.jpg) — Timmy96 — CC0
+- [Lukáš_Hrádecký,_2022-07-31,_Saisoneröffnung_Bayer_04,_Leverkusen_(1).jpg](https://commons.wikimedia.org/wiki/File%3ALuk%C3%A1%C5%A1_Hr%C3%A1deck%C3%BD%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29.jpg) — Pyaet — CC BY-SA 4.0
+- [Lumbardh_Dellova.jpg](https://commons.wikimedia.org/wiki/File%3ALumbardh_Dellova.jpg) — Biso — CC BY 4.0
+- [Luís_Castro_2022.png](https://commons.wikimedia.org/wiki/File%3ALu%C3%ADs_Castro_2022.png) — Sport Lisboa e Benfica — CC BY 3.0
+- [M'Bala_Nzola_in_2017.jpg](https://commons.wikimedia.org/wiki/File%3AM%27Bala_Nzola_in_2017.jpg) — Livioandronico2013 — CC BY-SA 4.0
 - [M.UGARTE.jpg](https://commons.wikimedia.org/wiki/File%3AM.UGARTE.jpg) — Atmedia25 — CC BY 4.0
+- [MAIDER_GOIKOETXEA,_FOTÓGRAFA._BILBAO_ATHLETIC_-_LOGROÑÉS_(14)_-_Urko_Gómez.jpg](https://commons.wikimedia.org/wiki/File%3AMAIDER_GOIKOETXEA%2C_FOT%C3%93GRAFA._BILBAO_ATHLETIC_-_LOGRO%C3%91%C3%89S_%2814%29_-_Urko_G%C3%B3mez.jpg) — Maider Goikoetxea — CC BY-SA 2.0
 - [MCI_VS_FER_2024_(Anis_Hadj_Moussa).jpg](https://commons.wikimedia.org/wiki/File%3AMCI_VS_FER_2024_%28Anis_Hadj_Moussa%29.jpg) — Hainotdeptrai — CC0
 - [Maarten_Vandevoordt_USMNT_v_Belgium_Mar_28_2026-26_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMaarten_Vandevoordt_USMNT_v_Belgium_Mar_28_2026-26_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Maghnes_Akliouche_France_v_Senegal_16_June_2026-512.jpg](https://commons.wikimedia.org/wiki/File%3AMaghnes_Akliouche_France_v_Senegal_16_June_2026-512.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Magnetti_asse_sb_2425.png](https://commons.wikimedia.org/wiki/File%3AMagnetti_asse_sb_2425.png) — Paté kroute — CC0
+- [Mahmut_Ertuğrul_Taşkıran_Sivasspor.JPG](https://commons.wikimedia.org/wiki/File%3AMahmut_Ertu%C4%9Frul_Ta%C5%9Fk%C4%B1ran_Sivasspor.JPG) — Ultraslansi — CC BY-SA 4.0
 - [Maik_Nawrocki_with_a_fan_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMaik_Nawrocki_with_a_fan_%28cropped%29.jpg) — Timmy96 — CC0
+- [Makana_Baku.jpg](https://commons.wikimedia.org/wiki/File%3AMakana_Baku.jpg) — Silesia711 — CC BY-SA 4.0
+- [MakengoFreiburg2023.jpg](https://commons.wikimedia.org/wiki/File%3AMakengoFreiburg2023.jpg) — ANCHE LEAGUE — CC BY-SA 4.0
+- [Malick_Thiaw_Ecuador_v_Germany_25_June_2026-230_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMalick_Thiaw_Ecuador_v_Germany_25_June_2026-230_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Malik_Tillman_Australia_v_USA_19_June_2026-143_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMalik_Tillman_Australia_v_USA_19_June_2026-143_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Malo_Gusto_France_v_Senegal_16_June_2026-399.jpg](https://commons.wikimedia.org/wiki/File%3AMalo_Gusto_France_v_Senegal_16_June_2026-399.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Mama_Baldé.png](https://commons.wikimedia.org/wiki/File%3AMama_Bald%C3%A9.png) — ESTAC Troyes — CC BY 3.0
+- [Mamadou_Sangare_05092026_(1).jpg](https://commons.wikimedia.org/wiki/File%3AMamadou_Sangare_05092026_%281%29.jpg) — Timmy96 — CC0
+- [MameBaba_Thiam.jpg](https://commons.wikimedia.org/wiki/File%3AMameBaba_Thiam.jpg) — Mahdi Zare — CC BY 4.0
 - [ManCity20240722-017_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AManCity20240722-017_%28cropped%29.jpg) — Hameltion — CC BY-SA 4.0
 - [ManCity20240722-027.jpg](https://commons.wikimedia.org/wiki/File%3AManCity20240722-027.jpg) — Hameltion — CC BY-SA 4.0
+- [ManCity20240722-044.jpg](https://commons.wikimedia.org/wiki/File%3AManCity20240722-044.jpg) — Hameltion — CC BY-SA 4.0
+- [Manchester_City_2025_06_26_Juventus_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AManchester_City_2025_06_26_Juventus_%28cropped%29.jpg) — Equipos de fútbol — CC BY 4.0
+- [Manchester_United_v_Everton,_7_August_2021_(36).jpg](https://commons.wikimedia.org/wiki/File%3AManchester_United_v_Everton%2C_7_August_2021_%2836%29.jpg) — Ardfern — CC BY-SA 4.0
+- [Manchester_United_v_Leicester_City,_2_April_2022_(21)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AManchester_United_v_Leicester_City%2C_2_April_2022_%2821%29_%28cropped%29.jpg) — Ardfern — CC BY-SA 4.0
+- [Mandi_asselosc_2425_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMandi_asselosc_2425_%28cropped%29.jpg) — Paté kroute — CC0
+- [Mandragora_Udinese.png](https://commons.wikimedia.org/wiki/File%3AMandragora_Udinese.png) — Fuarceudin1896 — CC0
 - [Manu_Kone_France_v_Norway_26_June_26-066_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AManu_Kone_France_v_Norway_26_June_26-066_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Manuel_Lazzari02_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AManuel_Lazzari02_%28cropped%29.jpg) — Rapallo80 — CC BY-SA 4.0
+- [Manuel_Luís_da_Silva_Cafumana.jpg](https://commons.wikimedia.org/wiki/File%3AManuel_Lu%C3%ADs_da_Silva_Cafumana.jpg) — Biser Todorov — CC BY-SA 4.0
 - [Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg](https://commons.wikimedia.org/wiki/File%3AManuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Manuel_Pellegrini_2022_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AManuel_Pellegrini_2022_%28cropped%29.jpg) — Vyacheslav Evdokimov — CC BY-SA 3.0
+- [Manuel_Ángel_17102026_(1).jpg](https://commons.wikimedia.org/wiki/File%3AManuel_%C3%81ngel_17102026_%281%29.jpg) — Timmy96 — CC0
 - [Marc-Oliver_Kempf.jpg](https://commons.wikimedia.org/wiki/File%3AMarc-Oliver_Kempf.jpg) — Jeollo von VfB-exklusiv.de — CC BY-SA 3.0
 - [Marc_Bartra,_durante_un_encuentro_con_el_Real_Betis_Balompié_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMarc_Bartra%2C_durante_un_encuentro_con_el_Real_Betis_Balompi%C3%A9_%28cropped%29.jpg) — Gabriel Corbacho — CC BY-SA 4.0
 - [Marc_Bernal_(2025).png](https://commons.wikimedia.org/wiki/File%3AMarc_Bernal_%282025%29.png) — Unknown authorUnknown author — CC BY 3.0
+- [Marc_Casadó,_durant_la_gira_de_pretemporada_a_EUA._(05-08-2024)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMarc_Casad%C3%B3%2C_durant_la_gira_de_pretemporada_a_EUA._%2805-08-2024%29_%28cropped%29.jpg) — Government of Catalonia — Attribution
 - [Marc_Cucurella_Argentina_v_Spain_19_July_2026-064_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMarc_Cucurella_Argentina_v_Spain_19_July_2026-064_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Marc_Guehi_England_v_Panama_27_June_26-182.jpg](https://commons.wikimedia.org/wiki/File%3AMarc_Guehi_England_v_Panama_27_June_26-182.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Marc_Guiu_FIFA_Club_World_Cup_final_extraction.jpg](https://commons.wikimedia.org/wiki/File%3AMarc_Guiu_FIFA_Club_World_Cup_final_extraction.jpg) — The White House — Public domain
 - [Marc_Pubill_Argentina_v_Spain_19_July_2026-312.jpg](https://commons.wikimedia.org/wiki/File%3AMarc_Pubill_Argentina_v_Spain_19_July_2026-312.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Marcel_Sabitzer_2020_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMarcel_Sabitzer_2020_%28cropped%29.jpg) — Steffen Prößdorf — CC BY-SA 4.0
+- [Marcelino_Nunez.png](https://commons.wikimedia.org/wiki/File%3AMarcelino_Nunez.png) — MilesaMFC — CC0
 - [Marco_Asensio_10_Fenerbahçe_20260805_(4)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AMarco_Asensio_10_Fenerbah%C3%A7e_20260805_%284%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Marco_Sportiello_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AMarco_Sportiello_%28cropped%29.JPG) — Original:  Ago76
+Derivative work:  Danyele — CC BY-SA 3.0
+- [Marcos_Alonso_Mendoza.jpg](https://commons.wikimedia.org/wiki/File%3AMarcos_Alonso_Mendoza.jpg) — @cfcunofficial (Chelsea Debs) London — CC BY-SA 4.0
 - [Marcos_Llorente_France_v_Spain_7.24.26-020.jpg](https://commons.wikimedia.org/wiki/File%3AMarcos_Llorente_France_v_Spain_7.24.26-020.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Marcos_Senesi_Argentina_v_Spain_19_July_2026-266.jpg](https://commons.wikimedia.org/wiki/File%3AMarcos_Senesi_Argentina_v_Spain_19_July_2026-266.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Marcus_Bettinelli_12-04-2014_1.jpg](https://commons.wikimedia.org/wiki/File%3AMarcus_Bettinelli_12-04-2014_1.jpg) — Mattythewhite — CC BY-SA 3.0
 - [Marcus_Rashford_England_v_Ghana_23_June_2026-073.jpg](https://commons.wikimedia.org/wiki/File%3AMarcus_Rashford_England_v_Ghana_23_June_2026-073.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Marcus_Tavernier_2022.jpg](https://commons.wikimedia.org/wiki/File%3AMarcus_Tavernier_2022.jpg) — AFC Bournemouth — CC BY 3.0
 - [Marcus_Thuram_France_v_Senegal_16_June_2026-261_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMarcus_Thuram_France_v_Senegal_16_June_2026-261_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Marcão_15_November_2021.png](https://commons.wikimedia.org/wiki/File%3AMarc%C3%A3o_15_November_2021.png) — beIN SPORTS Türkiye — CC BY 3.0
+- [Mariano_Díaz,_Real_Madrid,_2022.jpg](https://commons.wikimedia.org/wiki/File%3AMariano_D%C3%ADaz%2C_Real_Madrid%2C_2022.jpg) — Fotografías Archimadrid.es — CC BY 2.0
+- [Marin_Pongracic_Croatia_v_Portugal_2_July_2026-122_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMarin_Pongracic_Croatia_v_Portugal_2_July_2026-122_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Mario_Götze,_Germany_national_football_team_(07).jpg](https://commons.wikimedia.org/wiki/File%3AMario_G%C3%B6tze%2C_Germany_national_football_team_%2807%29.jpg) — Steindy (talk) 19:34, 27 June 2011 (UTC) — CC BY-SA 3.0
 - [Mario_Hermoso_2019.jpg](https://commons.wikimedia.org/wiki/File%3AMario_Hermoso_2019.jpg) — Анна Джалалян — CC BY-SA 3.0
 - [Mario_Lemina_Galatasaray_20261123_(4)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AMario_Lemina_Galatasaray_20261123_%284%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Mario_Mitaj_2022.jpg](https://commons.wikimedia.org/wiki/File%3AMario_Mitaj_2022.jpg) — Антон Зайцев — CC BY-SA 3.0
+- [Mario_Pasalic_Croatia_v_Portugal_2_July_2026-023.jpg](https://commons.wikimedia.org/wiki/File%3AMario_Pasalic_Croatia_v_Portugal_2_July_2026-023.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Marius_funk.jpg](https://commons.wikimedia.org/wiki/File%3AMarius_funk.jpg) — Jeollo von http://www.vfb-exklusiv.de — CC BY-SA 3.0
+- [Mark_Gillespie_07112026_(2).jpg](https://commons.wikimedia.org/wiki/File%3AMark_Gillespie_07112026_%282%29.jpg) — Timmy96 — CC0
+- [Mark_Travers_29122024_(2).jpg](https://commons.wikimedia.org/wiki/File%3AMark_Travers_29122024_%282%29.jpg) — Timmy96 — CC0
 - [Marko_Nikolich_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMarko_Nikolich_%28cropped%29.jpg) — Biser Todorov — CC BY-SA 4.0
+- [Maroan_Sannadi_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMaroan_Sannadi_%28cropped%29.jpg) — Daeri — CC0
 - [Marquinhos_Brazil_V_Morocco_13_June_2026-153_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMarquinhos_Brazil_V_Morocco_13_June_2026-153_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Marrero.jpg](https://commons.wikimedia.org/wiki/File%3AMarrero.jpg) — Giovanni Batista Rodriguez from San Sebastian-Donostia, España — CC BY-SA 2.0
 - [Marten_de_Roon_03.jpg](https://commons.wikimedia.org/wiki/File%3AMarten_de_Roon_03.jpg) — Ago76 — CC BY-SA 4.0
+- [Martial_Godo_29122024_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMartial_Godo_29122024_%28cropped%29.jpg) — Timmy96 — CC0
 - [Martin_Baturina_Croatia_v_Portugal_2_July_2026-148.jpg](https://commons.wikimedia.org/wiki/File%3AMartin_Baturina_Croatia_v_Portugal_2_July_2026-148.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Martin_Dubravka_2018.jpg](https://commons.wikimedia.org/wiki/File%3AMartin_Dubravka_2018.jpg) — @cfcunofficial (Chelsea Debs) London — CC BY-SA 2.0
 - [Martin_Odegaard_France_v_Norway_26_June_26-014.jpg](https://commons.wikimedia.org/wiki/File%3AMartin_Odegaard_France_v_Norway_26_June_26-014.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Martin_Ove_Roseth_4_Viking_FK_UECL_20250813_(2).jpg](https://commons.wikimedia.org/wiki/File%3AMartin_Ove_Roseth_4_Viking_FK_UECL_20250813_%282%29.jpg) — Zafer — CC BY 4.0
 - [Martin_Zubimendi_Argentina_v_Spain_19_July_2026-012.jpg](https://commons.wikimedia.org/wiki/File%3AMartin_Zubimendi_Argentina_v_Spain_19_July_2026-012.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Martín_Anselmi_2025.png](https://commons.wikimedia.org/wiki/File%3AMart%C3%ADn_Anselmi_2025.png) — Agencia LUSA — CC BY 3.0
+- [Marvin_Friedrich_20150416.jpg](https://commons.wikimedia.org/wiki/File%3AMarvin_Friedrich_20150416.jpg) — Der  Auslöser — CC BY 2.0
+- [Marvin_Senaya_England_v_Ghana_23_June_2026-211.jpg](https://commons.wikimedia.org/wiki/File%3AMarvin_Senaya_England_v_Ghana_23_June_2026-211.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Mason_Greenwood_11_Fenerbahçe_20260805_(4)_(cropped)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AMason_Greenwood_11_Fenerbah%C3%A7e_20260805_%284%29_%28cropped%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
 - [Mason_Mount_-_2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C.jpg](https://commons.wikimedia.org/wiki/File%3AMason_Mount_-_2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C.jpg) — Voltmetro — CC BY-SA 4.0
+- [Massengo_aja_asse_2425.png](https://commons.wikimedia.org/wiki/File%3AMassengo_aja_asse_2425.png) — Paté kroute — CC0
+- [Mata_asse_ol_2425.png](https://commons.wikimedia.org/wiki/File%3AMata_asse_ol_2425.png) — Paté kroute — CC0
 - [Match_Football_Paris_SG_x_AS_Saint_Étienne_Stade_Parc_Princes_-_Paris_XVI_(FR75)_-_2025-01-12_-_65.jpg](https://commons.wikimedia.org/wiki/File%3AMatch_Football_Paris_SG_x_AS_Saint_%C3%89tienne_Stade_Parc_Princes_-_Paris_XVI_%28FR75%29_-_2025-01-12_-_65.jpg) — SonoGrazy — CC BY-SA 4.0
 - [Mateo_Kovacic_Croatia_v_Portugal_2_July_2026-132.jpg](https://commons.wikimedia.org/wiki/File%3AMateo_Kovacic_Croatia_v_Portugal_2_July_2026-132.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Mateus_Fernandes_(Agência_Lusa)_cropped.png](https://commons.wikimedia.org/wiki/File%3AMateus_Fernandes_%28Ag%C3%AAncia_Lusa%29_cropped.png) — Agência Lusa — CC BY 3.0
 - [Matheus_Cunha_Brazil_V_Morocco_13_June_2026-178_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMatheus_Cunha_Brazil_V_Morocco_13_June_2026-178_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Matheus_Nunes_USMNT_v_Portugal_Mar_31_2026-21_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMatheus_Nunes_USMNT_v_Portugal_Mar_31_2026-21_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Mathew_Ryan_Australia_v_USA_19_June_2026-119.jpg](https://commons.wikimedia.org/wiki/File%3AMathew_Ryan_Australia_v_USA_19_June_2026-119.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Mathieu_Patouillet_en_2022.png](https://commons.wikimedia.org/wiki/File%3AMathieu_Patouillet_en_2022.png) — ESTAC Troyes — CC BY 3.0
+- [Mathis_Amougou_asse_losc_2425.jpg](https://commons.wikimedia.org/wiki/File%3AMathis_Amougou_asse_losc_2425.jpg) — Paté kroute — CC0
+- [Mathis_Mout,_Monza_vs._Sassuolo_2026-09-18_01_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMathis_Mout%2C_Monza_vs._Sassuolo_2026-09-18_01_%28cropped%29.jpg) — Nehme1499 — CC BY-SA 4.0
+- [Mathys_Detourbet_sous_les_couleurs_de_l'ESTAC_Troyes_en_2025_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMathys_Detourbet_sous_les_couleurs_de_l%27ESTAC_Troyes_en_2025_%28cropped%29.jpg) — Ybarthaux — CC BY 4.0
+- [Mathys_Tel_en_2026.png](https://commons.wikimedia.org/wiki/File%3AMathys_Tel_en_2026.png) — Zack Nani — CC BY 3.0
 - [Mathías_Olivera_WC2022.jpg](https://commons.wikimedia.org/wiki/File%3AMath%C3%ADas_Olivera_WC2022.jpg) — Hossein Zohrevand — CC BY 4.0
+- [Matias_Fernandez-Pardo_Belgium_v_USA_6_July_2026-248.jpg](https://commons.wikimedia.org/wiki/File%3AMatias_Fernandez-Pardo_Belgium_v_USA_6_July_2026-248.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Matj_kova-1772635856_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AMatj_kova-1772635856_%28cropped%29.JPG) — Hans Reefman — CC BY-SA 4.0
+- [Mats_Rots.JPG](https://commons.wikimedia.org/wiki/File%3AMats_Rots.JPG) — Hans Reefman — CC BY-SA 4.0
+- [Matt_Crooks_2026.jpg](https://commons.wikimedia.org/wiki/File%3AMatt_Crooks_2026.jpg) — Timmy96 — CC0
+- [Matt_Grimes_2022.png](https://commons.wikimedia.org/wiki/File%3AMatt_Grimes_2022.png) — The2Coming — CC BY-SA 4.0
+- [Matt_Targett_v_Augsburg_2017.jpg](https://commons.wikimedia.org/wiki/File%3AMatt_Targett_v_Augsburg_2017.jpg) — Solent Creatives from Southampton, United KIngdom — CC BY 2.0
+- [Matteo_Pessina_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMatteo_Pessina_%28cropped%29.jpg) — Ago76 — CC BY-SA 4.0
+- [Matthias_Ginter_2019.jpg](https://commons.wikimedia.org/wiki/File%3AMatthias_Ginter_2019.jpg) — Steffen Prößdorf — CC BY-SA 4.0
+- [Matthias_Jaissle_07112026_(2).jpg](https://commons.wikimedia.org/wiki/File%3AMatthias_Jaissle_07112026_%282%29.jpg) — Timmy96 — CC0
+- [Mattia_Zaccagni_2021.jpg](https://commons.wikimedia.org/wiki/File%3AMattia_Zaccagni_2021.jpg) — Антон Зайцев — CC BY-SA 3.0
 - [Matty_Cash_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMatty_Cash_%28cropped%29.jpg) — Nottingham Forest F.C. — CC0
 - [Mattéo_Guendouzi_6_Fenerbahçe_20260805_(8)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AMatt%C3%A9o_Guendouzi_6_Fenerbah%C3%A7e_20260805_%288%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Matz_Sels_USMNT_v_Belgium_Mar_28_2026-12_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMatz_Sels_USMNT_v_Belgium_Mar_28_2026-12_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Maupay_asse_om_2425.png](https://commons.wikimedia.org/wiki/File%3AMaupay_asse_om_2425.png) — Paté kroute — CC0
 - [Mauricio_Pochettino_USMNT_v_Belgium_Mar_28_2026-3_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMauricio_Pochettino_USMNT_v_Belgium_Mar_28_2026-3_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Maurizio_Sarri_2019_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMaurizio_Sarri_2019_%28cropped%29.jpg) — Анна Нэсси — CC BY-SA 3.0
+- [Mauro_Etxegoien.jpg](https://commons.wikimedia.org/wiki/File%3AMauro_Etxegoien.jpg) — Daeri — CC0
 - [Mauro_Vigorito.jpg](https://commons.wikimedia.org/wiki/File%3AMauro_Vigorito.jpg) — Matteo Brama — CC BY-SA 4.0
 - [Mauro_junior-1772636704_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AMauro_junior-1772636704_%28cropped%29.JPG) — Hans Reefman — CC BY-SA 4.0
+- [Mawissa_asse_asm_2425.png](https://commons.wikimedia.org/wiki/File%3AMawissa_asse_asm_2425.png) — Paté kroute — CC0
+- [Max_Aarons_2021-08-07_1.jpg](https://commons.wikimedia.org/wiki/File%3AMax_Aarons_2021-08-07_1.jpg) — Mattythewhite — CC BY-SA 4.0
 - [Max_Alleyne_09082025_(3).jpg](https://commons.wikimedia.org/wiki/File%3AMax_Alleyne_09082025_%283%29.jpg) — Timmy96 — CC0
 - [Maxence_Caqueret_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMaxence_Caqueret_%28cropped%29.jpg) — Jim Easton — CC0
+- [Maxence_Lacroix_France_v_Norway_26_June_26-031_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMaxence_Lacroix_France_v_Norway_26_June_26-031_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Maxi_mittelstaedt.jpg](https://commons.wikimedia.org/wiki/File%3AMaxi_mittelstaedt.jpg) — Jeollo von VfB-exklusiv.de — CC BY 4.0
+- [Maxim_De_Cuyper_USMNT_v_Belgium_Mar_28_2026-79_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMaxim_De_Cuyper_USMNT_v_Belgium_Mar_28_2026-79_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Maxime_Estève_21032026_(1)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMaxime_Est%C3%A8ve_21032026_%281%29_%28cropped%29.jpg) — Timmy96 — CC0
+- [Maxime_Lopez_2017.jpg](https://commons.wikimedia.org/wiki/File%3AMaxime_Lopez_2017.jpg) — Werner100359 — CC BY-SA 4.0
 - [Maximilian_Beier_Ecuador_v_Germany_25_June_2026-152.jpg](https://commons.wikimedia.org/wiki/File%3AMaximilian_Beier_Ecuador_v_Germany_25_June_2026-152.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Maximilian_Wöber_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMaximilian_W%C3%B6ber_%28cropped%29.jpg) — Werner100359 — CC BY-SA 4.0
 - [Maximo_Perrone_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMaximo_Perrone_%28cropped%29.jpg) — BugWarp — CC BY-SA 4.0
+- [McAteer_220826.jpg](https://commons.wikimedia.org/wiki/File%3AMcAteer_220826.jpg) — COYB123 — CC BY 4.0
+- [Meistertellerübergabe_Saison_2021-22_(2022-05-21)_36.jpg](https://commons.wikimedia.org/wiki/File%3AMeisterteller%C3%BCbergabe_Saison_2021-22_%282022-05-21%29_36.jpg) — Werner100359 — CC BY-SA 4.0
 - [Meistertellerübergabe_Saison_2021-22_(2022-05-21)_49.jpg](https://commons.wikimedia.org/wiki/File%3AMeisterteller%C3%BCbergabe_Saison_2021-22_%282022-05-21%29_49.jpg) — Werner100359 — CC BY-SA 4.0
+- [Melker_Ellborg_05092026_(3).jpg](https://commons.wikimedia.org/wiki/File%3AMelker_Ellborg_05092026_%283%29.jpg) — Timmy96 — CC0
+- [Melou_asse_sb_2425.png](https://commons.wikimedia.org/wiki/File%3AMelou_asse_sb_2425.png) — Paté kroute — CC0
+- [Merlin_asse_om_2425_cdf.png](https://commons.wikimedia.org/wiki/File%3AMerlin_asse_om_2425_cdf.png) — Paté kroute — CC0
 - [Mert_Günok_34_Fenerbahçe_20260805_(6)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AMert_G%C3%BCnok_34_Fenerbah%C3%A7e_20260805_%286%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
 - [Mert_Hakan_Yandaş_(2021-22_Süper_Lig)_-_Resim1_(cropped).png](https://commons.wikimedia.org/wiki/File%3AMert_Hakan_Yanda%C5%9F_%282021-22_S%C3%BCper_Lig%29_-_Resim1_%28cropped%29.png) — beIN SPORTS Türkiye — CC BY 3.0
 - [Mert_Müldür_18_Fenerbahçe_20260805_(1)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AMert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_%281%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Meschack_Elia_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMeschack_Elia_%28cropped%29.jpg) — MONUSCO Photos — CC BY-SA 2.0
+- [Messali_asse_tfc_2425.png](https://commons.wikimedia.org/wiki/File%3AMessali_asse_tfc_2425.png) — Paté kroute — CC0
+- [Metallist-Bayer-04_(9).jpg](https://commons.wikimedia.org/wiki/File%3AMetallist-Bayer-04_%289%29.jpg) — Дмитрий Неймырок — CC BY-SA 3.0
+- [Metehan_Altunbaş_20220816_1_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMetehan_Altunba%C5%9F_20220816_1_%28cropped%29.jpg) — Astro medya  Org. Ltd. ŞTİ. — CC BY 2.0
 - [Mex-por-16_(1cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMex-por-16_%281cropped%29.jpg) — Дмитрий Садовников — CC BY-SA 3.0
+- [Michael_Gregoritsch_U21_Austria_vs._Albania_2014-03-05_01.jpg](https://commons.wikimedia.org/wiki/File%3AMichael_Gregoritsch_U21_Austria_vs._Albania_2014-03-05_01.jpg) — Please report references to kulacgmx.at. — CC BY-SA 3.0
+- [Michael_Keane_2017.jpg](https://commons.wikimedia.org/wiki/File%3AMichael_Keane_2017.jpg) — @cfcunofficial (Chelsea Debs) London — CC BY-SA 2.0
 - [Michael_Olise_France_v_Senegal_16_June_2026-307_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMichael_Olise_France_v_Senegal_16_June_2026-307_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Michal_Sadílek_CZE-KUW_2021-11-11_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMichal_Sad%C3%ADlek_CZE-KUW_2021-11-11_%28cropped%29.jpg) — Tadeáš Bednarz — CC BY-SA 4.0
+- [MichelAdopo.png](https://commons.wikimedia.org/wiki/File%3AMichelAdopo.png) — Sandrino 14 — CC BY-SA 4.0
+- [Michel_Junior_Diaz_2024.jpg](https://commons.wikimedia.org/wiki/File%3AMichel_Junior_Diaz_2024.jpg) — ESTAC Troyes — CC BY 3.0
+- [Micky_Van_De_Ven_pre-match_training_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMicky_Van_De_Ven_pre-match_training_%28cropped%29.jpg) — KrispyKrumpets — CC BY 4.0
+- [Miguel_Cardoso.jpg](https://commons.wikimedia.org/wiki/File%3AMiguel_Cardoso.jpg) — Эдгар Брещанов — CC BY-SA 3.0
 - [MijatGacinovic.jpg](https://commons.wikimedia.org/wiki/File%3AMijatGacinovic.jpg) — Silesia711 — CC BY-SA 4.0
 - [Mika_Godts_USMNT_v_Belgium_Mar_28_2026-236.jpg](https://commons.wikimedia.org/wiki/File%3AMika_Godts_USMNT_v_Belgium_Mar_28_2026-236.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Mika_Marmol_2024.jpg](https://commons.wikimedia.org/wiki/File%3AMika_Marmol_2024.jpg) — La Liga/SportsMaxTV — CC BY 3.0
 - [Mikautadze_asse_ol_2425.png](https://commons.wikimedia.org/wiki/File%3AMikautadze_asse_ol_2425.png) — Paté kroute — CC0
+- [Mike_Maignan_France_v_Norway_26_June_26-132_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMike_Maignan_France_v_Norway_26_June_26-132_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Mike_Penders_Belgium_v_USA_6_July_2026-155.jpg](https://commons.wikimedia.org/wiki/File%3AMike_Penders_Belgium_v_USA_6_July_2026-155.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Mikel_Jauregizar._Athletic_-_Racing._Foto_Maider_Goikoetxea_(53909642167)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMikel_Jauregizar._Athletic_-_Racing._Foto_Maider_Goikoetxea_%2853909642167%29_%28cropped%29.jpg) — Maider Goikoetxea Hidalgo — CC BY-SA 2.0
 - [Mikel_Merino_France_v_Spain_7.24.26-241_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMikel_Merino_France_v_Spain_7.24.26-241_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Mikel_Oyarzabal_France_v_Spain_7.24.26-161_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMikel_Oyarzabal_France_v_Spain_7.24.26-161_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Mikey_Moore_with_a_fan.jpg](https://commons.wikimedia.org/wiki/File%3AMikey_Moore_with_a_fan.jpg) — Timmy96 — CC0
+- [Mikkel_Damsgaard.jpg](https://commons.wikimedia.org/wiki/File%3AMikkel_Damsgaard.jpg) — Timmy96 — CC BY-SA 4.0
+- [Milan_Lecce_2023_Falcone.jpg](https://commons.wikimedia.org/wiki/File%3AMilan_Lecce_2023_Falcone.jpg) — Saggittarius A — CC BY-SA 4.0
 - [Milan_Škriniar_37_Fenerbahçe_20260805_(8)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AMilan_%C5%A0kriniar_37_Fenerbah%C3%A7e_20260805_%288%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
 - [Mile_Svilar_(cropped).jpeg](https://commons.wikimedia.org/wiki/File%3AMile_Svilar_%28cropped%29.jpeg) — Original:  LittleWhites / Derivative work:  Danyele — CC BY-SA 4.0
+- [Miles_asse_ol_2425.png](https://commons.wikimedia.org/wiki/File%3AMiles_asse_ol_2425.png) — Paté kroute — CC0
 - [Milot_Kerkez_(cropped).png](https://commons.wikimedia.org/wiki/File%3AMilot_Kerkez_%28cropped%29.png) — AFC Bournemouth — CC BY 3.0
+- [Milot_Rashica_in_2023_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMilot_Rashica_in_2023_%28cropped%29.jpg) — Beşiktaş JK — CC BY 2.0
 - [Milán_Vitális_2025.jpg](https://commons.wikimedia.org/wiki/File%3AMil%C3%A1n_Vit%C3%A1lis_2025.jpg) — mlsz.hu – the official website of the Hungarian Football Federation — Attribution
+- [Minamino_asse_asm_2425.png](https://commons.wikimedia.org/wiki/File%3AMinamino_asse_asm_2425.png) — Paté kroute — CC0
+- [Mio_backhaus-1695107703_(cropped).jpeg](https://commons.wikimedia.org/wiki/File%3AMio_backhaus-1695107703_%28cropped%29.jpeg) — Stefan van Nierop — CC BY-SA 4.0
+- [Miron_Muslić.jpg](https://commons.wikimedia.org/wiki/File%3AMiron_Musli%C4%87.jpg) — GSJools — CC BY 4.0
+- [Mitchell-Weiser-2018-08-19.jpg](https://commons.wikimedia.org/wiki/File%3AMitchell-Weiser-2018-08-19.jpg) — Fuguito — CC BY-SA 3.0
 - [Modou_Kéba_Cissé.jpg](https://commons.wikimedia.org/wiki/File%3AModou_K%C3%A9ba_Ciss%C3%A9.jpg) — Werner100359 — CC BY-SA 4.0
+- [Mohamed_Amoura,_October_2021.png](https://commons.wikimedia.org/wiki/File%3AMohamed_Amoura%2C_October_2021.png) — Algeria Press Service — CC BY 3.0
+- [Mohamed_Bayo3.jpg](https://commons.wikimedia.org/wiki/File%3AMohamed_Bayo3.jpg) — Fédération Guinéenne Football — Public domain
+- [Mohamed_Belloumi_2026.jpg](https://commons.wikimedia.org/wiki/File%3AMohamed_Belloumi_2026.jpg) — Timmy96 — CC0
+- [Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMohamed_Salah_Argentina_v_Egypt_7_July_2026-163_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Mohammed_Kudus_of_West_Ham_United.jpeg](https://commons.wikimedia.org/wiki/File%3AMohammed_Kudus_of_West_Ham_United.jpeg) — Egghead06 — CC BY 4.0
+- [Moi_Gómez.jpg](https://commons.wikimedia.org/wiki/File%3AMoi_G%C3%B3mez.jpg) — Asturkian — CC BY-SA 4.0
+- [Moise_Bombito_Canada_v_Qatar_18_June_2026_face_crop.jpg](https://commons.wikimedia.org/wiki/File%3AMoise_Bombito_Canada_v_Qatar_18_June_2026_face_crop.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Moises_Caicedo_Ecuador_v_Germany_25_June_2026-051_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMoises_Caicedo_Ecuador_v_Germany_25_June_2026-051_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Moncayola1.jpg](https://commons.wikimedia.org/wiki/File%3AMoncayola1.jpg) — Daeri — CC0
+- [Montassar_Talbi_2021.jpg](https://commons.wikimedia.org/wiki/File%3AMontassar_Talbi_2021.jpg) — Артем Гусев — CC BY-SA 3.0
+- [Morgan_Gibbs-White_-_Nottingham_Forest_-_2025.jpg](https://commons.wikimedia.org/wiki/File%3AMorgan_Gibbs-White_-_Nottingham_Forest_-_2025.jpg) — Sebalston — CC0
+- [Morgan_Rogers_England_v_Panama_27_June_26-144_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMorgan_Rogers_England_v_Panama_27_June_26-144_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Mortadha_Ben_Ouanes.jpg](https://commons.wikimedia.org/wiki/File%3AMortadha_Ben_Ouanes.jpg) — Kacemph — CC BY-SA 4.0
 - [MortenHjulmandSporting24.jpg](https://commons.wikimedia.org/wiki/File%3AMortenHjulmandSporting24.jpg) — Splinter1333 — CC BY-SA 4.0
+- [Morten_Frendrup,_FC_Salzburg_gegen_Brøndby_IF_(Championsleague_Play_off_Hinspiel_17._August_2021).jpg](https://commons.wikimedia.org/wiki/File%3AMorten_Frendrup%2C_FC_Salzburg_gegen_Br%C3%B8ndby_IF_%28Championsleague_Play_off_Hinspiel_17._August_2021%29.jpg) — Werner100359 — CC BY-SA 4.0
+- [Moscardo_asse_sr_2425.png](https://commons.wikimedia.org/wiki/File%3AMoscardo_asse_sr_2425.png) — Paté kroute — CC0
+- [Mostafa_Mohamed.jpg](https://commons.wikimedia.org/wiki/File%3AMostafa_Mohamed.jpg) — crop: SonoGrazyoriginal: Fabrice.NGON — CC BY-SA 4.0
+- [Mouhamed_Diop_2023.jpg](https://commons.wikimedia.org/wiki/File%3AMouhamed_Diop_2023.jpg) — ESTAC Troyes — CC BY 3.0
+- [Moukoko_asse_ogcn_2425.png](https://commons.wikimedia.org/wiki/File%3AMoukoko_asse_ogcn_2425.png) — Paté kroute — CC0
+- [Mounié_Juillet_2015.jpg](https://commons.wikimedia.org/wiki/File%3AMouni%C3%A9_Juillet_2015.jpg) — 34 super héros — CC BY-SA 4.0
+- [Moussa_Diaby,_2022-07-31,_Saisoneröffnung_Bayer_04,_Leverkusen_(1).jpg](https://commons.wikimedia.org/wiki/File%3AMoussa_Diaby%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29.jpg) — Pyaet — CC BY-SA 4.0
+- [Moussa_Ndiaye_en_2019.jpg](https://commons.wikimedia.org/wiki/File%3AMoussa_Ndiaye_en_2019.jpg) — Abdoulaye GUEYE99 — CC BY-SA 4.0
+- [Mouton_ASSE_losc_2425.jpg](https://commons.wikimedia.org/wiki/File%3AMouton_ASSE_losc_2425.jpg) — Paté kroute — CC0
+- [Mts1306.jpg](https://commons.wikimedia.org/wiki/File%3AMts1306.jpg) — Dr9socrates — CC BY-SA 4.0
+- [Muhammed_Şengezer_16_İstanbul_Başakşehir_FK_20250731_(3)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMuhammed_%C5%9Eengezer_16_%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_FK_20250731_%283%29_%28cropped%29.jpg) — Zafer — CC BY 4.0
+- [Murillo_and_Tony_Loughlan_22122025_(1)_(Murillo_Santiago_Costa_dos_Santos).jpg](https://commons.wikimedia.org/wiki/File%3AMurillo_and_Tony_Loughlan_22122025_%281%29_%28Murillo_Santiago_Costa_dos_Santos%29.jpg) — Timmy96 — CC0
+- [MustafaYumlu.JPG](https://commons.wikimedia.org/wiki/File%3AMustafaYumlu.JPG) — Ultraslansi — CC BY-SA 3.0
+- [Mustafa_Erhan_Hekimoğlu_20240818.jpg](https://commons.wikimedia.org/wiki/File%3AMustafa_Erhan_Hekimo%C4%9Flu_20240818.jpg) — Beşiktaş JK — CC BY 2.0
+- [Mwanga_asse_rcsa_2425.jpg](https://commons.wikimedia.org/wiki/File%3AMwanga_asse_rcsa_2425.jpg) — Paté kroute — CC0
 - [Mykola_Kukharevych_2021.jpg](https://commons.wikimedia.org/wiki/File%3AMykola_Kukharevych_2021.jpg) — Yuliia Perekopaiko — CC BY-SA 4.0
 - [Mykola_Matviyenko_2016.jpg](https://commons.wikimedia.org/wiki/File%3AMykola_Matviyenko_2016.jpg) — Богдан Заяц — CC BY-SA 3.0
 - [Myles_Lewis-Skelly_2026_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMyles_Lewis-Skelly_2026_%28cropped%29.jpg) — Chensiyuan — CC BY-SA 4.0
+- [Müller,_Kevin_Heidenheim_16-17_WP.jpg](https://commons.wikimedia.org/wiki/File%3AM%C3%BCller%2C_Kevin_Heidenheim_16-17_WP.jpg) — Northside — CC BY-SA 3.0
 - [N'Golo_Kante_France_v_Senegal_16_June_2026-397.jpg](https://commons.wikimedia.org/wiki/File%3AN%27Golo_Kante_France_v_Senegal_16_June_2026-397.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [N'Guessan_asse_sr_2425.png](https://commons.wikimedia.org/wiki/File%3AN%27Guessan_asse_sr_2425.png) — Paté kroute — CC0
+- [Nadiem_Amiri_Ecuador_v_Germany_25_June_2026-158.jpg](https://commons.wikimedia.org/wiki/File%3ANadiem_Amiri_Ecuador_v_Germany_25_June_2026-158.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Nadir_asse_om_2425.png](https://commons.wikimedia.org/wiki/File%3ANadir_asse_om_2425.png) — Paté kroute — CC0
 - [Nahuel_Molina_Argentina_v_Spain_19_July_2026-023.jpg](https://commons.wikimedia.org/wiki/File%3ANahuel_Molina_Argentina_v_Spain_19_July_2026-023.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Nakamura_asse_sr_2425.png](https://commons.wikimedia.org/wiki/File%3ANakamura_asse_sr_2425.png) — Paté kroute — CC0
+- [Nanasi_asse_rcsa_2425.jpg](https://commons.wikimedia.org/wiki/File%3ANanasi_asse_rcsa_2425.jpg) — Paté kroute — CC0
+- [Naouirou_ahamada.jpg](https://commons.wikimedia.org/wiki/File%3ANaouirou_ahamada.jpg) — Jeollo von VfB-exklusiv.de — CC BY-SA 3.0
+- [Nariman_Akhundzade_NYCFC_v_Columbus_10_May_2026-17_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANariman_Akhundzade_NYCFC_v_Columbus_10_May_2026-17_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Nathan-Tella-2025.jpg](https://commons.wikimedia.org/wiki/File%3ANathan-Tella-2025.jpg) — Fuguito — CC BY-SA 4.0
 - [Nathan_Aké_Fenerbahçe_20260717_(5)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANathan_Ak%C3%A9_Fenerbah%C3%A7e_20260717_%285%29_%28cropped%29.jpg) — Zafer — CC BY 4.0
+- [Nathan_Collins_02082025_(4).jpg](https://commons.wikimedia.org/wiki/File%3ANathan_Collins_02082025_%284%29.jpg) — Timmy96 — CC0
+- [Nathan_Collins_and_Mathias_Jensen_27122025_(1).jpg](https://commons.wikimedia.org/wiki/File%3ANathan_Collins_and_Mathias_Jensen_27122025_%281%29.jpg) — Timmy96 — CC0
+- [Nathan_De_Cat_USMNT_v_Belgium_Mar_28_2026-18_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANathan_De_Cat_USMNT_v_Belgium_Mar_28_2026-18_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Nathan_Ngoy_Belgium_v_USA_6_July_2026-009.jpg](https://commons.wikimedia.org/wiki/File%3ANathan_Ngoy_Belgium_v_USA_6_July_2026-009.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Nathan_Patterson_Scotland_v_Bolivia_6_June_2026-58.jpg](https://commons.wikimedia.org/wiki/File%3ANathan_Patterson_Scotland_v_Bolivia_6_June_2026-58.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Nathan_Saliba_Canada_v_Qatar_18_June_2026-208_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANathan_Saliba_Canada_v_Qatar_18_June_2026-208_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Nathaniel_Brown_Ecuador_v_Germany_25_June_2026-160.jpg](https://commons.wikimedia.org/wiki/File%3ANathaniel_Brown_Ecuador_v_Germany_25_June_2026-160.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Navarro_RSO.jpg](https://commons.wikimedia.org/wiki/File%3ANavarro_RSO.jpg) — Giovanni Batista Rodriguez from San Sebastian-Donostia, España — CC BY-SA 2.0
+- [Nayef_Aguerd_vs_Niger,_5_Sept_2025.jpg](https://commons.wikimedia.org/wiki/File%3ANayef_Aguerd_vs_Niger%2C_5_Sept_2025.jpg) — Laloumance — CC BY 4.0
+- [Ndayishimiye_asse_ogcn_2425.png](https://commons.wikimedia.org/wiki/File%3ANdayishimiye_asse_ogcn_2425.png) — Paté kroute — CC0
+- [Ndiaye_asse_sb_2425.png](https://commons.wikimedia.org/wiki/File%3ANdiaye_asse_sb_2425.png) — Paté kroute — CC0
 - [Nehuén_Pérez.jpeg](https://commons.wikimedia.org/wiki/File%3ANehu%C3%A9n_P%C3%A9rez.jpeg) — jmmuguerza — CC BY-SA 3.0
 - [Neil_El_Aynaoui_Neil_El_Aynaoui_Morocco_v_Norway_7_June_2026-13_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANeil_El_Aynaoui_Neil_El_Aynaoui_Morocco_v_Norway_7_June_2026-13_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Nelson_Semedo_Croatia_v_Portugal_2_July_2026-227.jpg](https://commons.wikimedia.org/wiki/File%3ANelson_Semedo_Croatia_v_Portugal_2_July_2026-227.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Nemanja_Gudelj_(2016).jpg](https://commons.wikimedia.org/wiki/File%3ANemanja_Gudelj_%282016%29.jpg) — Richard Mulder — CC BY-SA 3.0
+- [Nemanja_Matić_2018_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANemanja_Mati%C4%87_2018_%28cropped%29.jpg) — Екатерина Лаут — CC BY-SA 3.0
+- [Nenad_Bjelica_2017_Pierwszy_Gwizdek_Lecha_Poznań.jpg](https://commons.wikimedia.org/wiki/File%3ANenad_Bjelica_2017_Pierwszy_Gwizdek_Lecha_Pozna%C5%84.jpg) — Klapi — CC BY-SA 4.0
 - [Nestory_Irankunda_Australia_v_USA_19_June_2026-241_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANestory_Irankunda_Australia_v_USA_19_June_2026-241_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Next_Generation_Trophy_2017_Dritter_Tag_01.jpg](https://commons.wikimedia.org/wiki/File%3ANext_Generation_Trophy_2017_Dritter_Tag_01.jpg) — Werner100359 — CC BY-SA 4.0
+- [Next_Generation_Trophy_2018_-Erster_Tag_05.jpg](https://commons.wikimedia.org/wiki/File%3ANext_Generation_Trophy_2018_-Erster_Tag_05.jpg) — Werner100359 — CC BY-SA 4.0
+- [Next_Generation_Trophy_Tag_5.jpg](https://commons.wikimedia.org/wiki/File%3ANext_Generation_Trophy_Tag_5.jpg) — Werner100359 — CC BY-SA 4.0
+- [Ngoumou_2022-01-19_7_(cropped_bust).jpg](https://commons.wikimedia.org/wiki/File%3ANgoumou_2022-01-19_7_%28cropped_bust%29.jpg) — Gaillac — CC BY-SA 4.0
+- [Niakhaté_asse_ol_2425.png](https://commons.wikimedia.org/wiki/File%3ANiakhat%C3%A9_asse_ol_2425.png) — Paté kroute — CC0
+- [Niccolò_Fortini_25072026_(4).jpg](https://commons.wikimedia.org/wiki/File%3ANiccol%C3%B2_Fortini_25072026_%284%29.jpg) — Timmy96 — CC0
 - [Nicholas_D'Agostino_9_Viking_FK_UECL_20250813_(2)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANicholas_D%27Agostino_9_Viking_FK_UECL_20250813_%282%29_%28cropped%29.jpg) — Zafer — CC BY 4.0
+- [Nicholas_Mickelson_in_match_with_Japan_in_2024.jpeg](https://commons.wikimedia.org/wiki/File%3ANicholas_Mickelson_in_match_with_Japan_in_2024.jpeg) — RuinDig/Yuki Uchida — CC BY 4.0
+- [Nick_Pope_07112026_(1).jpg](https://commons.wikimedia.org/wiki/File%3ANick_Pope_07112026_%281%29.jpg) — Timmy96 — CC0
+- [Nick_Woltemade_Ecuador_v_Germany_25_June_2026-069.jpg](https://commons.wikimedia.org/wiki/File%3ANick_Woltemade_Ecuador_v_Germany_25_June_2026-069.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [NiclasFüllkrug_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANiclasF%C3%BCllkrug_%28cropped%29.jpg) — Silesia711 — CC BY-SA 4.0
+- [Nico_González_07112026_(2).jpg](https://commons.wikimedia.org/wiki/File%3ANico_Gonz%C3%A1lez_07112026_%282%29.jpg) — Timmy96 — CC0
 - [Nico_O'Reilly_England_v_Ghana_23_June_2026-043_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANico_O%27Reilly_England_v_Ghana_23_June_2026-043_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Nico_Paz_Argentina_v_Spain_19_July_2026-057.jpg](https://commons.wikimedia.org/wiki/File%3ANico_Paz_Argentina_v_Spain_19_July_2026-057.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Nico_Williams_Argentina_v_Spain_19_July_2026-196_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANico_Williams_Argentina_v_Spain_19_July_2026-196_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Nicola_Cagliari_2024_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANicola_Cagliari_2024_%28cropped%29.jpg) — Sandrino 14 — CC BY-SA 4.0
+- [Nicolas_Gonzalez_Argentina_v_Egypt_7_July_2026-037.jpg](https://commons.wikimedia.org/wiki/File%3ANicolas_Gonzalez_Argentina_v_Egypt_7_July_2026-037.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Nicolas_Jackson_France_v_Senegal_16_June_2026-369_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANicolas_Jackson_France_v_Senegal_16_June_2026-369_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Nicolas_Pepe_Cote_D'Ivoire_v_Ecuador_14_June_2026-30.jpg](https://commons.wikimedia.org/wiki/File%3ANicolas_Pepe_Cote_D%27Ivoire_v_Ecuador_14_June_2026-30.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Nicolas_Tagliafico_Argentina_v_Spain_19_July_2026-165.jpg](https://commons.wikimedia.org/wiki/File%3ANicolas_Tagliafico_Argentina_v_Spain_19_July_2026-165.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Nicolò_Barella_in_2021_(cropped_2).jpg](https://commons.wikimedia.org/wiki/File%3ANicol%C3%B2_Barella_in_2021_%28cropped_2%29.jpg) — Biser Todorov — CC BY 4.0
+- [Nicolò_Fagioli_25072026_(3)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANicol%C3%B2_Fagioli_25072026_%283%29_%28cropped%29.jpg) — Original:  Timmy96 / Derivative work:  Danyele — CC0
+- [Nicolò_Savona.jpg](https://commons.wikimedia.org/wiki/File%3ANicol%C3%B2_Savona.jpg) — SonoGrazy — CC BY-SA 4.0
 - [Nikita_Haikin_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANikita_Haikin_%28cropped%29.jpg) — Jørn Sund-Henriksen — CC BY-SA 4.0
+- [Niklas_Lomb,_2022-07-31,_Saisoneröffnung_Bayer_04,_Leverkusen_(1).jpg](https://commons.wikimedia.org/wiki/File%3ANiklas_Lomb%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29.jpg) — Pyaet — CC BY-SA 4.0
+- [Niko_Sigur_Canada_v_Qatar_18_June_2026-086.jpg](https://commons.wikimedia.org/wiki/File%3ANiko_Sigur_Canada_v_Qatar_18_June_2026-086.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Nikola_Krstović_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANikola_Krstovi%C4%87_%28cropped%29.jpg) — Giangiacomo Toma — CC BY 4.0
+- [Nikola_Milenković_2018.jpg](https://commons.wikimedia.org/wiki/File%3ANikola_Milenkovi%C4%87_2018.jpg) — Екатерина Лаут — CC BY-SA 3.0
+- [Nikola_Moro_Croatia_v_Portugal_2_July_2026-018.jpg](https://commons.wikimedia.org/wiki/File%3ANikola_Moro_Croatia_v_Portugal_2_July_2026-018.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Nikola_Vlasic_Croatia_v_Portugal_2_July_2026-189.jpg](https://commons.wikimedia.org/wiki/File%3ANikola_Vlasic_Croatia_v_Portugal_2_July_2026-189.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Nikolas_Nartey.jpg](https://commons.wikimedia.org/wiki/File%3ANikolas_Nartey.jpg) — Jeollo — CC BY 3.0
+- [Nilson_Angulo_Cote_D'Ivoire_v_Ecuador_14_June_2026-32.jpg](https://commons.wikimedia.org/wiki/File%3ANilson_Angulo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-32.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Noah_Atubolu.jpg](https://commons.wikimedia.org/wiki/File%3ANoah_Atubolu.jpg) — James Steakley — CC BY 4.0
+- [Noah_Nartey_(2023).png](https://commons.wikimedia.org/wiki/File%3ANoah_Nartey_%282023%29.png) — 3point.dk — CC BY 3.0
+- [Noah_Sadiki_05092026_(3).jpg](https://commons.wikimedia.org/wiki/File%3ANoah_Sadiki_05092026_%283%29.jpg) — Timmy96 — CC0
+- [Noah_Sonko_Sundberg_in_Levski.jpg](https://commons.wikimedia.org/wiki/File%3ANoah_Sonko_Sundberg_in_Levski.jpg) — Biser Todorov — CC BY 4.0
+- [Noahkai_Banks.jpg](https://commons.wikimedia.org/wiki/File%3ANoahkai_Banks.jpg) — Keiteay — CC BY 4.0
+- [Noel_Futkeu_2026-03-20_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANoel_Futkeu_2026-03-20_%28cropped%29.jpg) — Dirk Einecke — CC BY-SA 4.0
 - [Noni_Madueke_England_v_Panama_27_June_26-054.jpg](https://commons.wikimedia.org/wiki/File%3ANoni_Madueke_England_v_Panama_27_June_26-054.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Norberto_Murara_Neto_2019.jpg](https://commons.wikimedia.org/wiki/File%3ANorberto_Murara_Neto_2019.jpg) — Дмитрий Пукалик — CC BY-SA 3.0
+- [Nordin_asse_mhsc_2425.png](https://commons.wikimedia.org/wiki/File%3ANordin_asse_mhsc_2425.png) — Paté kroute — CC0
 - [Northern_Ireland_vs_Ukraine_(53866166690)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANorthern_Ireland_vs_Ukraine_%2853866166690%29_%28cropped%29.jpg) — Conall from Downpatrick, Northern Ireland — CC BY 2.0
+- [Norway_Italy_-_June_2025_A_07_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANorway_Italy_-_June_2025_A_07_%28cropped%29.jpg) — MichaelEmilio — CC BY 4.0
 - [Norway_Italy_-_June_2025_A_17_(Gianluigi_Donnarumma).jpg](https://commons.wikimedia.org/wiki/File%3ANorway_Italy_-_June_2025_A_17_%28Gianluigi_Donnarumma%29.jpg) — MichaelEmilio — CC BY 4.0
+- [Norway_Italy_-_June_2025_A_19_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANorway_Italy_-_June_2025_A_19_%28cropped%29.jpg) — MichaelEmilio — CC BY 4.0
 - [Norway_Italy_-_June_2025_A_20_-_Giovanni_Di_Lorenzo.jpg](https://commons.wikimedia.org/wiki/File%3ANorway_Italy_-_June_2025_A_20_-_Giovanni_Di_Lorenzo.jpg) — MichaelEmilio — CC BY 4.0
+- [Norway_Italy_-_June_2025_A_22_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANorway_Italy_-_June_2025_A_22_%28cropped%29.jpg) — MichaelEmilio — CC BY 4.0
+- [Norway_Italy_-_June_2025_A_23_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANorway_Italy_-_June_2025_A_23_%28cropped%29.jpg) — MichaelEmilio — CC BY 4.0
 - [Norway_Italy_-_June_2025_A_26_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANorway_Italy_-_June_2025_A_26_%28cropped%29.jpg) — MichaelEmilio — CC BY 4.0
+- [Norway_Italy_-_June_2025_A_27_(Daniele_Rugani).jpg](https://commons.wikimedia.org/wiki/File%3ANorway_Italy_-_June_2025_A_27_%28Daniele_Rugani%29.jpg) — MichaelEmilio — CC BY 4.0
+- [Norway_Italy_-_June_2025_A_28_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANorway_Italy_-_June_2025_A_28_%28cropped%29.jpg) — MichaelEmilio — CC BY 4.0
+- [Norway_Italy_-_June_2025_A_29_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANorway_Italy_-_June_2025_A_29_%28cropped%29.jpg) — MichaelEmilio — CC BY 4.0
 - [Norway_Italy_-_June_2025_A_36_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANorway_Italy_-_June_2025_A_36_%28cropped%29.jpg) — MichaelEmilio — CC BY 4.0
+- [Norway_Italy_-_June_2025_A_44_(Luciano_Spalletti).jpg](https://commons.wikimedia.org/wiki/File%3ANorway_Italy_-_June_2025_A_44_%28Luciano_Spalletti%29.jpg) — MichaelEmilio — CC BY 4.0
+- [Norway_Italy_-_June_2025_B_03.jpg](https://commons.wikimedia.org/wiki/File%3ANorway_Italy_-_June_2025_B_03.jpg) — MichaelEmilio — CC BY 4.0
+- [Norway_Italy_-_June_2025_D_48_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANorway_Italy_-_June_2025_D_48_%28cropped%29.jpg) — MichaelEmilio — CC BY 4.0
 - [Noussair_Mazraoui_France_v_Morocco_9_July_2026-125_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANoussair_Mazraoui_France_v_Morocco_9_July_2026-125_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Novatus_Miroshi.jpg](https://commons.wikimedia.org/wiki/File%3ANovatus_Miroshi.jpg) — Mykola Tys — CC BY 4.0
+- [Ntcham-Sousa-Holse_(Sousa_cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANtcham-Sousa-Holse_%28Sousa_cropped%29.jpg) — Samsunspor — CC BY 4.0
 - [Nuno_Mendes_Croatia_v_Portugal_2_July_2026-135_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANuno_Mendes_Croatia_v_Portugal_2_July_2026-135_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Nuno_Tavares_2019.png](https://commons.wikimedia.org/wiki/File%3ANuno_Tavares_2019.png) — Sport Lisboa e Benfica — CC BY 3.0
+- [Nuri_Şahin_at_Antalyaspor_vs_Trabzonspor_20211211_(6)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANuri_%C5%9Eahin_at_Antalyaspor_vs_Trabzonspor_20211211_%286%29_%28cropped%29.jpg) — Antalyaspor A.Ş. — CC BY 2.0
+- [Odilon_Kossounou_Cote_D'Ivoire_v_Ecuador_14_June_2026-57.jpg](https://commons.wikimedia.org/wiki/File%3AOdilon_Kossounou_Cote_D%27Ivoire_v_Ecuador_14_June_2026-57.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Odisseas_vlachodimos.jpg](https://commons.wikimedia.org/wiki/File%3AOdisseas_vlachodimos.jpg) — jeollo von http://www.vfb-exklusiv.de — CC BY-SA 3.0
 - [Odsonne_Edouard_(recadrée)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AOdsonne_Edouard_%28recadr%C3%A9e%29_%28cropped%29.jpg) — Gaillac — CC BY-SA 4.0
 - [Ofrenda_de_la_Liga_y_la_Champions-13-L.Millán_(52109790215)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AOfrenda_de_la_Liga_y_la_Champions-13-L.Mill%C3%A1n_%2852109790215%29_%28cropped%29.jpg) — Fotografías Archimadrid.es — CC BY 2.0
 - [Ofrenda_de_la_Liga_y_la_Champions-49-L.Millán_(52109311048)_(Ferland_Mendy).jpg](https://commons.wikimedia.org/wiki/File%3AOfrenda_de_la_Liga_y_la_Champions-49-L.Mill%C3%A1n_%2852109311048%29_%28Ferland_Mendy%29.jpg) — Fotografías Archimadrid.es — CC BY 2.0
+- [Oghenekaro_Etebo.jpg](https://commons.wikimedia.org/wiki/File%3AOghenekaro_Etebo.jpg) — Rovena Rosa/Agência Brasil — CC BY 3.0 br
 - [Ognjen_Mimović.jpg](https://commons.wikimedia.org/wiki/File%3AOgnjen_Mimovi%C4%87.jpg) — Вячеслав Евдокимов — CC BY-SA 3.0
+- [Oh_Hyeon-gyu_BJK.jpeg](https://commons.wikimedia.org/wiki/File%3AOh_Hyeon-gyu_BJK.jpeg) — 두쫀쿠뉴스 — CC BY 4.0
 - [Okan_Buruk_Galatasaray_20261123.jpg](https://commons.wikimedia.org/wiki/File%3AOkan_Buruk_Galatasaray_20261123.jpg) — User:Zafer — CC BY-SA 4.0
+- [Okay_Yokuşlu_2018.jpg](https://commons.wikimedia.org/wiki/File%3AOkay_Yoku%C5%9Flu_2018.jpg) — Антон Зайцев — CC BY-SA 3.0
+- [Okoye_2026.jpg](https://commons.wikimedia.org/wiki/File%3AOkoye_2026.jpg) — WikkiWater — CC0
+- [Ola_Aina_2016.jpg](https://commons.wikimedia.org/wiki/File%3AOla_Aina_2016.jpg) — @cfcunofficial (Chelsea Debs) London — CC BY-SA 2.0
 - [Oleksandr_Zubkov_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AOleksandr_Zubkov_%28cropped%29.jpg) — Yuliia Perekopaiko — CC0
+- [Oli_McBurnie_17102026_(3).jpg](https://commons.wikimedia.org/wiki/File%3AOli_McBurnie_17102026_%283%29.jpg) — Timmy96 — CC0
+- [Oliver_Batista-Meier_2019.jpg](https://commons.wikimedia.org/wiki/File%3AOliver_Batista-Meier_2019.jpg) — Sven Mandel — CC BY-SA 4.0
+- [Oliver_Baumann_Ecuador_v_Germany_25_June_2026-066.jpg](https://commons.wikimedia.org/wiki/File%3AOliver_Baumann_Ecuador_v_Germany_25_June_2026-066.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Oliver_Burke.jpg](https://commons.wikimedia.org/wiki/File%3AOliver_Burke.jpg) — Nottingham Forest F.C. — CC0
+- [Oliver_Christensen_2025.jpg](https://commons.wikimedia.org/wiki/File%3AOliver_Christensen_2025.jpg) — AlejandroGiovino — CC BY-SA 4.0
+- [Oliver_Dovin_12092026_(3).jpg](https://commons.wikimedia.org/wiki/File%3AOliver_Dovin_12092026_%283%29.jpg) — Timmy96 — CC0
+- [Olivier_Boscagli_24012026_(1)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AOlivier_Boscagli_24012026_%281%29_%28cropped%29.jpg) — Timmy96 — CC0
 - [Olivier_Giroud_December_2024.png](https://commons.wikimedia.org/wiki/File%3AOlivier_Giroud_December_2024.png) — MHSC TV - Montpellier Hérault Sport Club — CC BY 3.0
+- [Omar_Alderete_France_v_Paraguay_4_July_2026-108.jpg](https://commons.wikimedia.org/wiki/File%3AOmar_Alderete_France_v_Paraguay_4_July_2026-108.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Omar_Marmoush_Argentina_v_Egypt_7_July_2026-018.jpg](https://commons.wikimedia.org/wiki/File%3AOmar_Marmoush_Argentina_v_Egypt_7_July_2026-018.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Omari_Hutchinson,_Ipswich_Town.jpg](https://commons.wikimedia.org/wiki/File%3AOmari_Hutchinson%2C_Ipswich_Town.jpg) — James Cracknell — CC BY-SA 4.0
+- [Omari_asse_ol_2425.png](https://commons.wikimedia.org/wiki/File%3AOmari_asse_ol_2425.png) — Paté kroute — CC0
+- [Onur_Bulut_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AOnur_Bulut_%28cropped%29.jpg) — Beşiktaş JK — CC BY 2.0
 - [Orbanirl.jpg](https://commons.wikimedia.org/wiki/File%3AOrbanirl.jpg) — mlsz.hu – the official website of the Hungarian Football Federation — Attribution
+- [Orel_mangala.jpg](https://commons.wikimedia.org/wiki/File%3AOrel_mangala.jpg) — Jeollo von http://www.vfb-exklusiv.de — CC BY-SA 3.0
+- [Orhan_Ovacıklı.JPG](https://commons.wikimedia.org/wiki/File%3AOrhan_Ovac%C4%B1kl%C4%B1.JPG) — Ultraslansi — CC BY-SA 3.0
 - [Orjan_Nyland_France_v_Norway_26_June_26-023_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AOrjan_Nyland_France_v_Norway_26_June_26-023_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Orkun_Kökçü_20260121_(2)_-_cropped_version.jpg](https://commons.wikimedia.org/wiki/File%3AOrkun_K%C3%B6k%C3%A7%C3%BC_20260121_%282%29_-_cropped_version.jpg) — Original:  Zafer
+Derivative work:  FootyBystander — CC BY 4.0
 - [Orlando_Gill_France_v_Paraguay_4_July_2026-003_(cropped,_3-4).jpg](https://commons.wikimedia.org/wiki/File%3AOrlando_Gill_France_v_Paraguay_4_July_2026-003_%28cropped%2C_3-4%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Osame_Sahraoui_asse_losc_2425_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AOsame_Sahraoui_asse_losc_2425_%28cropped%29.jpg) — Paté kroute — CC0
+- [OscarValentinCalentamientoConference.png](https://commons.wikimedia.org/wiki/File%3AOscarValentinCalentamientoConference.png) — MaestroDash — CC0
+- [Oscar_Bobb_France_v_Norway_26_June_26-045.jpg](https://commons.wikimedia.org/wiki/File%3AOscar_Bobb_France_v_Norway_26_June_26-045.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Oscar_Højlund,_Vejle_Boldklub_-_FC_København,_29._July_2023_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AOscar_H%C3%B8jlund%2C_Vejle_Boldklub_-_FC_K%C3%B8benhavn%2C_29._July_2023_%28cropped%29.jpg) — Thomas Dahlstrøm Nielsen — CC BY-SA 4.0
 - [OskarPietuszewskiJagiellonia.png](https://commons.wikimedia.org/wiki/File%3AOskarPietuszewskiJagiellonia.png) — Robert Stępkowski — CC0
 - [Ousmane_Dembele_France_v_Senegal_16_June_2026-341_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AOusmane_Dembele_France_v_Senegal_16_June_2026-341_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Ousmane_Diomandé_Cote_D'Ivoire_v_Ecuador_14_June_2026-58.jpg](https://commons.wikimedia.org/wiki/File%3AOusmane_Diomand%C3%A9_Cote_D%27Ivoire_v_Ecuador_14_June_2026-58.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Oussama_El_Azzouzi_at_the_Olympic_Games_2024_2_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AOussama_El_Azzouzi_at_the_Olympic_Games_2024_2_%28cropped%29.jpg) — Photographe : Abdelali Bentarki (Ali Graphy Pic) ; recadrage : A.Nawfel — CC BY 4.0
 - [Oussama_Targhalline_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AOussama_Targhalline_%28cropped%29.jpg) — Abdelali Bentarki — CC BY 4.0
+- [Ousseynou_Ba_27_İstanbul_Başakşehir_FK_UECL_20250813_(2).jpg](https://commons.wikimedia.org/wiki/File%3AOusseynou_Ba_27_%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_FK_UECL_20250813_%282%29.jpg) — Zafer — CC BY 4.0
+- [Ozan_kabak.jpg](https://commons.wikimedia.org/wiki/File%3AOzan_kabak.jpg) — Jeollo von VfB-exklusiv.de — CC BY 3.0
 - [Oğuz_Aydın_70_Fenerbahçe_20260805_(2)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AO%C4%9Fuz_Ayd%C4%B1n_70_Fenerbah%C3%A7e_20260805_%282%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
 - [P20260719DT-1994_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AP20260719DT-1994_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_%28cropped%29.jpg) — The White House — Public domain
 - [PAOK_Saloniki_-_konstantelias_2023.jpg](https://commons.wikimedia.org/wiki/File%3APAOK_Saloniki_-_konstantelias_2023.jpg) — Carlo Bruil Fotografie — CC BY 2.0
+- [Pablo_Marin.jpg](https://commons.wikimedia.org/wiki/File%3APablo_Marin.jpg) — Estevoaei — CC BY-SA 4.0
+- [Pablo_Pagis.jpg](https://commons.wikimedia.org/wiki/File%3APablo_Pagis.jpg) — Fexedyte — CC BY-SA 4.0
+- [Pablo_maffeo.jpg](https://commons.wikimedia.org/wiki/File%3APablo_maffeo.jpg) — Jeollo von VfB-exklusiv.de — CC BY-SA 3.0
+- [Paddy_McNair_17102026_(2)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3APaddy_McNair_17102026_%282%29_%28cropped%29.jpg) — Timmy96 — CC0
+- [Palermo_FC_v_AS_Cittadella,_3_November_2024_-_02.jpg](https://commons.wikimedia.org/wiki/File%3APalermo_FC_v_AS_Cittadella%2C_3_November_2024_-_02.jpg) — SonoGrazy — CC BY-SA 4.0
+- [Panos_Katseris_20210618.jpg](https://commons.wikimedia.org/wiki/File%3APanos_Katseris_20210618.jpg) — Mariano2397 — CC BY-SA 4.0
+- [Paolo_Fernandes_2017.jpg](https://commons.wikimedia.org/wiki/File%3APaolo_Fernandes_2017.jpg) — Werner100359 — CC BY-SA 4.0
+- [Paolo_Vanoli_in_2022_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3APaolo_Vanoli_in_2022_%28cropped%29.jpg) — Антон Зайцев — CC BY-SA 3.0
 - [Pape_Gueye_France_v_Senegal_16_June_2026-359_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3APape_Gueye_France_v_Senegal_16_June_2026-359_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Pape_Matar_Sarr_France_v_Senegal_16_June_2026-227.jpg](https://commons.wikimedia.org/wiki/File%3APape_Matar_Sarr_France_v_Senegal_16_June_2026-227.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Partido_Galicia_-_Panamá_en_Balaídos_09_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3APartido_Galicia_-_Panam%C3%A1_en_Bala%C3%ADdos_09_%28cropped%29.jpg) — Estevoaei — CC BY-SA 4.0
 - [Partido_Galicia_-_Panamá_en_Balaídos_108_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3APartido_Galicia_-_Panam%C3%A1_en_Bala%C3%ADdos_108_%28cropped%29.jpg) — Estevoaei — CC BY-SA 4.0
+- [Partido_Galicia_-_Panamá_en_Balaídos_10_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3APartido_Galicia_-_Panam%C3%A1_en_Bala%C3%ADdos_10_%28cropped%29.jpg) — Estevoaei — CC BY-SA 4.0
+- [Partido_Galicia_-_Panamá_en_Balaídos_13_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3APartido_Galicia_-_Panam%C3%A1_en_Bala%C3%ADdos_13_%28cropped%29.jpg) — Estevoaei — CC BY-SA 4.0
+- [Partido_Galicia_-_Panamá_en_Balaídos_182_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3APartido_Galicia_-_Panam%C3%A1_en_Bala%C3%ADdos_182_%28cropped%29.jpg) — Estevoaei — CC BY-SA 4.0
+- [Partido_Galicia_-_Panamá_en_Balaídos_21_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3APartido_Galicia_-_Panam%C3%A1_en_Bala%C3%ADdos_21_%28cropped%29.jpg) — Estevoaei — CC BY-SA 4.0
+- [Partido_Galicia_-_Panamá_en_Balaídos_22_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3APartido_Galicia_-_Panam%C3%A1_en_Bala%C3%ADdos_22_%28cropped%29.jpg) — Estevoaei — CC BY-SA 4.0
+- [Pascal_Gross_Ecuador_v_Germany_25_June_2026-065.jpg](https://commons.wikimedia.org/wiki/File%3APascal_Gross_Ecuador_v_Germany_25_June_2026-065.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Pascal_Struijk_15032025_(1)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3APascal_Struijk_15032025_%281%29_%28cropped%29.jpg) — Timmy96 — CC0
+- [Pathé_Ciss_France_v_Senegal_16_June_2026-484_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3APath%C3%A9_Ciss_France_v_Senegal_16_June_2026-484_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [PatrickDrewes.jpg](https://commons.wikimedia.org/wiki/File%3APatrickDrewes.jpg) — Silesia711 — CC BY-SA 4.0
+- [Patrick_Beach_Australia_v_USA_19_June_2026-114_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3APatrick_Beach_Australia_v_USA_19_June_2026-114_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Patrick_Berg_France_v_Norway_26_June_26-018.jpg](https://commons.wikimedia.org/wiki/File%3APatrick_Berg_France_v_Norway_26_June_26-018.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Patrick_Cutrone_2021.png](https://commons.wikimedia.org/wiki/File%3APatrick_Cutrone_2021.png) — Valencia CF — CC BY 3.0
 - [Patrick_Dorgu_Como-Lecce_30_Dec_2024.jpg](https://commons.wikimedia.org/wiki/File%3APatrick_Dorgu_Como-Lecce_30_Dec_2024.jpg) — Fra Casa — CC0
 - [Pau_Cubarsi_Argentina_v_Spain_19_July_2026-181_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3APau_Cubarsi_Argentina_v_Spain_19_July_2026-181_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Pau_Torres_April_2026_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3APau_Torres_April_2026_%28cropped%29.jpg) — MintyGel — CC0
+- [Paul_Nardi_02082025_(1).jpg](https://commons.wikimedia.org/wiki/File%3APaul_Nardi_02082025_%281%29.jpg) — Timmy96 — CC0
+- [Paul_Nebel_with_Mainz_05_(2026).jpg](https://commons.wikimedia.org/wiki/File%3APaul_Nebel_with_Mainz_05_%282026%29.jpg) — FriederRöcklerII — CC0
+- [Paul_Okon-Engstler_Australia_v_USA_19_June_2026-20.jpg](https://commons.wikimedia.org/wiki/File%3APaul_Okon-Engstler_Australia_v_USA_19_June_2026-20.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Paul_Onuachu_2025_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3APaul_Onuachu_2025_%28cropped%29.jpg) — Şadi Akdoğan — CC0
 - [Paul_wanner-1772636856_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3APaul_wanner-1772636856_%28cropped%29.JPG) — Hans Reefman — CC BY-SA 4.0
 - [PauloFonsecaLilleOSC.png](https://commons.wikimedia.org/wiki/File%3APauloFonsecaLilleOSC.png) — AideDésintéressée — CC BY-SA 4.0
+- [Paulo_Victor.jpg](https://commons.wikimedia.org/wiki/File%3APaulo_Victor.jpg) — Hora do Esporte — CC BY 3.0
+- [Pavel_Šulc_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3APavel_%C5%A0ulc_%28cropped%29.jpg) — Patourek — CC BY-SA 4.0
 - [Pedri_France_v_Spain_7.24.26-026.jpg](https://commons.wikimedia.org/wiki/File%3APedri_France_v_Spain_7.24.26-026.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Pedrinho_2020.png](https://commons.wikimedia.org/wiki/File%3APedrinho_2020.png) — Sport Lisboa e Benfica — CC BY 3.0
+- [Pedro_Gonçalves_USMNT_v_Portugal_Mar_31_2026-7.jpg](https://commons.wikimedia.org/wiki/File%3APedro_Gon%C3%A7alves_USMNT_v_Portugal_Mar_31_2026-7.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Pedro_Neto_Croatia_v_Portugal_2_July_2026-113.jpg](https://commons.wikimedia.org/wiki/File%3APedro_Neto_Croatia_v_Portugal_2_July_2026-113.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Pedro_Pereira_2018.png](https://commons.wikimedia.org/wiki/File%3APedro_Pereira_2018.png) — Buon Calcio a Tutti — CC BY 3.0
+- [Pedro_Porro_Argentina_v_Spain_19_July_2026-177_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3APedro_Porro_Argentina_v_Spain_19_July_2026-177_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Pellegrino_Matarazzo.jpg](https://commons.wikimedia.org/wiki/File%3APellegrino_Matarazzo.jpg) — Jeollo von VfB-exklusiv.de — CC BY-SA 4.0
 - [Pepê_-_Porto_-_2023.png](https://commons.wikimedia.org/wiki/File%3APep%C3%AA_-_Porto_-_2023.png) — Agência LUSA — CC BY 3.0
 - [Perrin_aja_asse_2425.png](https://commons.wikimedia.org/wiki/File%3APerrin_aja_asse_2425.png) — Paté kroute — CC0
+- [Pervis_Estupinan_Cote_D'Ivoire_v_Ecuador_14_June_2026-73.jpg](https://commons.wikimedia.org/wiki/File%3APervis_Estupinan_Cote_D%27Ivoire_v_Ecuador_14_June_2026-73.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Petar_Sucic_Croatia_v_Portugal_2_July_2026-190_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3APetar_Sucic_Croatia_v_Portugal_2_July_2026-190_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Peter_Bosz_(35136929013)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3APeter_Bosz_%2835136929013%29_%28cropped%29.jpg) — Tim Reckmann from Hamm, Deutschland — CC BY 2.0
 - [Peter_Christiansen_20_Viking_FK_UECL_20250813_(3).jpg](https://commons.wikimedia.org/wiki/File%3APeter_Christiansen_20_Viking_FK_UECL_20250813_%283%29.jpg) — Zafer — CC BY 4.0
 - [Petros_Mantalos.jpg](https://commons.wikimedia.org/wiki/File%3APetros_Mantalos.jpg) — Дмитрий Голубович — CC BY-SA 3.0
+- [Petrovic_asse_rcsa_2425.jpg](https://commons.wikimedia.org/wiki/File%3APetrovic_asse_rcsa_2425.jpg) — Paté kroute — CC0
+- [PhillipTietz.jpg](https://commons.wikimedia.org/wiki/File%3APhillipTietz.jpg) — Silesia711 — CC BY-SA 4.0
+- [Phillipp-mwene.jpg](https://commons.wikimedia.org/wiki/File%3APhillipp-mwene.jpg) — Thomas Hilmes / https://www.der-betze-brennt.de — CC BY-SA 4.0
 - [Pierluigi_Gollini_01.jpg](https://commons.wikimedia.org/wiki/File%3APierluigi_Gollini_01.jpg) — Ago76 — CC BY-SA 4.0
 - [Piero_Hincapie_Cote_D'Ivoire_v_Ecuador_14_June_2026-247_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3APiero_Hincapie_Cote_D%27Ivoire_v_Ecuador_14_June_2026-247_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Pierre-Emile_Højbjerg.jpg](https://commons.wikimedia.org/wiki/File%3APierre-Emile_H%C3%B8jbjerg.jpg) — Ardfern — CC BY-SA 4.0
+- [PierreKalulu2022.jpg](https://commons.wikimedia.org/wiki/File%3APierreKalulu2022.jpg) — Werner100359 — CC BY-SA 4.0
 - [Piotr_Zielinski_2018_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3APiotr_Zielinski_2018_%28cropped%29.jpg) — Екатерина Лаут — CC BY-SA 3.0
+- [Pisacane2425.png](https://commons.wikimedia.org/wiki/File%3APisacane2425.png) — Sandrino 14 — CC BY-SA 4.0
+- [Player_Ibraheem_Sabra.jpg](https://commons.wikimedia.org/wiki/File%3APlayer_Ibraheem_Sabra.jpg) — Mahmoud Dmeiry — CC BY-SA 4.0
 - [Portrait_-_Nuno_Santos.jpg](https://commons.wikimedia.org/wiki/File%3APortrait_-_Nuno_Santos.jpg) — Studium Creative Co — CC BY-SA 4.0
+- [Promise_David_Canada_v_Qatar_18_June_2026-018.jpg](https://commons.wikimedia.org/wiki/File%3APromise_David_Canada_v_Qatar_18_June_2026-018.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Przemysław_Frankowski_ASSE_rcl_2425_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3APrzemys%C5%82aw_Frankowski_ASSE_rcl_2425_%28cropped%29.jpg) — Paté kroute — CC0
+- [Puchar_Polski_Legia_-_Raków_(9)_(Kacper_Tobiasz).jpg](https://commons.wikimedia.org/wiki/File%3APuchar_Polski_Legia_-_Rak%C3%B3w_%289%29_%28Kacper_Tobiasz%29.jpg) — Lars Smit — CC0
 - [Qarabağ_vs_Ajax_(24.10.2024)_(4)_(Devyne_Rensch).jpg](https://commons.wikimedia.org/wiki/File%3AQaraba%C4%9F_vs_Ajax_%2824.10.2024%29_%284%29_%28Devyne_Rensch%29.jpg) — Voice of America (Aziz Karimov) — Public domain
+- [Qarabağ_vs_Ajax_(24.10.2024)_(4)_(Kenneth_Taylor).jpg](https://commons.wikimedia.org/wiki/File%3AQaraba%C4%9F_vs_Ajax_%2824.10.2024%29_%284%29_%28Kenneth_Taylor%29.jpg) — Voice of America (Aziz Karimov) — Public domain
+- [Qarabağ_vs_Ajax_(24.10.2024)_(Kian_Fitz-Jim).jpg](https://commons.wikimedia.org/wiki/File%3AQaraba%C4%9F_vs_Ajax_%2824.10.2024%29_%28Kian_Fitz-Jim%29.jpg) — SonoGrazy — CC BY-SA 4.0
+- [Queen_Park_Rangers_v_Burnley_26042025_(7)_(Zian_Flemming).jpg](https://commons.wikimedia.org/wiki/File%3AQueen_Park_Rangers_v_Burnley_26042025_%287%29_%28Zian_Flemming%29.jpg) — Timmy96 — CC0
+- [Quilindschy_Hartman.jpg](https://commons.wikimedia.org/wiki/File%3AQuilindschy_Hartman.jpg) — Timmy96 — CC BY-SA 4.0
+- [Quinten_Timber.jpg](https://commons.wikimedia.org/wiki/File%3AQuinten_Timber.jpg) — Carlo Bruil Fotografie — CC BY 2.0
+- [R._Gidjenov_(Jakub_Piotrowski).jpg](https://commons.wikimedia.org/wiki/File%3AR._Gidjenov_%28Jakub_Piotrowski%29.jpg) — Biso — CC BY-SA 4.0
+- [RB_Salzburg_gegen_AS_Monaco_(Testspiel,_3._Juli_2021)_52_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARB_Salzburg_gegen_AS_Monaco_%28Testspiel%2C_3._Juli_2021%29_52_%28cropped%29.jpg) — Werner100359 — CC BY-SA 4.0
 - [RB_Salzburg_vs._Kapfenberger_SV_(Cup-Viertelfinale)_5.4.2017_29_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARB_Salzburg_vs._Kapfenberger_SV_%28Cup-Viertelfinale%29_5.4.2017_29_%28cropped%29.jpg) — Werner100359 — CC BY-SA 4.0
+- [RC_Lens_-_AC_Ajaccio_(22-12-2018)_26.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_AC_Ajaccio_%2822-12-2018%29_26.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_AC_Ajaccio_(22-12-2018)_35.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_AC_Ajaccio_%2822-12-2018%29_35.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_AC_Ajaccio_(22-12-2018)_98.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_AC_Ajaccio_%2822-12-2018%29_98.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_AJ_Auxerre_(09-03-2019)_96.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_AJ_Auxerre_%2809-03-2019%29_96.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_AS_Béziers_(04-01-2019)_59.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_AS_B%C3%A9ziers_%2804-01-2019%29_59.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_AS_Nancy-Lorraine_(19-01-2019)_29.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_AS_Nancy-Lorraine_%2819-01-2019%29_29.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_AS_Nancy-Lorraine_(19-01-2019)_33.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_AS_Nancy-Lorraine_%2819-01-2019%29_33.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_Arsenal_FC_(03-10-2023)_18_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_Arsenal_FC_%2803-10-2023%29_18_%28cropped%29.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_Arsenal_FC_(03-10-2023)_6.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_Arsenal_FC_%2803-10-2023%29_6.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_Clermont_Foot_63_(04-05-2019)_42.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_Clermont_Foot_63_%2804-05-2019%29_42.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_Clermont_Foot_63_(04-05-2019)_55.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_Clermont_Foot_63_%2804-05-2019%29_55.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_FC_Metz_(09-02-2019)_38.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_FC_Metz_%2809-02-2019%29_38.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_FC_Metz_(09-02-2019)_77_(Balliu).jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_FC_Metz_%2809-02-2019%29_77_%28Balliu%29.jpg) — Supporterhéninois — CC0
 - [RC_Lens_-_FC_Metz_(14-03-2021)_51.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_FC_Metz_%2814-03-2021%29_51.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_FC_Nantes_(28-10-2023)_10.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_FC_Nantes_%2828-10-2023%29_10.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_Grenoble_Foot_38_(10-02-2020)_73.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_Grenoble_Foot_38_%2810-02-2020%29_73.jpg) — Supporterhéninois — CC0
 - [RC_Lens_-_Le_Havre_(16-07-2020)_14.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_Le_Havre_%2816-07-2020%29_14.jpg) — Supporterhéninois — CC0
 - [RC_Lens_-_Lille_OSC_(08-10-2023)_12_(cropped1).jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_Lille_OSC_%2808-10-2023%29_12_%28cropped1%29.jpg) — Supporterhéninois — CC0
 - [RC_Lens_-_Lille_OSC_(08-10-2023)_17_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_Lille_OSC_%2808-10-2023%29_17_%28cropped%29.jpg) — Supporterhéninois — CC0
 - [RC_Lens_-_Lille_OSC_(08-10-2023)_19_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_Lille_OSC_%2808-10-2023%29_19_%28cropped%29.jpg) — Supporterhéninois — CC0
 - [RC_Lens_-_Lille_OSC_(08-10-2023)_7_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_Lille_OSC_%2808-10-2023%29_7_%28cropped%29.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_Lille_OSC_(17-09-2021)_40_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_Lille_OSC_%2817-09-2021%29_40_%28cropped%29.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_OGC_Nice_(10-04-2022)_1.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_OGC_Nice_%2810-04-2022%29_1.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_OGC_Nice_(10-04-2022)_31_-_Billal_Brahimi.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_OGC_Nice_%2810-04-2022%29_31_-_Billal_Brahimi.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_OGC_Nice_(10-04-2022)_6_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_OGC_Nice_%2810-04-2022%29_6_%28cropped%29.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_Paris_FC_(28-09-2018)_45_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_Paris_FC_%2828-09-2018%29_45_%28cropped%29.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_Stade_brestois_(04-12-2018)_1.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_Stade_brestois_%2804-12-2018%29_1.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_Toulouse_FC_(24-09-2023)_15.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_Toulouse_FC_%2824-09-2023%29_15.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_Toulouse_FC_(24-09-2023)_28.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_Toulouse_FC_%2824-09-2023%29_28.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_Toulouse_FC_(24-09-2023)_38.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_Toulouse_FC_%2824-09-2023%29_38.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_Toulouse_FC_(24-09-2023)_5.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_Toulouse_FC_%2824-09-2023%29_5.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_Toulouse_FC_(24-09-2023)_69.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_Toulouse_FC_%2824-09-2023%29_69.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_US_Orléans_(17-05-2019)_13.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_US_Orl%C3%A9ans_%2817-05-2019%29_13.jpg) — Supporterhéninois — CC0
+- [RC_Lens_-_Union-Saint-Gilloise_(05-08-2020)_11.jpg](https://commons.wikimedia.org/wiki/File%3ARC_Lens_-_Union-Saint-Gilloise_%2805-08-2020%29_11.jpg) — Supporterhéninois — CC0
+- [RS_-_VCF_DSC02215_(23527281519)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARS_-_VCF_DSC02215_%2823527281519%29_%28cropped%29.jpg) — Giovanni Batista Rodriguez from San Sebastian-Donostia, España — CC BY-SA 2.0
+- [Radu_Drăgușin_25072026_(1).jpg](https://commons.wikimedia.org/wiki/File%3ARadu_Dr%C4%83gu%C8%99in_25072026_%281%29.jpg) — Timmy96 — CC0
 - [Rafael_Leao_Croatia_v_Portugal_2_July_2026-187_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARafael_Leao_Croatia_v_Portugal_2_July_2026-187_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Rajmund_Tóth_2025.jpg](https://commons.wikimedia.org/wiki/File%3ARajmund_T%C3%B3th_2025.jpg) — mlsz.hu – the official website of the Hungarian Football Federation — Attribution
+- [Randal_Kolo_Muani_2020.jpg](https://commons.wikimedia.org/wiki/File%3ARandal_Kolo_Muani_2020.jpg) — Supporterhéninois — CC0
+- [Rangers_Glasgow_2025_04_17_Athletic_Club_(Rıdvan_Yılmaz).jpg](https://commons.wikimedia.org/wiki/File%3ARangers_Glasgow_2025_04_17_Athletic_Club_%28R%C4%B1dvan_Y%C4%B1lmaz%29.jpg) — Equipos de fútbol — CC0
+- [Rangers_Glasgow_2025_04_17_Athletic_Club_(Václav_Černý).jpg](https://commons.wikimedia.org/wiki/File%3ARangers_Glasgow_2025_04_17_Athletic_Club_%28V%C3%A1clav_%C4%8Cern%C3%BD%29.jpg) — Equipos de fútbol — CC0
+- [Rangers_v_Tottenham_Hotspur_-_54202663229_(Archie_Gray).jpg](https://commons.wikimedia.org/wiki/File%3ARangers_v_Tottenham_Hotspur_-_54202663229_%28Archie_Gray%29.jpg) — Jim Easton — CC0
+- [Rangers_v_Tottenham_Hotspur_-_54202663229_(Mohamed_Diomande).jpg](https://commons.wikimedia.org/wiki/File%3ARangers_v_Tottenham_Hotspur_-_54202663229_%28Mohamed_Diomande%29.jpg) — Jim Easton — CC0
+- [Rani_Khedira_2023.jpg](https://commons.wikimedia.org/wiki/File%3ARani_Khedira_2023.jpg) — Nonametells — CC BY-SA 4.0
+- [Raolisoa_asse_sco_2425.png](https://commons.wikimedia.org/wiki/File%3ARaolisoa_asse_sco_2425.png) — Paté kroute — CC0
 - [Raphinha_Brazil_V_Morocco_13_June_2026-133_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARaphinha_Brazil_V_Morocco_13_June_2026-133_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Rasmus_Højlund_with_a_fan.jpg](https://commons.wikimedia.org/wiki/File%3ARasmus_H%C3%B8jlund_with_a_fan.jpg) — VietnamJ25 — CC0
+- [Rasmus_Nicolaisen_2022-01-19_1_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARasmus_Nicolaisen_2022-01-19_1_%28cropped%29.jpg) — Gaillac — CC BY-SA 4.0
+- [Raspadori_Nazionale.jpg](https://commons.wikimedia.org/wiki/File%3ARaspadori_Nazionale.jpg) — Aramis974 — CC BY-SA 4.0
 - [Raul-Asencio-Real-Madrid-2025.jpg](https://commons.wikimedia.org/wiki/File%3ARaul-Asencio-Real-Madrid-2025.jpg) — Junta de Andalucía — CC BY-SA 2.0
 - [Rayan_Aït-Nouri_playing_for_Algeria_in_2024.jpg](https://commons.wikimedia.org/wiki/File%3ARayan_A%C3%AFt-Nouri_playing_for_Algeria_in_2024.jpg) — Anneprudence — CC BY 4.0
+- [Rayan_Bamba.jpg](https://commons.wikimedia.org/wiki/File%3ARayan_Bamba.jpg) — Hypotypose1 — CC BY-SA 4.0
+- [Rayan_Brazil_V_Morocco_13_June_2026-142.jpg](https://commons.wikimedia.org/wiki/File%3ARayan_Brazil_V_Morocco_13_June_2026-142.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Rayan_Cherki_France_v_Norway_26_June_26-114.jpg](https://commons.wikimedia.org/wiki/File%3ARayan_Cherki_France_v_Norway_26_June_26-114.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Rayan_Raveloson.jpg](https://commons.wikimedia.org/wiki/File%3ARayan_Raveloson.jpg) — SonoGrazy — CC BY-SA 4.0
 - [Razvan_Marin_(cropped)_-_Sweden_vs_Romaina_23_March_2019.jpg](https://commons.wikimedia.org/wiki/File%3ARazvan_Marin_%28cropped%29_-_Sweden_vs_Romaina_23_March_2019.jpg) — Rolandhino1 — CC BY-SA 4.0
+- [Raúl_Moro_en_la_tienda_Movistar.jpg](https://commons.wikimedia.org/wiki/File%3ARa%C3%BAl_Moro_en_la_tienda_Movistar.jpg) — -jem- — CC BY-SA 4.0
+- [Real_Sociedad_-_Red_Bull_Salzburgo_121_(38496627030)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AReal_Sociedad_-_Red_Bull_Salzburgo_121_%2838496627030%29_%28cropped%29.jpg) — Giovanni Batista Rodriguez from San Sebastian-Donostia, España — CC BY-SA 2.0
+- [Real_Sociedad_-_Red_Bull_Salzburgo_52_(39408621605)_(cropped)_2.jpg](https://commons.wikimedia.org/wiki/File%3AReal_Sociedad_-_Red_Bull_Salzburgo_52_%2839408621605%29_%28cropped%29_2.jpg) — Giovanni Batista Rodriguez from San Sebastian-Donostia, España — CC BY-SA 2.0
 - [Real_Sociedad_-_Red_Bull_Salzburgo_62_(26433581918)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AReal_Sociedad_-_Red_Bull_Salzburgo_62_%2826433581918%29_%28cropped%29.jpg) — Giovanni Batista Rodriguez from San Sebastian-Donostia, España — CC BY-SA 2.0
+- [Real_Sociedad_-_Red_Bull_Salzburgo_73_(38496663510)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AReal_Sociedad_-_Red_Bull_Salzburgo_73_%2838496663510%29_%28cropped%29.jpg) — Giovanni Batista Rodriguez from San Sebastian-Donostia, España — CC BY-SA 2.0
+- [Real_Valladolid-Valencia_CF,_2019-05-18_(135)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AReal_Valladolid-Valencia_CF%2C_2019-05-18_%28135%29_%28cropped%29.jpg) — www.realvalladolid.es — CC BY-SA 4.0
+- [Real_Valladolid-Valencia_CF,_2019-05-18_(31)_(better_cropped).jpg](https://commons.wikimedia.org/wiki/File%3AReal_Valladolid-Valencia_CF%2C_2019-05-18_%2831%29_%28better_cropped%29.jpg) — www.realvalladolid.es — CC BY-SA 4.0
 - [Real_Valladolid_-_Rayo_Vallecano_2019-01-05_47_(cropped)_2.jpg](https://commons.wikimedia.org/wiki/File%3AReal_Valladolid_-_Rayo_Vallecano_2019-01-05_47_%28cropped%29_2.jpg) — www.realvalladolid.es — CC BY-SA 4.0
+- [Real_Valladolid_-_Rayo_Vallecano_2019-01-05_51_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AReal_Valladolid_-_Rayo_Vallecano_2019-01-05_51_%28cropped%29.jpg) — www.realvalladolid.es — CC BY-SA 4.0
+- [Recep_Uçar.jpg](https://commons.wikimedia.org/wiki/File%3ARecep_U%C3%A7ar.jpg) — Богдан Заяц — CC BY-SA 3.0
+- [Red_Star-Ajaccio,_26-08-2024,_Merwan_Ifnaoui_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARed_Star-Ajaccio%2C_26-08-2024%2C_Merwan_Ifnaoui_%28cropped%29.jpg) — Paul Vaurie — CC0
+- [Redouane_Halhal_France_v_Morocco_9_July_2026-134.jpg](https://commons.wikimedia.org/wiki/File%3ARedouane_Halhal_France_v_Morocco_9_July_2026-134.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Reece_James_England_v_Ghana_23_June_2026-248_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AReece_James_England_v_Ghana_23_June_2026-248_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Regan_Slater_17102026_(2)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARegan_Slater_17102026_%282%29_%28cropped%29.jpg) — Timmy96 — CC0
+- [Reinildo_Mandava.jpg](https://commons.wikimedia.org/wiki/File%3AReinildo_Mandava.jpg) — Timmy96 — CC BY-SA 4.0
 - [Renato_Nhaga_Galatasaray_20261123_(6)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3ARenato_Nhaga_Galatasaray_20261123_%286%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
 - [Renato_Veiga_USMNT_v_Portugal_Mar_31_2026-20.jpg](https://commons.wikimedia.org/wiki/File%3ARenato_Veiga_USMNT_v_Portugal_Mar_31_2026-20.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Renaud_Ripart_en_2022.jpg](https://commons.wikimedia.org/wiki/File%3ARenaud_Ripart_en_2022.jpg) — Fexedyte — CC BY-SA 4.0
 - [Ricardo_Pepi_Australia_v_USA_19_June_2026-51_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARicardo_Pepi_Australia_v_USA_19_June_2026-51_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Ricardo_Rodríguez_2018.jpg](https://commons.wikimedia.org/wiki/File%3ARicardo_Rodr%C3%ADguez_2018.jpg) — Антон Зайцев — CC BY-SA 3.0
+- [Riccardo_Ciervo_21_b_-_Frosinone_Calcio_-_MGP_6178_AF_crop.jpg](https://commons.wikimedia.org/wiki/File%3ARiccardo_Ciervo_21_b_-_Frosinone_Calcio_-_MGP_6178_AF_crop.jpg) — Antonio Fraioli — CC BY-SA 4.0
+- [Riccardo_Orsolini.jpg](https://commons.wikimedia.org/wiki/File%3ARiccardo_Orsolini.jpg) — Pietro Luca Cassarino — CC BY-SA 4.0
+- [Richarlison_é_homenageado_na_ALES_(10.July.2019)_08_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARicharlison_%C3%A9_homenageado_na_ALES_%2810.July.2019%29_08_%28cropped%29.jpg) — Assembleia Legislativa do Espírito Santo — CC BY 2.0
+- [Rico_Henry,_Brentford_F.C._footballer,_December_2025.jpg](https://commons.wikimedia.org/wiki/File%3ARico_Henry%2C_Brentford_F.C._footballer%2C_December_2025.jpg) — Timmy96 — CC0
+- [Ridgeciano_haps-1447005938.JPG](https://commons.wikimedia.org/wiki/File%3ARidgeciano_haps-1447005938.JPG) — Thijs Ruiter — CC BY-SA 4.0
 - [Ridle_Baku_2020-09-20_Fußball,_Männer,_1._Bundesliga,_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1394_by_Stepro_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARidle_Baku_2020-09-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1394_by_Stepro_%28cropped%29.jpg) — Original:  Steffen Prößdorf; Derivative work:  FMSky — CC BY-SA 4.0
 - [Rio_Ngumoha_04012026_(6).jpg](https://commons.wikimedia.org/wiki/File%3ARio_Ngumoha_04012026_%286%29.jpg) — Timmy96 — CC0
+- [Ritsu_Doan,_2019_AFC_Asian_Cup_1.jpg](https://commons.wikimedia.org/wiki/File%3ARitsu_Doan%2C_2019_AFC_Asian_Cup_1.jpg) — Amir Ostovari — CC BY 4.0
+- [Robert_Andrich,_2022-07-31,_Saisoneröffnung_Bayer_04,_Leverkusen_(1)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARobert_Andrich%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29_%28cropped%29.jpg) — Pyaet — CC BY-SA 4.0
+- [Robert_Skov,_Dinamarca_x_África_do_Sul_-_Olimpíadas_Rio_2016_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARobert_Skov%2C_Dinamarca_x_%C3%81frica_do_Sul_-_Olimp%C3%ADadas_Rio_2016_%28cropped%29.jpg) — Agência Brasília — CC BY 2.0
 - [Robert_Sánchez_FIFA_Club_World_Cup_final_extraction.jpg](https://commons.wikimedia.org/wiki/File%3ARobert_S%C3%A1nchez_FIFA_Club_World_Cup_final_extraction.jpg) — The White House — Public domain
+- [Roberto-d-aversa_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARoberto-d-aversa_%28cropped%29.jpg) — Cespu — CC BY-SA 4.0
+- [Roberto_Gagliardini_01.JPG](https://commons.wikimedia.org/wiki/File%3ARoberto_Gagliardini_01.JPG) — Ago76 — CC BY-SA 4.0
+- [Roberto_Piccoli_25072026_(2).jpg](https://commons.wikimedia.org/wiki/File%3ARoberto_Piccoli_25072026_%282%29.jpg) — Timmy96 — CC0
+- [Robin_Gosens_01_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARobin_Gosens_01_%28cropped%29.jpg) — Ago76 — CC BY-SA 4.0
 - [Robin_Le_Normand_2122.jpg](https://commons.wikimedia.org/wiki/File%3ARobin_Le_Normand_2122.jpg) — Basara001 — CC BY-SA 4.0
 - [Robin_Risser_France_v_Senegal_16_June_2026-403_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARobin_Risser_France_v_Senegal_16_June_2026-403_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Robin_Roefs_05092026_(1).jpg](https://commons.wikimedia.org/wiki/File%3ARobin_Roefs_05092026_%281%29.jpg) — Timmy96 — CC0
+- [Robinio_Vaz_2026.jpg](https://commons.wikimedia.org/wiki/File%3ARobinio_Vaz_2026.jpg) — Timmy96 — CC0
 - [Rodri_Argentina_v_Spain_19_July_2026-187_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARodri_Argentina_v_Spain_19_July_2026-187_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Rodrigo_Muniz_with_a_fan_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARodrigo_Muniz_with_a_fan_%28cropped%29.jpg) — Timmy96 — CC0
 - [Rodrigo_Riquelme_2020.png](https://commons.wikimedia.org/wiki/File%3ARodrigo_Riquelme_2020.png) — AFC Bournemouth — CC BY 3.0
 - [Rodrygo_2023_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARodrygo_2023_%28cropped%29.jpg) — Junta de Andalucía — CC BY-SA 2.0
 - [Romain_Perraud.jpg](https://commons.wikimedia.org/wiki/File%3ARomain_Perraud.jpg) — Антон Зайцев — CC BY-SA 3.0
+- [Romainemundlesafcplayerawards.jpg](https://commons.wikimedia.org/wiki/File%3ARomainemundlesafcplayerawards.jpg) — Loaf 1212 — CC BY 4.0
 - [Romano_postema-1688593099.jpg](https://commons.wikimedia.org/wiki/File%3ARomano_postema-1688593099.jpg) — Bé Speelman — CC BY-SA 4.0
 - [Romelu_Lukaku_Belgium_v_USA_6_July_2026-038.jpg](https://commons.wikimedia.org/wiki/File%3ARomelu_Lukaku_Belgium_v_USA_6_July_2026-038.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Roméo_Lavia_20042025_(1)_cropped.jpg](https://commons.wikimedia.org/wiki/File%3ARom%C3%A9o_Lavia_20042025_%281%29_cropped.jpg) — Timmy96 — CC0
+- [Ron-Robert_Zieler.jpg](https://commons.wikimedia.org/wiki/File%3ARon-Robert_Zieler.jpg) — Jeollo von https://www.vfb-exklusiv.de — CC BY-SA 3.0
+- [Rongier_asse_om_2425.png](https://commons.wikimedia.org/wiki/File%3ARongier_asse_om_2425.png) — Paté kroute — CC0
 - [Roony_Bardghji,_Vejle_Boldklub_-_FC_København,_29._July_2023_-_opvarmning_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARoony_Bardghji%2C_Vejle_Boldklub_-_FC_K%C3%B8benhavn%2C_29._July_2023_-_opvarmning_%28cropped%29.jpg) — Thomas Dahlstrøm Nielsen — CC BY-SA 4.0
+- [Ros-che_25.jpg](https://commons.wikimedia.org/wiki/File%3ARos-che_25.jpg) — Дмитрий Садовников — CC BY-SA 3.0
 - [Rosario_asse_ogcn_2425.png](https://commons.wikimedia.org/wiki/File%3ARosario_asse_ogcn_2425.png) — Paté kroute — CC0
 - [Ross_Barkley_in_2019.jpg](https://commons.wikimedia.org/wiki/File%3ARoss_Barkley_in_2019.jpg) — https://www.flickr.com/photos/cfcunofficial/ — CC BY-SA 2.0
+- [Rouault_2022-01-19_3_(cropped_bust).jpg](https://commons.wikimedia.org/wiki/File%3ARouault_2022-01-19_3_%28cropped_bust%29.jpg) — Gaillac — CC BY-SA 4.0
+- [Rowe_asse_om_2425.png](https://commons.wikimedia.org/wiki/File%3ARowe_asse_om_2425.png) — Paté kroute — CC0
+- [RubenAmorim4.png](https://commons.wikimedia.org/wiki/File%3ARubenAmorim4.png) — Agência Lusa — CC BY 3.0
 - [Ruben_Dias_Croatia_v_Portugal_2_July_2026-228_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARuben_Dias_Croatia_v_Portugal_2_July_2026-228_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Ruben_Kluivert_1_(06-09-2022).jpg](https://commons.wikimedia.org/wiki/File%3ARuben_Kluivert_1_%2806-09-2022%29.jpg) — Niels98 — CC BY-SA 4.0
+- [Ruben_Loftus-Cheek_2018-06-13_1.jpg](https://commons.wikimedia.org/wiki/File%3ARuben_Loftus-Cheek_2018-06-13_1.jpg) — Кирилл Венедиктов — CC BY-SA 3.0
+- [Ruben_Vargas_SFV_2019.jpg](https://commons.wikimedia.org/wiki/File%3ARuben_Vargas_SFV_2019.jpg) — Schweizerischer Fussballverband (SFV / ASF) — CC BY 3.0
 - [Ruben_van_Bommel.jpg](https://commons.wikimedia.org/wiki/File%3ARuben_van_Bommel.jpg) — Carlo Bruil Fotografie — CC BY 2.0
+- [Rubén_García_Alcorcón-RSG_2017-18.jpg](https://commons.wikimedia.org/wiki/File%3ARub%C3%A9n_Garc%C3%ADa_Alcorc%C3%B3n-RSG_2017-18.jpg) — Zarz — CC BY-SA 4.0
 - [Rui_Silva_USMNT_v_Portugal_Mar_31_2026-14_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARui_Silva_USMNT_v_Portugal_Mar_31_2026-14_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Ryan_Christie_Scotland_v_Bolivia_6_June_2026-33.jpg](https://commons.wikimedia.org/wiki/File%3ARyan_Christie_Scotland_v_Bolivia_6_June_2026-33.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Ryan_Giles_17102026_(2)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARyan_Giles_17102026_%282%29_%28cropped%29.jpg) — Timmy96 — CC0
+- [Ryan_Sessegnon.jpg](https://commons.wikimedia.org/wiki/File%3ARyan_Sessegnon.jpg) — Timmy96 — CC BY-SA 4.0
+- [Ryan_Yates.jpg](https://commons.wikimedia.org/wiki/File%3ARyan_Yates.jpg) — Nottingham Forest F.C. — CC0
+- [Régis_Le_Bris_05092026_(1).jpg](https://commons.wikimedia.org/wiki/File%3AR%C3%A9gis_Le_Bris_05092026_%281%29.jpg) — Timmy96 — CC0
+- [SAMETAKAYDİN_4.jpg](https://commons.wikimedia.org/wiki/File%3ASAMETAKAYD%C4%B0N_4.jpg) — http://www.keciorengucu.org.tr/tr/futbolcular-4/samet-akaydin-485.html — CC BY-SA 4.0
+- [SD_Negreira_-_Real_Sociedad,_Copa_do_Rei_2025-26_06_-_Umar_Sadiq.jpg](https://commons.wikimedia.org/wiki/File%3ASD_Negreira_-_Real_Sociedad%2C_Copa_do_Rei_2025-26_06_-_Umar_Sadiq.jpg) — Estevoaei — CC BY-SA 4.0
+- [SD_Negreira_-_Real_Sociedad,_Copa_do_Rei_2025-26_12_(Odriozola).jpg](https://commons.wikimedia.org/wiki/File%3ASD_Negreira_-_Real_Sociedad%2C_Copa_do_Rei_2025-26_12_%28Odriozola%29.jpg) — Estevoaei — CC BY-SA 4.0
+- [SD_Negreira_-_Real_Sociedad,_Copa_do_Rei_2025-26_12_(Turrientes).jpg](https://commons.wikimedia.org/wiki/File%3ASD_Negreira_-_Real_Sociedad%2C_Copa_do_Rei_2025-26_12_%28Turrientes%29.jpg) — Estevoaei — CC BY-SA 4.0
 - [SK_Slavia_Praha_20261019_(13)_(Oskar_Kubiak).JPG](https://commons.wikimedia.org/wiki/File%3ASK_Slavia_Praha_20261019_%2813%29_%28Oskar_Kubiak%29.JPG) — User:Zafer — CC BY-SA 4.0
 - [SK_Slavia_Praha_20261019_(15)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3ASK_Slavia_Praha_20261019_%2815%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
 - [SK_Slavia_Praha_20261019_(17)_(Wiktor_Nowak).JPG](https://commons.wikimedia.org/wiki/File%3ASK_Slavia_Praha_20261019_%2817%29_%28Wiktor_Nowak%29.JPG) — User:Zafer — CC BY-SA 4.0
@@ -622,118 +1903,340 @@ Oyuncu ve hoca fotoğrafları Wikimedia Commons / Wikipedia'dan alınmıştır; 
 - [SK_Slavia_Praha_20261019_(24)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3ASK_Slavia_Praha_20261019_%2824%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
 - [SK_Slavia_Praha_20261019_(5)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3ASK_Slavia_Praha_20261019_%285%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
 - [SK_Slavia_Praha_20261019_(8)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3ASK_Slavia_Praha_20261019_%288%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [SM-AB_2018_(15)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ASM-AB_2018_%2815%29_%28cropped%29.jpg) — Дмитрий Садовников — CC BY-SA 3.0
 - [SM-RV_(4).jpg](https://commons.wikimedia.org/wiki/File%3ASM-RV_%284%29.jpg) — Антон Зайцев — CC BY-SA 3.0
+- [SM-Rangers18_(16).jpg](https://commons.wikimedia.org/wiki/File%3ASM-Rangers18_%2816%29.jpg) — Антон Зайцев — CC BY-SA 3.0
+- [SM_Caen_vs_UNFP,_July_30th_2016_-_Jean-Victor_Makengo_1.jpg](https://commons.wikimedia.org/wiki/File%3ASM_Caen_vs_UNFP%2C_July_30th_2016_-_Jean-Victor_Makengo_1.jpg) — S. Plaine — CC BY-SA 4.0
+- [Saba_Goglichidze_03042026_(2).jpg](https://commons.wikimedia.org/wiki/File%3ASaba_Goglichidze_03042026_%282%29.jpg) — Timmy96 — CC0
+- [Saba_Sazonov_2022.jpg](https://commons.wikimedia.org/wiki/File%3ASaba_Sazonov_2022.jpg) — Екатерина Лаут — CC BY-SA 3.0
+- [Sabiri.jpg](https://commons.wikimedia.org/wiki/File%3ASabiri.jpg) — Mohammed Ayman Nechchad — CC BY-SA 4.0
 - [Safonov_asse_psg_2425.png](https://commons.wikimedia.org/wiki/File%3ASafonov_asse_psg_2425.png) — Paté kroute — CC0
+- [Sagnan_asse_mhsc_2425.png](https://commons.wikimedia.org/wiki/File%3ASagnan_asse_mhsc_2425.png) — Paté kroute — CC0
+- [Salih_Uçan_20231008_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ASalih_U%C3%A7an_20231008_%28cropped%29.jpg) — Beşiktaş JK — CC BY 2.0
+- [Salisu_asse_asm_2425.png](https://commons.wikimedia.org/wiki/File%3ASalisu_asse_asm_2425.png) — Paté kroute — CC0
 - [Sallaiirl.jpg](https://commons.wikimedia.org/wiki/File%3ASallaiirl.jpg) — mlsz.hu – the official website of the Hungarian Football Federation — Attribution
 - [Saltnes.jpg](https://commons.wikimedia.org/wiki/File%3ASaltnes.jpg) — Jørn Sund-Henriksen — CC BY-SA 4.0
 - [Sam_Beukema_La_Gazzetta_dello_Sport_2025.png](https://commons.wikimedia.org/wiki/File%3ASam_Beukema_La_Gazzetta_dello_Sport_2025.png) — La Gazzetta dello Sport — CC BY 3.0
+- [Samir_El_Mourabet_vs_Paraguay_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ASamir_El_Mourabet_vs_Paraguay_%28cropped%29.jpg) — Abdelali Bentarki — CC BY 4.0
+- [Samsunspor-Kocaelispor_maçı_(24.1.26)_takım_fotoğrafı_(Elayis_Tavsan).jpg](https://commons.wikimedia.org/wiki/File%3ASamsunspor-Kocaelispor_ma%C3%A7%C4%B1_%2824.1.26%29_tak%C4%B1m_foto%C4%9Fraf%C4%B1_%28Elayis_Tavsan%29.jpg) — Samsunspor — CC BY 4.0
+- [Samsunspor-Kocaelispor_maçı_(24.1.26)_takım_fotoğrafı_(Jaurès_Assoumou).jpg](https://commons.wikimedia.org/wiki/File%3ASamsunspor-Kocaelispor_ma%C3%A7%C4%B1_%2824.1.26%29_tak%C4%B1m_foto%C4%9Fraf%C4%B1_%28Jaur%C3%A8s_Assoumou%29.jpg) — Samsunspor — CC BY 4.0
+- [Samsunspor-Kocaelispor_maçı_(24.1.26)_takım_fotoğrafı_(Okan_Kocuk).jpg](https://commons.wikimedia.org/wiki/File%3ASamsunspor-Kocaelispor_ma%C3%A7%C4%B1_%2824.1.26%29_tak%C4%B1m_foto%C4%9Fraf%C4%B1_%28Okan_Kocuk%29.jpg) — Samsunspor — CC BY 4.0
+- [Samuel_Chukwueze_01112025_(1).jpg](https://commons.wikimedia.org/wiki/File%3ASamuel_Chukwueze_01112025_%281%29.jpg) — Timmy96 — CC0
+- [Samuel_Yohou_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ASamuel_Yohou_%28cropped%29.jpg) — Supporterhéninois — CC0
+- [Sander_Berge_France_v_Norway_26_June_26-025.jpg](https://commons.wikimedia.org/wiki/File%3ASander_Berge_France_v_Norway_26_June_26-025.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Sander_Tangvik_Morocco_v_Norway_7_June_2026-46.jpg](https://commons.wikimedia.org/wiki/File%3ASander_Tangvik_Morocco_v_Norway_7_June_2026-46.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Sandi_Lovric.jpg](https://commons.wikimedia.org/wiki/File%3ASandi_Lovric.jpg) — Антон Зайцев — CC BY-SA 3.0
+- [Sangui_asse_sr_2425.png](https://commons.wikimedia.org/wiki/File%3ASangui_asse_sr_2425.png) — Paté kroute — CC0
 - [Santiago_Castro.jpg](https://commons.wikimedia.org/wiki/File%3ASantiago_Castro.jpg) — Pietro Luca Cassarino — CC BY-SA 4.0
 - [Santiago_Giménez.png](https://commons.wikimedia.org/wiki/File%3ASantiago_Gim%C3%A9nez.png) — Selección Nacional de México — CC BY 3.0
+- [Santiago_Hidalgo.png](https://commons.wikimedia.org/wiki/File%3ASantiago_Hidalgo.png) — Stbann — CC0
 - [Santos_asse_rcsa_2425.jpg](https://commons.wikimedia.org/wiki/File%3ASantos_asse_rcsa_2425.jpg) — Paté kroute — CC0
+- [Sarr_asse_rcsa_2425.jpg](https://commons.wikimedia.org/wiki/File%3ASarr_asse_rcsa_2425.jpg) — Paté kroute — CC0
+- [Sasa_Lukic_190926.jpg](https://commons.wikimedia.org/wiki/File%3ASasa_Lukic_190926.jpg) — COYB123 — CC BY 4.0
 - [Sasa_kalajdzic.jpg](https://commons.wikimedia.org/wiki/File%3ASasa_kalajdzic.jpg) — Jeollo von VfB-exklusiv.de — CC BY-SA 3.0
 - [Saudi_Arabia_v_Oman_(2)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ASaudi_Arabia_v_Oman_%282%29_%28cropped%29.jpg) — Foad Ashtari — CC BY 4.0
+- [Scamacca.jpeg](https://commons.wikimedia.org/wiki/File%3AScamacca.jpeg) — Egghead06 — CC BY-SA 4.0
+- [Schäfer_2022.jpg](https://commons.wikimedia.org/wiki/File%3ASch%C3%A4fer_2022.jpg) — mlsz.hu – the official website of the Hungarian Football Federation — Attribution
 - [Scott_McTominay_Scotland_v_Bolivia_6_June_2026-41.jpg](https://commons.wikimedia.org/wiki/File%3AScott_McTominay_Scotland_v_Bolivia_6_June_2026-41.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Sean_Longstaff_2021-08-07_1.jpg](https://commons.wikimedia.org/wiki/File%3ASean_Longstaff_2021-08-07_1.jpg) — Mattythewhite — CC BY-SA 4.0
+- [Sean_Steur_07112026_(1).jpg](https://commons.wikimedia.org/wiki/File%3ASean_Steur_07112026_%281%29.jpg) — Timmy96 — CC0
+- [Sebastiaan_Bornauw_01-_VfL_Wolfsburg_(2024)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ASebastiaan_Bornauw_01-_VfL_Wolfsburg_%282024%29_%28cropped%29.jpg) — anderlecht-online.be — CC BY-SA 4.0
+- [Sebastian_Szymanski.jpg](https://commons.wikimedia.org/wiki/File%3ASebastian_Szymanski.jpg) — Jacek Stanislawek — CC BY-SA 4.0
 - [Sebastian_hoeness.jpg](https://commons.wikimedia.org/wiki/File%3ASebastian_hoeness.jpg) — Jeollo von VfB-exklusiv.de — CC BY 4.0
+- [Sebastiano_Desplanches.jpg](https://commons.wikimedia.org/wiki/File%3ASebastiano_Desplanches.jpg) — Jimmy Baikovicius from Montevideo, Uruguay — CC BY-SA 2.0
+- [Sebastián_Cáceres.jpg](https://commons.wikimedia.org/wiki/File%3ASebasti%C3%A1n_C%C3%A1ceres.jpg) — Club Santos Laguna — CC BY 3.0
+- [Sebulonsen_(2022).jpg](https://commons.wikimedia.org/wiki/File%3ASebulonsen_%282022%29.jpg) — 3point.dk — CC BY 3.0
 - [Seko_Fofana_Cote_D'Ivoire_v_Ecuador_14_June_2026-48.jpg](https://commons.wikimedia.org/wiki/File%3ASeko_Fofana_Cote_D%27Ivoire_v_Ecuador_14_June_2026-48.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Sekou-mara-by-malost-2022.jpg](https://commons.wikimedia.org/wiki/File%3ASekou-mara-by-malost-2022.jpg) — Malost — CC BY-SA 4.0
+- [Selcuk-inan-3132750.jpg](https://commons.wikimedia.org/wiki/File%3ASelcuk-inan-3132750.jpg) — senolsengul — CC0
 - [Sem_steijn-1672745571.jpg](https://commons.wikimedia.org/wiki/File%3ASem_steijn-1672745571.jpg) — Hans Reefman — CC BY-SA 4.0
+- [Semi_Ajayi_2026.jpg](https://commons.wikimedia.org/wiki/File%3ASemi_Ajayi_2026.jpg) — Timmy96 — CC0
+- [Semih_Kılıçsoy_20240803.jpg](https://commons.wikimedia.org/wiki/File%3ASemih_K%C4%B1l%C4%B1%C3%A7soy_20240803.jpg) — Beşiktaş JK — CC BY 2.0
 - [Senne_Lammens_USMNT_v_Belgium_Mar_28_2026-98_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ASenne_Lammens_USMNT_v_Belgium_Mar_28_2026-98_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Sepp_van_den_Berg_and_Nathan_Collins_29112025_(2)_(Sepp_van_den_Berg).jpg](https://commons.wikimedia.org/wiki/File%3ASepp_van_den_Berg_and_Nathan_Collins_29112025_%282%29_%28Sepp_van_den_Berg%29.jpg) — Timmy96 — CC0
+- [Serdar_Dursun_Persepolis_ACL.jpg](https://commons.wikimedia.org/wiki/File%3ASerdar_Dursun_Persepolis_ACL.jpg) — MEHR, Foas Ashtari — CC BY 4.0
 - [Serge_Gnabry_WC2022.jpg](https://commons.wikimedia.org/wiki/File%3ASerge_Gnabry_WC2022.jpg) — حسین ظهروند — CC BY-SA 4.0
 - [Sergino_Dest_Australia_v_USA_19_June_2026-50.jpg](https://commons.wikimedia.org/wiki/File%3ASergino_Dest_Australia_v_USA_19_June_2026-50.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Sergio-Gomez-2023.jpg](https://commons.wikimedia.org/wiki/File%3ASergio-Gomez-2023.jpg) — pantkiewicz — CC BY-SA 2.0
 - [Serhou_Guirassy_2024_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ASerhou_Guirassy_2024_%28cropped%29.jpg) — feguifoot — Public domain
 - [Setford_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ASetford_%28cropped%29.jpg) — Arashnoroozi — CC BY-SA 4.0
+- [Shea_Charles_17102026_(2).jpg](https://commons.wikimedia.org/wiki/File%3AShea_Charles_17102026_%282%29.jpg) — Timmy96 — CC0
 - [Shea_Lacey.jpg](https://commons.wikimedia.org/wiki/File%3AShea_Lacey.jpg) — Jahrenvisuals — CC BY 4.0
+- [Sheraldo_Becker_(2018).jpg](https://commons.wikimedia.org/wiki/File%3ASheraldo_Becker_%282018%29.jpg) — Richard Mulder — CC BY-SA 3.0
+- [Sidibé_asse_tfc_2425.png](https://commons.wikimedia.org/wiki/File%3ASidib%C3%A9_asse_tfc_2425.png) — Paté kroute — CC0
+- [Sidiki_Chérif_26_Fenerbahçe_20260805_(4).JPG](https://commons.wikimedia.org/wiki/File%3ASidiki_Ch%C3%A9rif_26_Fenerbah%C3%A7e_20260805_%284%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Sidny_Lopes_Cabral.png](https://commons.wikimedia.org/wiki/File%3ASidny_Lopes_Cabral.png) — VictorInLA — CC0
+- [Silas_Katompa_Mvumpa.jpg](https://commons.wikimedia.org/wiki/File%3ASilas_Katompa_Mvumpa.jpg) — Jeollo von VfB-exklusiv.de — CC BY 3.0
+- [Sima-Suso-2025.jpg](https://commons.wikimedia.org/wiki/File%3ASima-Suso-2025.jpg) — Fuguito — CC BY-SA 4.0
 - [Sima_asse_sb_2425.png](https://commons.wikimedia.org/wiki/File%3ASima_asse_sb_2425.png) — Paté kroute — CC0
 - [Simen_Kvia-Egeskog_26_Viking_FK_UECL_20250813_(2).jpg](https://commons.wikimedia.org/wiki/File%3ASimen_Kvia-Egeskog_26_Viking_FK_UECL_20250813_%282%29.jpg) — Zafer — CC BY 4.0
+- [Simon_Moore_05092026_(1).jpg](https://commons.wikimedia.org/wiki/File%3ASimon_Moore_05092026_%281%29.jpg) — Timmy96 — CC0
+- [Simon_asse_fcn_2425.png](https://commons.wikimedia.org/wiki/File%3ASimon_asse_fcn_2425.png) — Paté kroute — CC0
+- [Sinayoko_aja_asse_2425.png](https://commons.wikimedia.org/wiki/File%3ASinayoko_aja_asse_2425.png) — Paté kroute — CC0
+- [Sinclair_Armstrong.png](https://commons.wikimedia.org/wiki/File%3ASinclair_Armstrong.png) — MilesaMFC — CC0
+- [Sindre_Walle_Eghli.png](https://commons.wikimedia.org/wiki/File%3ASindre_Walle_Eghli.png) — MilesaMFC — CC0
+- [Skarke,_Tim_Heidenheim_17-18_WP.jpg](https://commons.wikimedia.org/wiki/File%3ASkarke%2C_Tim_Heidenheim_17-18_WP.jpg) — Northside — CC BY-SA 3.0
 - [Sondre_Auklend_IMG_5210.jpg](https://commons.wikimedia.org/wiki/File%3ASondre_Auklend_IMG_5210.jpg) — Kristoffer Sørdal — CC BY-SA 4.0
 - [Sondre_Bjørshol_18_Viking_FK_UECL_20250813_(1).jpg](https://commons.wikimedia.org/wiki/File%3ASondre_Bj%C3%B8rshol_18_Viking_FK_UECL_20250813_%281%29.jpg) — Zafer — CC BY 4.0
+- [Sontje_Hansen_16082025_(1).jpg](https://commons.wikimedia.org/wiki/File%3ASontje_Hansen_16082025_%281%29.jpg) — Timmy96 — CC0
+- [Sortie_des_vestiaires_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ASortie_des_vestiaires_%28cropped%29.jpg) — Happiraphael — CC BY-SA 4.0
 - [Soulé_ASRoma_2025_(cropped).jpeg](https://commons.wikimedia.org/wiki/File%3ASoul%C3%A9_ASRoma_2025_%28cropped%29.jpeg) — Original:  LittleWhites / Derivative work:  Danyele — CC BY-SA 4.0
 - [Sparta_-_Go_Ahead_Eagles_-_53478974060_(Nick_Olij).jpg](https://commons.wikimedia.org/wiki/File%3ASparta_-_Go_Ahead_Eagles_-_53478974060_%28Nick_Olij%29.jpg) — Carlo Bruil Fotografie — CC BY 2.0
+- [Spartak-aek-15_—_копия_(3).jpg](https://commons.wikimedia.org/wiki/File%3ASpartak-aek-15_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%283%29.jpg) — Дмитрий Голубович — CC BY-SA 3.0
 - [St._Louis_City_vs_Aston_Villa_(Jul_2025)_06_(Ian_Maatsen).jpg](https://commons.wikimedia.org/wiki/File%3ASt._Louis_City_vs_Aston_Villa_%28Jul_2025%29_06_%28Ian_Maatsen%29.jpg) — u/reepers_hellcat — CC BY 4.0
+- [St._stoilov.jpg](https://commons.wikimedia.org/wiki/File%3ASt._stoilov.jpg) — Biser Todorov — CC BY 4.0
+- [Stade_rennais_vs_SM_Caen,_July_22nd_2017_-_Traoré_(1).jpg](https://commons.wikimedia.org/wiki/File%3AStade_rennais_vs_SM_Caen%2C_July_22nd_2017_-_Traor%C3%A9_%281%29.jpg) — S. Plaine — CC BY-SA 4.0
 - [Stanislav_Lobotka_2021.jpg](https://commons.wikimedia.org/wiki/File%3AStanislav_Lobotka_2021.jpg) — Антон Зайцев — CC BY-SA 3.0
 - [Stas_Pokatilov,_Kazakstan_footballer_(goalkeeper),_november_2018.jpg](https://commons.wikimedia.org/wiki/File%3AStas_Pokatilov%2C_Kazakstan_footballer_%28goalkeeper%29%2C_november_2018.jpg) — МаратД — CC BY-SA 4.0
+- [Stefano_Turati_22_-_Frosinone_Calcio_-_MGP_4533_AF.jpg](https://commons.wikimedia.org/wiki/File%3AStefano_Turati_22_-_Frosinone_Calcio_-_MGP_4533_AF.jpg) — Antonio Fraioli — CC BY-SA 4.0
+- [Steven_Benda_06042025_(3).jpg](https://commons.wikimedia.org/wiki/File%3ASteven_Benda_06042025_%283%29.jpg) — Timmy96 — CC0
+- [Strahinja_Eraković.jpg](https://commons.wikimedia.org/wiki/File%3AStrahinja_Erakovi%C4%87.jpg) — MikerCZV — CC BY-SA 4.0
 - [Strømsgodset_v_Rosenborg_BK,_29_March_2025_(48)_(Sverre_Nypan).jpg](https://commons.wikimedia.org/wiki/File%3AStr%C3%B8msgodset_v_Rosenborg_BK%2C_29_March_2025_%2848%29_%28Sverre_Nypan%29.jpg) — Ssu — CC BY-SA 4.0
+- [Suzuki_(2023).png](https://commons.wikimedia.org/wiki/File%3ASuzuki_%282023%29.png) — 3point.dk — CC BY 3.0
+- [Sven_Botman_24052026_(6)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ASven_Botman_24052026_%286%29_%28cropped%29.jpg) — Timmy96 — CC0
 - [Sven_Mijnans.jpg](https://commons.wikimedia.org/wiki/File%3ASven_Mijnans.jpg) — Carlo Bruil Fotografie — CC BY 2.0
+- [Sweden-Slovenia_Nations_League_2022-09-27_17_Kulusevski_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ASweden-Slovenia_Nations_League_2022-09-27_17_Kulusevski_%28cropped%29.jpg) — Original:  Rolandhino1 / Derivative work:  Danyele — CC BY-SA 4.0
 - [Sweden_-_Greece22_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ASweden_-_Greece22_%28cropped%29.jpg) — Mikael Hervestad — CC BY-SA 4.0
+- [Sweden_-_Greece27_(Konstantinos_Tzolakis)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ASweden_-_Greece27_%28Konstantinos_Tzolakis%29_%28cropped%29.jpg) — Mikael Hervestad — CC BY-SA 4.0
+- [Sweden_-_Greece9_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ASweden_-_Greece9_%28cropped%29.jpg) — Mikael Hervestad — CC BY-SA 4.0
+- [Sweden_–_Moldova_(U21),_13_October_2023_20_(Noel_Törnqvist).jpg](https://commons.wikimedia.org/wiki/File%3ASweden_%E2%80%93_Moldova_%28U21%29%2C_13_October_2023_20_%28Noel_T%C3%B6rnqvist%29.jpg) — aikioniemiss — Public domain
+- [Sweden_–_Moldova_(U21),_13_October_2023_68_(Joe_Mendes).jpg](https://commons.wikimedia.org/wiki/File%3ASweden_%E2%80%93_Moldova_%28U21%29%2C_13_October_2023_68_%28Joe_Mendes%29.jpg) — aikioniemiss — Public domain
+- [Sylla_asse_rcsa_2425.jpg](https://commons.wikimedia.org/wiki/File%3ASylla_asse_rcsa_2425.jpg) — Paté kroute — CC0
 - [SÉRIE_A_-_PALMEIRAS_0_X_2_ATHLETICO_PARANAENSE_-_Rômulo_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AS%C3%89RIE_A_-_PALMEIRAS_0_X_2_ATHLETICO_PARANAENSE_-_R%C3%B4mulo_%28cropped%29.jpg) — SOCCER DIGITAL — Public domain
 - [Série_A1_Bragantino_1x0_Corinthians_(52632859764)_-_Natan.jpg](https://commons.wikimedia.org/wiki/File%3AS%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852632859764%29_-_Natan.jpg) — SOCCER DIGITAL — PDM-owner
+- [TFC-FC_Metz_(2023-10-01)_Aron_Dønnum_contrôle_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ATFC-FC_Metz_%282023-10-01%29_Aron_D%C3%B8nnum_contr%C3%B4le_%28cropped%29.jpg) — Gaillac — CC BY-SA 4.0
+- [TFC_players_on_Fan_days_-_Gboho_(cropped)_-_1.jpg](https://commons.wikimedia.org/wiki/File%3ATFC_players_on_Fan_days_-_Gboho_%28cropped%29_-_1.jpg) — Gaillac — CC0
+- [TRABZONSPOR_2025-2026_İLK_MAÇ_İLK_11_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ATRABZONSPOR_2025-2026_%C4%B0LK_MA%C3%87_%C4%B0LK_11_%28cropped%29.jpg) — Şadi Akdoğan — CC BY 4.0
 - [Tajon_Buchanan_Canada_v_Qatar_18_June_2026-094.jpg](https://commons.wikimedia.org/wiki/File%3ATajon_Buchanan_Canada_v_Qatar_18_June_2026-094.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Takefusa_Kubo.jpg](https://commons.wikimedia.org/wiki/File%3ATakefusa_Kubo.jpg) — Ali Mohammed Mahdi — CC BY-SA 4.0
+- [Takehiro_Tomiyasu_2026.JPG](https://commons.wikimedia.org/wiki/File%3ATakehiro_Tomiyasu_2026.JPG) — Hans Reefman — CC BY-SA 4.0
+- [Tanguy_Coulibaly_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ATanguy_Coulibaly_%28cropped%29.jpg) — Samsunspor — CC BY 4.0
 - [Tani_Oluwaseyi_Canada_v_Qatar_18_June_2026-024.jpg](https://commons.wikimedia.org/wiki/File%3ATani_Oluwaseyi_Canada_v_Qatar_18_June_2026-024.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Tanner_Tessmann_USMNT_v_Belgium_Mar_28_2026-82_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ATanner_Tessmann_USMNT_v_Belgium_Mar_28_2026-82_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Tarık_Çetin_13_Fenerbahçe_20260805_(6).JPG](https://commons.wikimedia.org/wiki/File%3ATar%C4%B1k_%C3%87etin_13_Fenerbah%C3%A7e_20260805_%286%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Tatshurio_Sakamoto.png](https://commons.wikimedia.org/wiki/File%3ATatshurio_Sakamoto.png) — MilesaMFC — CC0
+- [Tayfur_Bingöl_20231008_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ATayfur_Bing%C3%B6l_20231008_%28cropped%29.jpg) — Beşiktaş JK — CC BY 2.0
 - [Taylor_Harwood-Bellis_22122024_(2).jpg](https://commons.wikimedia.org/wiki/File%3ATaylor_Harwood-Bellis_22122024_%282%29.jpg) — Timmy96 — CC0
+- [Tayyip_Talha_Sanuç_in_2023_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ATayyip_Talha_Sanu%C3%A7_in_2023_%28cropped%29.jpg) — Beşiktaş JK — CC BY 2.0
 - [Team_Brazil_at_2026_FIFA_World_Cup_by_YantsImages_(Endrick).jpg](https://commons.wikimedia.org/wiki/File%3ATeam_Brazil_at_2026_FIFA_World_Cup_by_YantsImages_%28Endrick%29.jpg) — YantsImages — CC BY-SA 4.0
+- [Team_Brazil_at_2026_FIFA_World_Cup_by_YantsImages_(Éderson_Silva)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ATeam_Brazil_at_2026_FIFA_World_Cup_by_YantsImages_%28%C3%89derson_Silva%29_%28cropped%29.jpg) — YantsImages — CC BY-SA 4.0
+- [Terem_Moffi.jpg](https://commons.wikimedia.org/wiki/File%3ATerem_Moffi.jpg) — Sese le Merlu — CC BY-SA 4.0
+- [Testspiel_Rasenballsport_Leipzig_gegen_FC_Liefering_(9.August_2016)_03.jpg](https://commons.wikimedia.org/wiki/File%3ATestspiel_Rasenballsport_Leipzig_gegen_FC_Liefering_%289.August_2016%29_03.jpg) — Werner100359 — CC BY-SA 4.0
+- [Tete_Morente_2025.jpg](https://commons.wikimedia.org/wiki/File%3ATete_Morente_2025.jpg) — Giangiacomo Toma — CC BY 4.0
+- [Teun_Koopmeiners_Manchester_United_v_Atalanta_BC,_20_October_2021_(12)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ATeun_Koopmeiners_Manchester_United_v_Atalanta_BC%2C_20_October_2021_%2812%29_%28cropped%29.jpg) — Ardfern — CC BY-SA 4.0
+- [Teze_asse_asm_2425.png](https://commons.wikimedia.org/wiki/File%3ATeze_asse_asm_2425.png) — Paté kroute — CC0
 - [Thibaut_Courtois_Belgium_v_USA_6_July_2026-076_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AThibaut_Courtois_Belgium_v_USA_6_July_2026-076_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Thierry_Correia_2019.png](https://commons.wikimedia.org/wiki/File%3AThierry_Correia_2019.png) — Valencia CF — CC BY 3.0
+- [Thomas-Reis-2025-05-01.jpg](https://commons.wikimedia.org/wiki/File%3AThomas-Reis-2025-05-01.jpg) — Anlztrk — CC BY 4.0
+- [Thomas_Lemar.jpg](https://commons.wikimedia.org/wiki/File%3AThomas_Lemar.jpg) — Кирилл Венедиктов — CC BY-SA 3.0
+- [Thomas_Meunier_USMNT_v_Belgium_Mar_28_2026-16_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AThomas_Meunier_USMNT_v_Belgium_Mar_28_2026-16_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Thomas_asse_fcn_2425.png](https://commons.wikimedia.org/wiki/File%3AThomas_asse_fcn_2425.png) — Paté kroute — CC0
+- [Théo_Le_Bris.jpg](https://commons.wikimedia.org/wiki/File%3ATh%C3%A9o_Le_Bris.jpg) — Yoslo30 — CC0
 - [Tiago_tomas.jpg](https://commons.wikimedia.org/wiki/File%3ATiago_tomas.jpg) — Jeollo von VfB-exklusiv.de — CC BY 3.0
+- [Tigges,_Steffen_Osnabrück_15-16_WP_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ATigges%2C_Steffen_Osnabr%C3%BCck_15-16_WP_%28cropped%29.jpg) — Northside — CC BY-SA 3.0
 - [Tigran_Barseghyan_YantsImages_-_Asatur_Yesayants_637_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ATigran_Barseghyan_YantsImages_-_Asatur_Yesayants_637_%28cropped%29.jpg) — YantsImages — CC BY-SA 4.0
+- [Tijjani_Noslin.jpg](https://commons.wikimedia.org/wiki/File%3ATijjani_Noslin.jpg) — Carlo Bruil Fotografie — CC BY 2.0
+- [Tim_Iroegbunam_2026.jpg](https://commons.wikimedia.org/wiki/File%3ATim_Iroegbunam_2026.jpg) — Timmy96 — CC0
+- [Tim_Jabol-Folcarelli_Ajaccio_2023.jpg](https://commons.wikimedia.org/wiki/File%3ATim_Jabol-Folcarelli_Ajaccio_2023.jpg) — Paul Vaurie — CC0
+- [Tim_Weah_Australia_v_USA_19_June_2026-75_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ATim_Weah_Australia_v_USA_19_June_2026-75_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Timothy_Castagne_USMNT_v_Belgium_Mar_28_2026-17_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ATimothy_Castagne_USMNT_v_Belgium_Mar_28_2026-17_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Timothy_Chandler_2014.jpg](https://commons.wikimedia.org/wiki/File%3ATimothy_Chandler_2014.jpg) — IIJ Events — CC BY-SA 2.0
+- [Tino_Anjorin_2021.jpg](https://commons.wikimedia.org/wiki/File%3ATino_Anjorin_2021.jpg) — Анна Нэсси — CC BY-SA 3.0
+- [Tino_Livramento_07112026_(5).jpg](https://commons.wikimedia.org/wiki/File%3ATino_Livramento_07112026_%285%29.jpg) — Timmy96 — CC0
 - [Tjark_Ernst_20250416.jpg](https://commons.wikimedia.org/wiki/File%3ATjark_Ernst_20250416.jpg) — Metroit1984 — CC0
+- [Tobias_Sippel1112.jpg](https://commons.wikimedia.org/wiki/File%3ATobias_Sippel1112.jpg) — Thomas Hilmes / http://www.der-betze-brennt.de — CC BY-SA 3.0
+- [Tolisso_asse_ol_2425.png](https://commons.wikimedia.org/wiki/File%3ATolisso_asse_ol_2425.png) — Paté kroute — CC0
+- [Tom_Cairney_20042025_(3).jpg](https://commons.wikimedia.org/wiki/File%3ATom_Cairney_20042025_%283%29.jpg) — Timmy96 — CC0
 - [Tom_Heaton_playing_for_Burnley_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ATom_Heaton_playing_for_Burnley_%28cropped%29.jpg) — Kelvin Stuttard — CC BY-SA 4.0
+- [Toma_Basic_2021.jpg](https://commons.wikimedia.org/wiki/File%3AToma_Basic_2021.jpg) — Антон Зайцев — CC BY-SA 3.0
+- [Tommaso_Baldanzi.jpg](https://commons.wikimedia.org/wiki/File%3ATommaso_Baldanzi.jpg) — Jimmy Baikovicius from Montevideo, Uruguay — CC BY-SA 2.0
 - [Tomáš_Holeš_SK_Slavia_Praha_20261019_(29)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3ATom%C3%A1%C5%A1_Hole%C5%A1_SK_Slavia_Praha_20261019_%2829%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Toni_Martinez_2015_SBS_Cup_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AToni_Martinez_2015_SBS_Cup_%28cropped%29.jpg) — Tam Tam from Shizuoka, JAPAN — CC BY-SA 2.0
+- [Torbjorn_Heggem_France_v_Norway_26_June_26-116.jpg](https://commons.wikimedia.org/wiki/File%3ATorbjorn_Heggem_France_v_Norway_26_June_26-116.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Tosin_Adarabioyo_FIFA_Club_World_Cup_extraction.jpg](https://commons.wikimedia.org/wiki/File%3ATosin_Adarabioyo_FIFA_Club_World_Cup_extraction.jpg) — The White House — Public domain
+- [Trai_Hume.05092026_(3).jpg](https://commons.wikimedia.org/wiki/File%3ATrai_Hume.05092026_%283%29.jpg) — Timmy96 — CC0
 - [Training_of_Azerbaijan_national_team_ahead_of_match_v_Tajikistan,_22_September_2026_(20).jpg](https://commons.wikimedia.org/wiki/File%3ATraining_of_Azerbaijan_national_team_ahead_of_match_v_Tajikistan%2C_22_September_2026_%2820%29.jpg) — Aykhan Zayedzadeh — CC BY-SA 4.0
 - [Trent_Alexander-Arnold_2018_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ATrent_Alexander-Arnold_2018_%28cropped%29.jpg) — Антон Зайцев — CC BY-SA 3.0
 - [Trevoh_Chalobah_England_v_Panama_27_June_26-051.jpg](https://commons.wikimedia.org/wiki/File%3ATrevoh_Chalobah_England_v_Panama_27_June_26-051.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Trey_Nyoni_04012026_(1).jpg](https://commons.wikimedia.org/wiki/File%3ATrey_Nyoni_04012026_%281%29.jpg) — Timmy96 — CC0
 - [Troy_Parrott_2025.png](https://commons.wikimedia.org/wiki/File%3ATroy_Parrott_2025.png) — Irish Football Fan TV — CC BY 3.0
+- [Tyler_Adams_Belgium_v_USA_6_July_2026-202.jpg](https://commons.wikimedia.org/wiki/File%3ATyler_Adams_Belgium_v_USA_6_July_2026-202.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Tyler_Fletcher_Scotland_v_Bolivia_6_June_2026-4.jpg](https://commons.wikimedia.org/wiki/File%3ATyler_Fletcher_Scotland_v_Bolivia_6_June_2026-4.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Tymoteusz_Puchacz_in_October_2026,_as_a_player_of_Sabah_03.jpg](https://commons.wikimedia.org/wiki/File%3ATymoteusz_Puchacz_in_October_2026%2C_as_a_player_of_Sabah_03.jpg) — Aykhan Zayedzadeh — CC BY-SA 4.0
+- [Tyrick_Mitchell,_Manchester_United_v_Crystal_Palace,_5_December_2021_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3ATyrick_Mitchell%2C_Manchester_United_v_Crystal_Palace%2C_5_December_2021_%28cropped%29.jpg) — Ardfern — CC BY-SA 4.0
+- [Tyrique_George_chelsea_gent_2024_warm_up.jpg](https://commons.wikimedia.org/wiki/File%3ATyrique_George_chelsea_gent_2024_warm_up.jpg) — Oscar0123 — CC BY-SA 4.0
 - [Tyrone_Mings_at_2026_SXSW_London.jpg](https://commons.wikimedia.org/wiki/File%3ATyrone_Mings_at_2026_SXSW_London.jpg) — DavidPMaynard — CC BY-SA 4.0
+- [U-19_EC-Qualifikation_Austria_vs._France_2013-06-10_(132).jpg](https://commons.wikimedia.org/wiki/File%3AU-19_EC-Qualifikation_Austria_vs._France_2013-06-10_%28132%29.jpg) — Steindy (talk) 22:57, 13 June 2013 (UTC) — CC BY-SA 3.0
+- [U19_Austria_vs._Ireland(19._November_2019_)_42.jpg](https://commons.wikimedia.org/wiki/File%3AU19_Austria_vs._Ireland%2819._November_2019_%29_42.jpg) — Werner100359 — CC BY-SA 4.0
+- [U19_DFB_Perspektivteam,_Duisburg-Wedau.jpg](https://commons.wikimedia.org/wiki/File%3AU19_DFB_Perspektivteam%2C_Duisburg-Wedau.jpg) — Winfrey — CC BY-SA 4.0
 - [UEFA_EURO_qualifiers_Sweden_vs_Spain_20191015_138_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AUEFA_EURO_qualifiers_Sweden_vs_Spain_20191015_138_%28cropped%29.jpg) — Rolandhino1 — CC BY-SA 4.0
+- [UEFA_EURO_qualifiers_Sweden_vs_Spain_20191015_Dani_Carvajal_10_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AUEFA_EURO_qualifiers_Sweden_vs_Spain_20191015_Dani_Carvajal_10_%28cropped%29.jpg) — Rolandhino1 — CC BY-SA 4.0
+- [UEFA_Euro_2023_Qualifiers_Austria_vs._Finland_(2022-06-03)_30.jpg](https://commons.wikimedia.org/wiki/File%3AUEFA_Euro_2023_Qualifiers_Austria_vs._Finland_%282022-06-03%29_30.jpg) — Werner100359 — CC BY-SA 4.0
+- [UEFA_Europa_Conference_League_CSKA_Sofia_-_Roma,_2021-12-09_(Kumbulla).jpg](https://commons.wikimedia.org/wiki/File%3AUEFA_Europa_Conference_League_CSKA_Sofia_-_Roma%2C_2021-12-09_%28Kumbulla%29.jpg) — CSKA Sofia — GFDL
+- [UEFA_Youth_League_FC_Salzburg_gegen_AS_Roma_11_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AUEFA_Youth_League_FC_Salzburg_gegen_AS_Roma_11_%28cropped%29.jpg) — Werner100359 — CC BY-SA 4.0
+- [Umut_Bozok_2021.png](https://commons.wikimedia.org/wiki/File%3AUmut_Bozok_2021.png) — ESTAC Troyes — CC BY 3.0
+- [Umut_Güneş_-_beIN-Sports-Reklam_(2021)_(cropped).png](https://commons.wikimedia.org/wiki/File%3AUmut_G%C3%BCne%C5%9F_-_beIN-Sports-Reklam_%282021%29_%28cropped%29.png) — beIN SPORTS Türkiye — CC BY 3.0
+- [Umut_Meraş_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AUmut_Mera%C5%9F_%28cropped%29.jpg) — Beşiktaş JK — CC BY 2.0
+- [Umut_Nayir_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AUmut_Nayir_%28cropped%29.jpg) — Astro medya  Org. Ltd. ŞTİ. — CC BY 2.0
+- [Unai_Egiluz._Athletic_-_Racing._Foto_Maider_Goikoetxea_(53910540096)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AUnai_Egiluz._Athletic_-_Racing._Foto_Maider_Goikoetxea_%2853910540096%29_%28cropped%29.jpg) — Maider Goikoetxea Hidalgo — CC BY-SA 2.0
 - [Unai_Emery_-_Sevilla_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AUnai_Emery_-_Sevilla_%28cropped%29.jpg) — Aleksandr Osipov — CC BY-SA 2.0
+- [Unai_Simon_Argentina_v_Spain_19_July_2026-078_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AUnai_Simon_Argentina_v_Spain_19_July_2026-078_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Universidad_Católica_-_Curicó_Unido_20190331_13.jpg](https://commons.wikimedia.org/wiki/File%3AUniversidad_Cat%C3%B3lica_-_Curic%C3%B3_Unido_20190331_13.jpg) — Carlos Figueroa Rojas — CC BY-SA 4.0
+- [Universidad_Católica_-_Huachipato,_2018-05-05_-_Beñat_San_José_-_01.jpg](https://commons.wikimedia.org/wiki/File%3AUniversidad_Cat%C3%B3lica_-_Huachipato%2C_2018-05-05_-_Be%C3%B1at_San_Jos%C3%A9_-_01.jpg) — Carlos Figueroa — CC BY-SA 4.0
+- [Unión_La_Calera_-_Colo-Colo_20190506_33.jpg](https://commons.wikimedia.org/wiki/File%3AUni%C3%B3n_La_Calera_-_Colo-Colo_20190506_33.jpg) — Carlos Figueroa Rojas — CC BY-SA 4.0
+- [Urko_Zarate_1.jpg](https://commons.wikimedia.org/wiki/File%3AUrko_Zarate_1.jpg) — Daeri — CC0
+- [Urs_Fischer,_2022-04-20_Fußball,_Männer,_DFB-Pokal,_RB_Leipzig_-_1._FC_Union_Berlin_1DX_8147_by_Stepro_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AUrs_Fischer%2C_2022-04-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFB-Pokal%2C_RB_Leipzig_-_1._FC_Union_Berlin_1DX_8147_by_Stepro_%28cropped%29.jpg) — Steffen Prößdorf — CC BY-SA 4.0
+- [Uruguay_1_Italia_0_a_Italia_-_Uruguay_campeón_Mundial_Sub_20_2023_230611-4425-jikatu_(52989759954)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AUruguay_1_Italia_0_a_Italia_-_Uruguay_campe%C3%B3n_Mundial_Sub_20_2023_230611-4425-jikatu_%2852989759954%29_%28cropped%29.jpg) — Jimmy Baikovicius from Montevideo, Uruguay — CC BY-SA 2.0
 - [Uruguay_1_Italia_0_a_Italia_-_Uruguay_campeón_Mundial_Sub_20_2023_230611-4427-jikatu_(52989760354)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AUruguay_1_Italia_0_a_Italia_-_Uruguay_campe%C3%B3n_Mundial_Sub_20_2023_230611-4427-jikatu_%2852989760354%29_%28cropped%29.jpg) — Jimmy Baikovicius from Montevideo, Uruguay — CC BY-SA 2.0
+- [Uzbekistan_vs._Spain,_2024_Summer_Olympic_men's_association_football,_2024-07-24_(248)_-_Aimar_Oroz.jpg](https://commons.wikimedia.org/wiki/File%3AUzbekistan_vs._Spain%2C_2024_Summer_Olympic_men%27s_association_football%2C_2024-07-24_%28248%29_-_Aimar_Oroz.jpg) — Like tears in rain — CC BY-SA 4.0
+- [Uzbekistan_vs._Spain,_2024_Summer_Olympic_men's_association_football,_2024-07-24_(449)_-_Adrián_Bernabé.jpg](https://commons.wikimedia.org/wiki/File%3AUzbekistan_vs._Spain%2C_2024_Summer_Olympic_men%27s_association_football%2C_2024-07-24_%28449%29_-_Adri%C3%A1n_Bernab%C3%A9.jpg) — Like tears in rain — CC BY-SA 4.0
 - [Uzbekistan_vs._Spain,_2024_Summer_Olympic_men's_association_football,_2024-07-24_(471)_-_Samu.jpg](https://commons.wikimedia.org/wiki/File%3AUzbekistan_vs._Spain%2C_2024_Summer_Olympic_men%27s_association_football%2C_2024-07-24_%28471%29_-_Samu.jpg) — Like tears in rain — CC BY-SA 4.0
+- [Uğur_Uçar.JPG](https://commons.wikimedia.org/wiki/File%3AU%C4%9Fur_U%C3%A7ar.JPG) — Ultraslansi — CC BY-SA 3.0
 - [Uğurcan_Çakır_-_beIN-Sports-Reklam_(2021)_(cropped).png](https://commons.wikimedia.org/wiki/File%3AU%C4%9Furcan_%C3%87ak%C4%B1r_-_beIN-Sports-Reklam_%282021%29_%28cropped%29.png) — beIN SPORTS Türkiye — CC BY 3.0
+- [Vakoun_Bayo_(2020-09-14)_2_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AVakoun_Bayo_%282020-09-14%29_2_%28cropped%29.jpg) — Gaillac — CC BY-SA 4.0
 - [Valdas_Dambrauskas_in_Sabah_v._Aarhus_match,_11_August_2026_(39623).jpg](https://commons.wikimedia.org/wiki/File%3AValdas_Dambrauskas_in_Sabah_v._Aarhus_match%2C_11_August_2026_%2839623%29.jpg) — Aykhan Zayedzadeh — CC BY-SA 4.0
+- [Valencia_CF_vs_Real_Sociedad_-_LALIGA_-_André_Almeida.jpg](https://commons.wikimedia.org/wiki/File%3AValencia_CF_vs_Real_Sociedad_-_LALIGA_-_Andr%C3%A9_Almeida.jpg) — David González FotosLaLiga — CC BY-SA 4.0
+- [Valenciennes_-_Lens_(29-11-2019)_10.jpg](https://commons.wikimedia.org/wiki/File%3AValenciennes_-_Lens_%2829-11-2019%29_10.jpg) — Supporterhéninois — CC0
+- [Valenciennes_-_Lens_(29-11-2019)_40.jpg](https://commons.wikimedia.org/wiki/File%3AValenciennes_-_Lens_%2829-11-2019%29_40.jpg) — Supporterhéninois — CC0
+- [Valenciennes_FC_-_RC_Lens_(10-11-2018)_56.jpg](https://commons.wikimedia.org/wiki/File%3AValenciennes_FC_-_RC_Lens_%2810-11-2018%29_56.jpg) — Supporterhéninois — CC0
+- [Valentin_Antov_in_2019.jpg](https://commons.wikimedia.org/wiki/File%3AValentin_Antov_in_2019.jpg) — Biser Todorov — CC BY 4.0
+- [Valentin_Barco_Argentina_v_Egypt_7_July_2026-028.jpg](https://commons.wikimedia.org/wiki/File%3AValentin_Barco_Argentina_v_Egypt_7_July_2026-028.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Valentin_Gomez_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AValentin_Gomez_%28cropped%29.jpg) — BugWarp — CC BY-SA 4.0
+- [Valentine_Rosier_20231008_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AValentine_Rosier_20231008_%28cropped%29.jpg) — Beşiktaş JK — CC BY 2.0
 - [Valeriy_Bondar.jpg](https://commons.wikimedia.org/wiki/File%3AValeriy_Bondar.jpg) — football.ua — CC BY-SA 3.0
+- [VanDenBommen_(2020-09-14)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AVanDenBommen_%282020-09-14%29_%28cropped%29.jpg) — Gaillac — CC BY-SA 4.0
+- [Vanderson_asse_asm_2425.png](https://commons.wikimedia.org/wiki/File%3AVanderson_asse_asm_2425.png) — Paté kroute — CC0
+- [Vanja_Drkušić_in_2025.jpg](https://commons.wikimedia.org/wiki/File%3AVanja_Drku%C5%A1i%C4%87_in_2025.jpg) — Vanja Drkušić — CC BY-SA 3.0
+- [Vannecke_asse_om_2425.png](https://commons.wikimedia.org/wiki/File%3AVannecke_asse_om_2425.png) — Paté kroute — CC0
 - [Vargairl.jpg](https://commons.wikimedia.org/wiki/File%3AVargairl.jpg) — mlsz.hu – the official website of the Hungarian Football Federation — Attribution
 - [Vedat_Muriqi_Fenerbahçe_20260717_(6).jpg](https://commons.wikimedia.org/wiki/File%3AVedat_Muriqi_Fenerbah%C3%A7e_20260717_%286%29.jpg) — Zafer — CC BY 4.0
+- [Vejle_Boldklub_-_FC_København,_29._July_2023_-_opvarmning_FCK's_1._hold_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AVejle_Boldklub_-_FC_K%C3%B8benhavn%2C_29._July_2023_-_opvarmning_FCK%27s_1._hold_%28cropped%29.jpg) — Thomas Dahlstrøm Nielsen — CC BY-SA 4.0
+- [Veljko_Milosavljević_with_AFC_Bournemouth.png](https://commons.wikimedia.org/wiki/File%3AVeljko_Milosavljevi%C4%87_with_AFC_Bournemouth.png) — AFC Bournemouth — CC BY 3.0
+- [Venezia_-_Empoli_Serie_A_04012025_Stadio_Pier_Luigi_Penzo_11_(Mikael_Egill_Ellertsson).jpg](https://commons.wikimedia.org/wiki/File%3AVenezia_-_Empoli_Serie_A_04012025_Stadio_Pier_Luigi_Penzo_11_%28Mikael_Egill_Ellertsson%29.jpg) — kallerna — CC BY-SA 4.0
+- [Venezia_-_Empoli_Serie_A_04012025_Stadio_Pier_Luigi_Penzo_15_(Marin_Šverko).jpg](https://commons.wikimedia.org/wiki/File%3AVenezia_-_Empoli_Serie_A_04012025_Stadio_Pier_Luigi_Penzo_15_%28Marin_%C5%A0verko%29.jpg) — kallerna — CC BY-SA 4.0
+- [Venezia_-_Empoli_Serie_A_04012025_Stadio_Pier_Luigi_Penzo_2_(Ardian_Ismajli).jpg](https://commons.wikimedia.org/wiki/File%3AVenezia_-_Empoli_Serie_A_04012025_Stadio_Pier_Luigi_Penzo_2_%28Ardian_Ismajli%29.jpg) — kallerna — CC BY-SA 4.0
 - [Vetle_Auklend_24_Viking_FK_UECL_20250813_(2).jpg](https://commons.wikimedia.org/wiki/File%3AVetle_Auklend_24_Viking_FK_UECL_20250813_%282%29.jpg) — Zafer — CC BY 4.0
 - [Victor-osimhen-nigeria-2024-3-4.jpg](https://commons.wikimedia.org/wiki/File%3AVictor-osimhen-nigeria-2024-3-4.jpg) — Fédération Guinéenne Football — Public domain
 - [Victor_Lindelof_France_v_Sweden_6.30.26-236_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AVictor_Lindelof_France_v_Sweden_6.30.26-236_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg](https://commons.wikimedia.org/wiki/File%3AVictor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Victor_Torp.png](https://commons.wikimedia.org/wiki/File%3AVictor_Torp.png) — MilesaMFC — CC0
 - [Vida_2018_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AVida_2018_%28cropped%29.jpg) — Анна Нэсси — CC BY-SA 3.0
 - [Viktor_Gyokeres_France_v_Sweden_6.30.26-123_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AViktor_Gyokeres_France_v_Sweden_6.30.26-123_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Viljar_Vevatne_3_Viking_FK_UECL_20250813_(1).jpg](https://commons.wikimedia.org/wiki/File%3AViljar_Vevatne_3_Viking_FK_UECL_20250813_%281%29.jpg) — Zafer — CC BY 4.0
 - [Vincent_Kompany_Bayern_Munich_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AVincent_Kompany_Bayern_Munich_%28cropped%29.jpg) — ManuluxWiki — CC BY-SA 4.0
+- [Vincenzo_Italiano_Bologna_2025.jpg](https://commons.wikimedia.org/wiki/File%3AVincenzo_Italiano_Bologna_2025.jpg) — AD Sports — CC BY 4.0
 - [Vinicius_Tobias.jpg](https://commons.wikimedia.org/wiki/File%3AVinicius_Tobias.jpg) — Mykola Tys — CC BY 4.0
+- [Vinicius_asse_ol_2425.png](https://commons.wikimedia.org/wiki/File%3AVinicius_asse_ol_2425.png) — Paté kroute — CC0
 - [Vinícius_Júnior_Brazil_V_Morocco_13_June_2026-207_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AVin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Vitaly_Janelt.jpg](https://commons.wikimedia.org/wiki/File%3AVitaly_Janelt.jpg) — Timmy96 — CC BY-SA 4.0
+- [Vitinha.jpg](https://commons.wikimedia.org/wiki/File%3AVitinha.jpg) — Tekkila91 — CC BY-SA 4.0
 - [Vitinha_USMNT_v_Portugal_Mar_31_2026-50_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AVitinha_USMNT_v_Portugal_Mar_31_2026-50_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Vitor-Reis-Palmeiras-Sao-Paulo-ago24-2_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AVitor-Reis-Palmeiras-Sao-Paulo-ago24-2_%28cropped%29.jpg) — NullReason — CC BY-SA 4.0
+- [Vitor_Matos_(2024-10-23).jpg](https://commons.wikimedia.org/wiki/File%3AVitor_Matos_%282024-10-23%29.jpg) — Werner100359 — CC BY-SA 4.0
+- [Volkan_Demirel'14.JPG](https://commons.wikimedia.org/wiki/File%3AVolkan_Demirel%2714.JPG) — Ultraslansi — CC BY-SA 3.0
 - [Vítězslav_Jaroš_06042025_(1)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AV%C3%ADt%C4%9Bzslav_Jaro%C5%A1_06042025_%281%29_%28cropped%29.jpg) — Timmy96 — CC0
+- [WagnerPina2025.jpg](https://commons.wikimedia.org/wiki/File%3AWagnerPina2025.jpg) — Şadi Akdoğan — CC BY 4.0
 - [Waldemar_Anton_Ecuador_v_Germany_25_June_2026-062.jpg](https://commons.wikimedia.org/wiki/File%3AWaldemar_Anton_Ecuador_v_Germany_25_June_2026-062.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [WaldschmidtSLB2021.png](https://commons.wikimedia.org/wiki/File%3AWaldschmidtSLB2021.png) — Sport Lisboa e Benfica — CC BY 3.0
+- [Wales-Switzerland_match_at_Euro_2020_in_Baku_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AWales-Switzerland_match_at_Euro_2020_in_Baku_%28cropped%29.jpg) — Press Service of the President of the Republic of Azerbaijan — CC BY 4.0
 - [Warren_Zaire-Emery_France_v_Senegal_16_June_2026-279.jpg](https://commons.wikimedia.org/wiki/File%3AWarren_Zaire-Emery_France_v_Senegal_16_June_2026-279.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Wataru_Endo_at_Iran-Japan_pre-match_conference.jpg](https://commons.wikimedia.org/wiki/File%3AWataru_Endo_at_Iran-Japan_pre-match_conference.jpg) — Hadi Abyar — CC BY 4.0
+- [Wesley_Fofana_2022.jpg](https://commons.wikimedia.org/wiki/File%3AWesley_Fofana_2022.jpg) — Ardfern — CC BY-SA 4.0
+- [Weston_McKennie_Australia_v_USA_19_June_2026-219.jpg](https://commons.wikimedia.org/wiki/File%3AWeston_McKennie_Australia_v_USA_19_June_2026-219.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Wilfred_Ndidi-Nigeria.jpg](https://commons.wikimedia.org/wiki/File%3AWilfred_Ndidi-Nigeria.jpg) — Дмитрий Пукалик — CC BY-SA 3.0
+- [Wilfried_Gnonto_and_Ao_Tanaka_13092025_(1)_(Wilfried_Gnonto_cropped).jpg](https://commons.wikimedia.org/wiki/File%3AWilfried_Gnonto_and_Ao_Tanaka_13092025_%281%29_%28Wilfried_Gnonto_cropped%29.jpg) — Timmy96 — CC0
 - [Wilfried_Singo_Galatasaray_20261123_(8)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AWilfried_Singo_Galatasaray_20261123_%288%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Will_Hughes.jpg](https://commons.wikimedia.org/wiki/File%3AWill_Hughes.jpg) — Matlock-Photo from Derbyshire, England — CC BY 2.0
+- [Will_Still_asse_rcl_23_24.jpg](https://commons.wikimedia.org/wiki/File%3AWill_Still_asse_rcl_23_24.jpg) — Paté kroute — CC0
+- [Willem_Geubbels_(2017).jpg](https://commons.wikimedia.org/wiki/File%3AWillem_Geubbels_%282017%29.jpg) — Laura Jonin — CC BY 2.0
+- [William_Osula_24052026_(8).jpg](https://commons.wikimedia.org/wiki/File%3AWilliam_Osula_24052026_%288%29.jpg) — Timmy96 — CC0
 - [William_Saliba_France_v_Paraguay_4_July_2026-183.jpg](https://commons.wikimedia.org/wiki/File%3AWilliam_Saliba_France_v_Paraguay_4_July_2026-183.jpg) — Bryan Berlin — CC BY-SA 4.0
 - [Willian_Pacho_Ecuador_v_Germany_25_June_2026-228.jpg](https://commons.wikimedia.org/wiki/File%3AWillian_Pacho_Ecuador_v_Germany_25_June_2026-228.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Wilson_Isidor_2022.jpg](https://commons.wikimedia.org/wiki/File%3AWilson_Isidor_2022.jpg) — Антон Зайцев — CC BY-SA 3.0
+- [Wilson_Odobert_2022.jpg](https://commons.wikimedia.org/wiki/File%3AWilson_Odobert_2022.jpg) — ESTAC Troyes — CC BY 3.0
 - [Wojciech_Szczęsny.png](https://commons.wikimedia.org/wiki/File%3AWojciech_Szcz%C4%99sny.png) — La Gazzetta dello Sport — CC BY 3.0
+- [World_Cup_Qualification_Africa_Guinea_v_Algeria_14_(Farès_Chaïbi).jpg](https://commons.wikimedia.org/wiki/File%3AWorld_Cup_Qualification_Africa_Guinea_v_Algeria_14_%28Far%C3%A8s_Cha%C3%AFbi%29.jpg) — feguifoot — Public domain
 - [Xavier_Mbuyamba_-_Go_Ahead_Eagles_-_FC_Volendam_-_52914784841_(cropped,_2023).jpg](https://commons.wikimedia.org/wiki/File%3AXavier_Mbuyamba_-_Go_Ahead_Eagles_-_FC_Volendam_-_52914784841_%28cropped%2C_2023%29.jpg) — Carlo Bruil Fotografie — CC BY 2.0
+- [YB_ist_zum_17._Mal_in_der_Klubgeschichte_Schweizer_Meister!_(Cedric_Itten).jpg](https://commons.wikimedia.org/wiki/File%3AYB_ist_zum_17._Mal_in_der_Klubgeschichte_Schweizer_Meister%21_%28Cedric_Itten%29.jpg) — Pierre.berendes — CC BY-SA 4.0
+- [YB_vs._FCL_-_Hadergjonaj_2_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AYB_vs._FCL_-_Hadergjonaj_2_%28cropped%29.jpg) — A. Buser — CC BY-SA 3.0 ch
+- [Yahia_Fofana_Cote_D'Ivoire_v_Ecuador_14_June_2026-170_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AYahia_Fofana_Cote_D%27Ivoire_v_Ecuador_14_June_2026-170_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Yakup_Kırtay.jpg](https://commons.wikimedia.org/wiki/File%3AYakup_K%C4%B1rtay.jpg) — Sabri76 — CC BY-SA 3.0
+- [Yalçın_Kayan_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AYal%C3%A7%C4%B1n_Kayan_%28cropped%29.jpg) — Samsunspor — CC BY 4.0
 - [Yan_Diomande_Cote_D'Ivoire_v_Ecuador_14_June_2026-17_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AYan_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-17_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Yangel_Clemente_Herrera_Ravelo.jpg](https://commons.wikimedia.org/wiki/File%3AYangel_Clemente_Herrera_Ravelo.jpg) — Agencia de Noticias ANDES — CC BY-SA 2.0
+- [Yankuba_Minteh_24012026_(1).jpg](https://commons.wikimedia.org/wiki/File%3AYankuba_Minteh_24012026_%281%29.jpg) — Timmy96 — CC0
 - [Yann_Aurel_Bisseck_1._FC_Köln_(33947266338)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AYann_Aurel_Bisseck_1._FC_K%C3%B6ln_%2833947266338%29_%28cropped%29.jpg) — dronepicr — CC BY 2.0
 - [Yarek_gsiorowski-1772636232_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AYarek_gsiorowski-1772636232_%28cropped%29.JPG) — Hans Reefman — CC BY-SA 4.0
+- [Yasin_Ayari_-_Sweden_-_Greece20_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AYasin_Ayari_-_Sweden_-_Greece20_%28cropped%29.jpg) — Mikael Hervestad — CC BY-SA 4.0
+- [Yasin_Özcan_RSC_Anderlecht_2025.jpg](https://commons.wikimedia.org/wiki/File%3AYasin_%C3%96zcan_RSC_Anderlecht_2025.jpg) — Sidney.Cortez — CC BY-SA 4.0
+- [Yasser_Larouci_2022.jpg](https://commons.wikimedia.org/wiki/File%3AYasser_Larouci_2022.jpg) — ESTAC Troyes — CC BY 3.0
+- [Yassir_Zabiri_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AYassir_Zabiri_%28cropped%29.jpg) — Abdelali Bentarki — CC BY 4.0
 - [Yaya_Touré_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AYaya_Tour%C3%A9_%28cropped%29.jpg) — Puma — CC BY 3.0
+- [Yehor_Yarmolyuk,_Brentford_F.C._footballer,_December_2025.jpg](https://commons.wikimedia.org/wiki/File%3AYehor_Yarmolyuk%2C_Brentford_F.C._footballer%2C_December_2025.jpg) — Timmy96 — CC0
+- [Yeremay_Hernández_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AYeremay_Hern%C3%A1ndez_%28cropped%29.jpg) — Magno2002 — CC0
+- [Yeremy_Pino_Argentina_v_Spain_19_July_2026-019.jpg](https://commons.wikimedia.org/wiki/File%3AYeremy_Pino_Argentina_v_Spain_19_July_2026-019.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Yerry_Mina,_Colombia_NT_presidential_send-off,_Jun_2026.jpg](https://commons.wikimedia.org/wiki/File%3AYerry_Mina%2C_Colombia_NT_presidential_send-off%2C_Jun_2026.jpg) — Fotografía oficial de la Presidencia de Colombia — Public domain
 - [Yiğit_Efe_Demir_14_Fenerbahçe_20260805_(1).JPG](https://commons.wikimedia.org/wiki/File%3AYi%C4%9Fit_Efe_Demir_14_Fenerbah%C3%A7e_20260805_%281%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Youri_Regeer.jpg](https://commons.wikimedia.org/wiki/File%3AYouri_Regeer.jpg) — Mtjonenfa — CC BY-SA 4.0
 - [Youri_Tielemans_USMNT_v_Belgium_Mar_28_2026-20_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AYouri_Tielemans_USMNT_v_Belgium_Mar_28_2026-20_%28cropped%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Youssouf_Fofana_(footballer,_born_1999)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AYoussouf_Fofana_%28footballer%2C_born_1999%29_%28cropped%29.jpg) — Pedro  Semitiel — CC BY 2.0
+- [Youth_League_FC_Salzburg_gegen_Manchester_City_FC_(8._Februar_2017)_01.jpg](https://commons.wikimedia.org/wiki/File%3AYouth_League_FC_Salzburg_gegen_Manchester_City_FC_%288._Februar_2017%29_01.jpg) — Werner100359 — CC BY-SA 4.0
 - [Yunus_Akgün_Galatasaray_20261123_(3)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3AYunus_Akg%C3%BCn_Galatasaray_20261123_%283%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Yunus_Emre_Çift,_02102025_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AYunus_Emre_%C3%87ift%2C_02102025_%28cropped%29.jpg) — Samsunspor — CC BY 4.0
+- [Yusuf_Sarı_7_İstanbul_Başakşehir_FK_UECL_20250813_(1).jpg](https://commons.wikimedia.org/wiki/File%3AYusuf_Sar%C4%B1_7_%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_FK_UECL_20250813_%281%29.jpg) — Zafer — CC BY 4.0
+- [Yvon_Mvogo.jpg](https://commons.wikimedia.org/wiki/File%3AYvon_Mvogo.jpg) — Steffen Prößdorf — CC BY-SA 4.0
 - [ZAMBO_ANGUISSA.jpg](https://commons.wikimedia.org/wiki/File%3AZAMBO_ANGUISSA.jpg) — Happiraphael — CC BY-SA 4.0
 - [ZION_SUZUKI_-_JPN_vs_THA_-_Friendly_Match_-_2024.01.01.jpg](https://commons.wikimedia.org/wiki/File%3AZION_SUZUKI_-_JPN_vs_THA_-_Friendly_Match_-_2024.01.01.jpg) — RuinDig/Yuki Uchida — CC BY 4.0
+- [Zacharie_Boucher_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AZacharie_Boucher_%28cropped%29.jpg) — Mikeguib — CC BY-SA 4.0
 - [Zaidu_Sanusi1.jpg](https://commons.wikimedia.org/wiki/File%3AZaidu_Sanusi1.jpg) — Fédération Guinéenne Football — Public domain
+- [Zak_Jules_18042026_(5).jpg](https://commons.wikimedia.org/wiki/File%3AZak_Jules_18042026_%285%29.jpg) — Timmy96 — CC0
+- [Zakaria_Eddahchouri.jpg](https://commons.wikimedia.org/wiki/File%3AZakaria_Eddahchouri.jpg) — Michael Tjon En Fa — CC BY-SA 4.0
+- [Zakaria_El_Ouahdi_France_v_Morocco_9_July_2026-202.jpg](https://commons.wikimedia.org/wiki/File%3AZakaria_El_Ouahdi_France_v_Morocco_9_July_2026-202.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Zakaria_asse_asm_2425_(cropped).png](https://commons.wikimedia.org/wiki/File%3AZakaria_asse_asm_2425_%28cropped%29.png) — Paté kroute — CC0
+- [Zeki_çelik_2020.jpg](https://commons.wikimedia.org/wiki/File%3AZeki_%C3%A7elik_2020.jpg) — soccer.ru — CC BY-SA 3.0
+- [Zen-Slovan_(1;_cropped).jpg](https://commons.wikimedia.org/wiki/File%3AZen-Slovan_%281%3B_cropped%29.jpg) — Вячеслав Евдокимов — CC BY-SA 3.0
 - [Zenit-Slavia_Pr_(10).jpg](https://commons.wikimedia.org/wiki/File%3AZenit-Slavia_Pr_%2810%29.jpg) — Кирилл Венедиктов — CC BY-SA 3.0
 - [Zeno_Debast_Belgium_v_USA_6_July_2026-039_(cropped_2).jpg](https://commons.wikimedia.org/wiki/File%3AZeno_Debast_Belgium_v_USA_6_July_2026-039_%28cropped_2%29.jpg) — Bryan Berlin — CC BY-SA 4.0
+- [Zhegrova_asselosc_2425_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AZhegrova_asselosc_2425_%28cropped%29.jpg) — Paté kroute — CC0
+- [Zhemaletdinov_-_Antalyalı_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AZhemaletdinov_-_Antalyal%C4%B1_%28cropped%29.jpg) — Анна Нэсси — CC BY-SA 3.0
+- [Zinga_asse_sco_2425.png](https://commons.wikimedia.org/wiki/File%3AZinga_asse_sco_2425.png) — Paté kroute — CC0
 - [Zlatko_Tripić_10_Viking_FK_UECL_20250813_(5).jpg](https://commons.wikimedia.org/wiki/File%3AZlatko_Tripi%C4%87_10_Viking_FK_UECL_20250813_%285%29.jpg) — Zafer — CC BY 4.0
+- [Zogbe_asse_sb_2425.png](https://commons.wikimedia.org/wiki/File%3AZogbe_asse_sb_2425.png) — Paté kroute — CC0
+- [Zortea_Cagliari_2024_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3AZortea_Cagliari_2024_%28cropped%29.jpg) — Sandrino 14 — CC BY-SA 4.0
 - [ÁlvaroCarreras.jpg](https://commons.wikimedia.org/wiki/File%3A%C3%81lvaroCarreras.jpg) — Sport Lisboa e Benfica — CC BY 3.0
+- [Álvaro_Arbeloa_(50121545757)_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A%C3%81lvaro_Arbeloa_%2850121545757%29_%28cropped%29.jpg) — All-Pro Reels from District of Columbia, USA — CC BY-SA 2.0
 - [Álvaro_Fidalgo.png](https://commons.wikimedia.org/wiki/File%3A%C3%81lvaro_Fidalgo.png) — Selección Nacional de México — CC BY 3.0
 - [Álvaro_Valles_25001.jpg](https://commons.wikimedia.org/wiki/File%3A%C3%81lvaro_Valles_25001.jpg) — Anual — CC BY-SA 4.0
+- [Çağlar_Söyüncü_4_Fenerbahçe_20260805_(1)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3A%C3%87a%C4%9Flar_S%C3%B6y%C3%BCnc%C3%BC_4_Fenerbah%C3%A7e_20260805_%281%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
+- [Óscar_Zambrano_22112026_(4).jpg](https://commons.wikimedia.org/wiki/File%3A%C3%93scar_Zambrano_22112026_%284%29.jpg) — Timmy96 — CC0
+- [Ömer_Ali_Şahiner_42_İstanbul_Başakşehir_FK_UECL_20250813_(3).jpg](https://commons.wikimedia.org/wiki/File%3A%C3%96mer_Ali_%C5%9Eahiner_42_%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_FK_UECL_20250813_%283%29.jpg) — Zafer — CC BY 4.0
+- [Ömer_Bayram'14.JPG](https://commons.wikimedia.org/wiki/File%3A%C3%96mer_Bayram%2714.JPG) — Ultraslansi — CC BY-SA 3.0
 - [Čelik_rcl_asse_2425.png](https://commons.wikimedia.org/wiki/File%3A%C4%8Celik_rcl_asse_2425.png) — Paté kroute — CC0
+- [İlhan_Fakılı.jpg](https://commons.wikimedia.org/wiki/File%3A%C4%B0lhan_Fak%C4%B1l%C4%B1.jpg) — sportslivematchday — CC BY 4.0
+- [İlhan_Palut_(Konyaspor_vs_Antalyaspor_20211218).jpg](https://commons.wikimedia.org/wiki/File%3A%C4%B0lhan_Palut_%28Konyaspor_vs_Antalyaspor_20211218%29.jpg) — Antalyaspor A.Ş. — CC BY 2.0
 - [İrfan_Can_Kahveci_17_Fenerbahçe_20260805_(3)_(cropped).JPG](https://commons.wikimedia.org/wiki/File%3A%C4%B0rfan_Can_Kahveci_17_Fenerbah%C3%A7e_20260805_%283%29_%28cropped%29.JPG) — User:Zafer — CC BY-SA 4.0
 - [İsmail_Yüksek_5_Fenerbahçe_20260805_(2).JPG](https://commons.wikimedia.org/wiki/File%3A%C4%B0smail_Y%C3%BCksek_5_Fenerbah%C3%A7e_20260805_%282%29.JPG) — User:Zafer — CC BY-SA 4.0
 - [Ľubomír_Belko.jpg](https://commons.wikimedia.org/wiki/File%3A%C4%BDubom%C3%ADr_Belko.jpg) — Robo Michalec — CC BY-SA 4.0
+- [Łukasz_Poręba,_RC_Lens_2023_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A%C5%81ukasz_Por%C4%99ba%2C_RC_Lens_2023_%28cropped%29.jpg) — Supporterhéninois — CC0
 - [Арда_Туран_(cropped).webp](https://commons.wikimedia.org/wiki/File%3A%D0%90%D1%80%D0%B4%D0%B0_%D0%A2%D1%83%D1%80%D0%B0%D0%BD_%28cropped%29.webp) — ФК "Карпати" Львів — CC BY 4.0
+- [Виталий_Миколенко_—_1182449_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A%D0%92%D0%B8%D1%82%D0%B0%D0%BB%D0%B8%D0%B9_%D0%9C%D0%B8%D0%BA%D0%BE%D0%BB%D0%B5%D0%BD%D0%BA%D0%BE_%E2%80%94_1182449_%28cropped%29.jpg) — Dynamomania.com — CC BY-SA 4.0
+- [Матч_«Динамо»_-_«Барселона»_0-1._2_листопада_2021_року_—_1289339_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%91%D0%B0%D1%80%D1%81%D0%B5%D0%BB%D0%BE%D0%BD%D0%B0%C2%BB_0-1._2_%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%BF%D0%B0%D0%B4%D0%B0_2021_%D1%80%D0%BE%D0%BA%D1%83_%E2%80%94_1289339_%28cropped%29.jpg) — Olga Shcherbytska — CC BY-SA 4.0
+- [Матч_«Динамо»_-_«Барселона»_0-1._2_ноября_2021_года._II_—_1289659_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%91%D0%B0%D1%80%D1%81%D0%B5%D0%BB%D0%BE%D0%BD%D0%B0%C2%BB_0-1._2_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2021_%D0%B3%D0%BE%D0%B4%D0%B0._II_%E2%80%94_1289659_%28cropped%29.jpg) — Yuliia Perekopaiko — CC BY-SA 4.0
 - [Матч_«Динамо»_-_«Барселона»_0-1._2_ноября_2021_года._II_—_1289671_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%91%D0%B0%D1%80%D1%81%D0%B5%D0%BB%D0%BE%D0%BD%D0%B0%C2%BB_0-1._2_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2021_%D0%B3%D0%BE%D0%B4%D0%B0._II_%E2%80%94_1289671_%28cropped%29.jpg) — Yuliia Perekopaiko — CC BY-SA 4.0
+- [Матч_«Динамо»_-_«Барселона»_0-4._24_ноября_2020_года_—_1166798_(Carles_Aleñá).jpg](https://commons.wikimedia.org/wiki/File%3A%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%91%D0%B0%D1%80%D1%81%D0%B5%D0%BB%D0%BE%D0%BD%D0%B0%C2%BB_0-4._24_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_1166798_%28Carles_Ale%C3%B1%C3%A1%29.jpg) — Olga Shcherbytska — CC BY-SA 4.0
+- [Матч_«Динамо»_-_«Шахтар»_0-0._3_жовтня_2021_року_—_1279025_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A8%D0%B0%D1%85%D1%82%D0%B0%D1%80%C2%BB_0-0._3_%D0%B6%D0%BE%D0%B2%D1%82%D0%BD%D1%8F_2021_%D1%80%D0%BE%D0%BA%D1%83_%E2%80%94_1279025_%28cropped%29.jpg) — Olga Shcherbytska — CC BY-SA 4.0
 - [Матч_«Динамо»_-_«Ювентус»_0-2._20_октября_2020_года_—_1153905_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%AE%D0%B2%D0%B5%D0%BD%D1%82%D1%83%D1%81%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_1153905_%28cropped%29.jpg) — Olga Shcherbytska — CC BY-SA 4.0
 - [Матч_«Динамо»_-_СК_«Днепр-1»_2-0._24_октября_2021_года._II_—_1285477_(Danylo_Ihnatenko).jpg](https://commons.wikimedia.org/wiki/File%3A%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%D0%A1%D0%9A_%C2%AB%D0%94%D0%BD%D0%B5%D0%BF%D1%80-1%C2%BB_2-0._24_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2021_%D0%B3%D0%BE%D0%B4%D0%B0._II_%E2%80%94_1285477_%28Danylo_Ihnatenko%29.jpg) — Yuliia Perekopaiko — CC BY-SA 4.0
 - [Матч_«Динамо»_–_«Колос»_5-0._5_травня_2024_року_—_1528629_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%E2%80%93_%C2%AB%D0%9A%D0%BE%D0%BB%D0%BE%D1%81%C2%BB_5-0._5_%D1%82%D1%80%D0%B0%D0%B2%D0%BD%D1%8F_2024_%D1%80%D0%BE%D0%BA%D1%83_%E2%80%94_1528629_%28cropped%29.jpg) — Olga Shcherbytska — CC BY-SA 4.0
 - [Матч_«Динамо»_–_«Олександрія»_3-1._10_листопада_2022_року_—_1389251.jpg](https://commons.wikimedia.org/wiki/File%3A%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%E2%80%93_%C2%AB%D0%9E%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D1%96%D1%8F%C2%BB_3-1._10_%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%BF%D0%B0%D0%B4%D0%B0_2022_%D1%80%D0%BE%D0%BA%D1%83_%E2%80%94_1389251.jpg) — Olga Shcherbytska — CC BY-SA 4.0
 - [Матч_«Динамо»_–_«Шахтар»_0-1._3_листопада_2023_року_—_1486510_(Irakli_Azarovi).jpg](https://commons.wikimedia.org/wiki/File%3A%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%E2%80%93_%C2%AB%D0%A8%D0%B0%D1%85%D1%82%D0%B0%D1%80%C2%BB_0-1._3_%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%BF%D0%B0%D0%B4%D0%B0_2023_%D1%80%D0%BE%D0%BA%D1%83_%E2%80%94_1486510_%28Irakli_Azarovi%29.jpg) — Olga Shcherbytska — CC BY-SA 4.0
+- [Михаил_Мудрик._26_мая_2021_года_—_1233123_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB_%D0%9C%D1%83%D0%B4%D1%80%D0%B8%D0%BA._26_%D0%BC%D0%B0%D1%8F_2021_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_1233123_%28cropped%29.jpg) — Dynamomania.com — CC BY-SA 4.0
 - [Назар_Домчак_—_ФК_Карпати_Львів_(2025)_2.jpg](https://commons.wikimedia.org/wiki/File%3A%D0%9D%D0%B0%D0%B7%D0%B0%D1%80_%D0%94%D0%BE%D0%BC%D1%87%D0%B0%D0%BA_%E2%80%94_%D0%A4%D0%9A_%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D0%B8_%D0%9B%D1%8C%D0%B2%D1%96%D0%B2_%282025%29_2.jpg) — FC Karpaty Lviv — CC BY 4.0
 - [Олег_Очеретько_—_ФК_Карпати_Львів_(2024).jpg](https://commons.wikimedia.org/wiki/File%3A%D0%9E%D0%BB%D0%B5%D0%B3_%D0%9E%D1%87%D0%B5%D1%80%D0%B5%D1%82%D1%8C%D0%BA%D0%BE_%E2%80%94_%D0%A4%D0%9A_%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D0%B8_%D0%9B%D1%8C%D0%B2%D1%96%D0%B2_%282024%29.jpg) — FC Karpaty Lviv — CC BY 4.0
 - [Олександр_Караваєв._6_листопада_2021_року_—_1291170_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A%D0%9E%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%9A%D0%B0%D1%80%D0%B0%D0%B2%D0%B0%D1%94%D0%B2._6_%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%BF%D0%B0%D0%B4%D0%B0_2021_%D1%80%D0%BE%D0%BA%D1%83_%E2%80%94_1291170_%28cropped%29.jpg) — Dynamomania.com — CC BY-SA 4.0
+- [Открытая_тренировка_«Партизана»_перед_матчем_с_«Динамо»._6_декабря_2017_года_—_819346.jpg](https://commons.wikimedia.org/wiki/File%3A%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%9F%D0%B0%D1%80%D1%82%D0%B8%D0%B7%D0%B0%D0%BD%D0%B0%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._6_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_819346.jpg) — Olga Shcherbytska — CC BY-SA 4.0
+- [Руслан_Маліновський_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A%D0%A0%D1%83%D1%81%D0%BB%D0%B0%D0%BD_%D0%9C%D0%B0%D0%BB%D1%96%D0%BD%D0%BE%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%28cropped%29.jpg) — Богдан Заяц — CC BY-SA 3.0
 - [УПЛ._«Кривбас»_—_«Карпати»_—_2-0_—_2994_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A%D0%A3%D0%9F%D0%9B._%C2%AB%D0%9A%D1%80%D0%B8%D0%B2%D0%B1%D0%B0%D1%81%C2%BB_%E2%80%94_%C2%AB%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D0%B8%C2%BB_%E2%80%94_2-0_%E2%80%94_2994_%28cropped%29.jpg) — Mykola Tys — CC BY 4.0
+- [Украина_-_Казахстан_2-1._10_июня_2009_года_—_38851.jpg](https://commons.wikimedia.org/wiki/File%3A%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD_2-1._10_%D0%B8%D1%8E%D0%BD%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_38851.jpg) — Dynamomania.com — CC BY-SA 4.0
+- [Юхим_Конопля,_Збірна_України,_2020_(cropped).jpg](https://commons.wikimedia.org/wiki/File%3A%D0%AE%D1%85%D0%B8%D0%BC_%D0%9A%D0%BE%D0%BD%D0%BE%D0%BF%D0%BB%D1%8F%2C_%D0%97%D0%B1%D1%96%D1%80%D0%BD%D0%B0_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8%2C_2020_%28cropped%29.jpg) — Dynamomania.com — CC BY-SA 4.0
+- [인가_헷갈리는_정우영이_밝히는_이강인과의_호흡.jpg](https://commons.wikimedia.org/wiki/File%3A%EC%9D%B8%EA%B0%80_%ED%97%B7%EA%B0%88%EB%A6%AC%EB%8A%94_%EC%A0%95%EC%9A%B0%EC%98%81%EC%9D%B4_%EB%B0%9D%ED%9E%88%EB%8A%94_%EC%9D%B4%EA%B0%95%EC%9D%B8%EA%B3%BC%EC%9D%98_%ED%98%B8%ED%9D%A1.jpg) — GOAL TV — CC BY 3.0
